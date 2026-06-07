@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <meta name="description" content="Dentavia — premium dental care in New York. Implants, smile design, orthodontics, and prevention under one roof, on Fifth Avenue.">
+    <title>Dentavia — Premium Dental Care · Fifth Avenue, New York</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <div id="loader">
+        <div class="loader-logo">Dentavia</div>
+        <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+    </div>
+
+    <div class="cookie" id="cookie">
+        <div class="cookie-inner">
+            <div class="cookie-text">
+                <h4 data-i18n="cookie.title">A small note about cookies</h4>
+                <p data-i18n="cookie.text">We use a few essential cookies to keep the site running and optional analytics to understand how it's used. You can accept or reject the optional ones.</p>
+            </div>
+            <div class="cookie-actions">
+                <button class="btn-text" id="cookieReject" data-i18n="cookie.reject">Reject</button>
+                <button class="btn btn-solid" id="cookieAccept" data-i18n="cookie.accept">Accept all</button>
+            </div>
+        </div>
+    </div>
+
+    <header class="header" id="header">
+        <div class="header-inner">
+            <a href="#hero" class="logo" data-go="hero">Dentavia</a>
+            <nav class="nav">
+                <a href="#about" class="nav-link" data-i18n="nav.about">About</a>
+                <a href="#services" class="nav-link" data-i18n="nav.treatments">Treatments</a>
+                <a href="#process" class="nav-link" data-i18n="nav.process">Process</a>
+                <a href="#team" class="nav-link" data-i18n="nav.team">Team</a>
+                <a href="#results" class="nav-link" data-i18n="nav.results">Results</a>
+                <a href="#faq" class="nav-link" data-i18n="nav.faq">FAQ</a>
+                <a href="#contact" class="nav-link" data-i18n="nav.contact">Contact</a>
+            </nav>
+            <div class="header-right">
+                <div class="lang-switch" id="langSwitch">
+                    <button data-lang="en" class="active">EN</button>
+                    <span class="lang-sep">·</span>
+                    <button data-lang="de">DE</button>
+                    <span class="lang-sep">·</span>
+                    <button data-lang="tr">TR</button>
+                </div>
+                <a href="#contact" class="btn btn-solid header-cta" data-i18n="nav.book">Book</a>
+                <button class="burger" id="burger" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <nav class="mobile-nav">
+            <a href="#about" data-i18n="nav.about">About</a>
+            <a href="#services" data-i18n="nav.treatments">Treatments</a>
+            <a href="#process" data-i18n="nav.process">Process</a>
+            <a href="#team" data-i18n="nav.team">Team</a>
+            <a href="#results" data-i18n="nav.results">Results</a>
+            <a href="#faq" data-i18n="nav.faq">FAQ</a>
+            <a href="#contact" data-i18n="nav.contact">Contact</a>
+        </nav>
+        <a href="#contact" class="btn btn-solid mobile-cta" data-i18n="nav.bookCta">Book a visit</a>
+        <div class="lang-switch lang-switch-mobile">
+            <button data-lang="en" class="active">EN</button>
+            <span class="lang-sep">·</span>
+            <button data-lang="de">DE</button>
+            <span class="lang-sep">·</span>
+            <button data-lang="tr">TR</button>
+        </div>
+    </div>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="section hero" id="hero">
+            <div class="hero-bg" id="heroBg"></div>
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <div class="hero-slider" id="heroSlider">
+                    <div class="hero-frame active" data-img="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=2000&q=85" data-slide="0">
+                        <span class="kicker light" data-i18n="hero.slide0.kicker">Premium dental care</span>
+                        <h1 class="display" data-i18n-html="hero.slide0.title">Your smile,<br><em>reimagined.</em></h1>
+                        <p class="hero-sub" data-i18n="hero.slide0.sub">A small practice on Fifth Avenue doing serious work, with the kind of care that doesn't feel like a clinic.</p>
+                        <div class="hero-cta">
+                            <a href="#contact" class="btn btn-solid" data-i18n="hero.slide0.cta1">Book a visit</a>
+                            <a href="#about" class="btn btn-ghost" data-i18n="hero.slide0.cta2">Our story</a>
+                        </div>
+                    </div>
+                    <div class="hero-frame" data-img="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=2000&q=85" data-slide="1">
+                        <span class="kicker light" data-i18n="hero.slide1.kicker">Surgical precision</span>
+                        <h1 class="display" data-i18n-html="hero.slide1.title">Implants that<br><em>last a lifetime.</em></h1>
+                        <p class="hero-sub" data-i18n="hero.slide1.sub">Planned in 3D, placed with surgical guides, restored by the same specialist from start to finish.</p>
+                        <div class="hero-cta">
+                            <a href="#tech" class="btn btn-solid" data-i18n="hero.slide1.cta1">See our tech</a>
+                            <a href="#contact" class="btn btn-ghost" data-i18n="hero.slide1.cta2">Book a consult</a>
+                        </div>
+                    </div>
+                    <div class="hero-frame" data-img="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?w=2000&q=85" data-slide="2">
+                        <span class="kicker light" data-i18n="hero.slide2.kicker">Cosmetic artistry</span>
+                        <h1 class="display" data-i18n-html="hero.slide2.title">Confidence,<br><em>delivered.</em></h1>
+                        <p class="hero-sub" data-i18n="hero.slide2.sub">Veneers, whitening, and gum work designed to look like the teeth you always wished you had.</p>
+                        <div class="hero-cta">
+                            <a href="#results" class="btn btn-solid" data-i18n="hero.slide2.cta1">See results</a>
+                            <a href="#services" class="btn btn-ghost" data-i18n="hero.slide2.cta2">Our treatments</a>
+                        </div>
+                    </div>
+                    <div class="hero-frame" data-img="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=2000&q=85" data-slide="3">
+                        <span class="kicker light" data-i18n="hero.slide3.kicker">A team you can trust</span>
+                        <h1 class="display" data-i18n-html="hero.slide3.title">Care that<br><em>listens first.</em></h1>
+                        <p class="hero-sub" data-i18n="hero.slide3.sub">Board-certified specialists with deep experience. The doctor you meet is the doctor who treats you.</p>
+                        <div class="hero-cta">
+                            <a href="#team" class="btn btn-solid" data-i18n="hero.slide3.cta1">Meet the team</a>
+                            <a href="#contact" class="btn btn-ghost" data-i18n="hero.slide3.cta2">Book a visit</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-bottom">
+                    <div class="hero-dots" id="heroDots"></div>
+                    <a href="#about" class="hero-scroll" aria-label="Scroll to content">
+                        <span data-i18n="hero.scroll">Scroll</span>
+                        <svg width="14" height="22" viewBox="0 0 14 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="0.5" y="0.5" width="13" height="21" rx="6.5" stroke="currentColor" stroke-opacity="0.5"/>
+                            <circle cx="7" cy="6" r="1.5" fill="currentColor"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- MARQUEE -->
+        <div class="marquee" id="marquee">
+            <div class="marquee-track">
+                <div class="marquee-content">
+                    <span class="marquee-item marquee-brand">Dentavia</span>
+                    <span class="marquee-sep">·</span>
+                    <span class="marquee-item" data-i18n="marquee.0">Fifth Avenue, New York</span>
+                    <span class="marquee-sep">·</span>
+                    <span class="marquee-item" data-i18n="marquee.1">A small practice on purpose</span>
+                    <span class="marquee-sep">·</span>
+                    <span class="marquee-item" data-i18n="marquee.2">Same specialist, every visit</span>
+                    <span class="marquee-sep">·</span>
+                    <span class="marquee-item" data-i18n="marquee.3">No waiting list, no upsell</span>
+                    <span class="marquee-sep">·</span>
+                    <span class="marquee-item" data-i18n="marquee.4">Plans first, treatments second</span>
+                    <span class="marquee-sep">·</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- ABOUT -->
+        <section class="section" id="about">
+            <div class="container">
+                <div class="grid-2">
+                    <div class="text-block reveal">
+                        <span class="kicker" data-i18n="about.kicker">Our story</span>
+                        <h2 class="title" data-i18n-html="about.title">A practice built on<br>quiet excellence.</h2>
+                        <p data-i18n="about.text">Dentavia has been a quiet fixture on Fifth Avenue for years. No gimmicks, no upsell. Just dentists who care about the work, doing it well, in a space that doesn't feel like a clinic.</p>
+                        <p data-i18n="about.text2">We keep the practice small on purpose. Same doctors, same hygienists, same faces. You'll know everyone by name, and we'll know your dental history without pulling a file.</p>
+                        <div class="quote-block">
+                            <p class="quote" data-i18n="about.quote">"I came in for one implant and stayed for the team. They actually care."</p>
+                            <span class="quote-by" data-i18n="about.quoteBy">Patient testimonial</span>
+                        </div>
+                    </div>
+                    <div class="image-block reveal">
+                        <div class="img-main">
+                            <img src="https://images.unsplash.com/photo-1629909615184-74f495363b67?w=1400&q=85" alt="Dentavia treatment room" loading="lazy">
+                        </div>
+                        <div class="img-thumb">
+                            <img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?w=600&q=85" alt="Patient smile" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICES -->
+        <section class="section section-alt" id="services">
+            <div class="container">
+                <div class="grid-2 reverse">
+                    <div class="image-block reveal">
+                        <div class="img-main">
+                            <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=1400&q=85" alt="Dental instruments" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="text-block reveal">
+                        <span class="kicker" data-i18n="services.kicker">Treatments</span>
+                        <h2 class="title" data-i18n-html="services.title">Whatever you need,<br>we probably do it.</h2>
+                        <p data-i18n="services.text">From a routine cleaning to full-mouth restoration, every plan starts with a conversation and a full set of x-rays — not a quote. You'll see exactly what we see before we agree on anything.</p>
+                        <ul class="services-list">
+                            <li class="service-item" data-i="0">
+                                <span class="service-marker">A</span>
+                                <div class="service-body">
+                                    <h3 data-i18n="services.items.0.name">Smile design</h3>
+                                    <p data-i18n="services.items.0.desc">Veneers, whitening, gum contouring. We mock up your new smile on a screen before we touch a tooth.</p>
+                                </div>
+                            </li>
+                            <li class="service-item" data-i="1">
+                                <span class="service-marker">B</span>
+                                <div class="service-body">
+                                    <h3 data-i18n="services.items.1.name">Implants &amp; restoration</h3>
+                                    <p data-i18n="services.items.1.desc">Single implants, full-arch, bone grafts. Planned in 3D, placed with surgical guides.</p>
+                                </div>
+                            </li>
+                            <li class="service-item" data-i="2">
+                                <span class="service-marker">C</span>
+                                <div class="service-body">
+                                    <h3 data-i18n="services.items.2.name">Orthodontics</h3>
+                                    <p data-i18n="services.items.2.desc">Invisalign and self-ligating braces for discreet, efficient tooth alignment.</p>
+                                </div>
+                            </li>
+                            <li class="service-item" data-i="3">
+                                <span class="service-marker">D</span>
+                                <div class="service-body">
+                                    <h3 data-i18n="services.items.3.name">General &amp; preventive</h3>
+                                    <p data-i18n="services.items.3.desc">Cleanings, fillings, root canals — the boring stuff done exceptionally well.</p>
+                                </div>
+                            </li>
+                        </ul>
+                        <a href="#contact" class="btn btn-solid" data-i18n="services.cta">Plan a visit</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROCESS -->
+        <section class="section" id="process">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="kicker center" data-i18n="process.kicker">How we work</span>
+                    <h2 class="title center" data-i18n-html="process.title">A simple, predictable<br>way of working.</h2>
+                    <p class="lead center" data-i18n="process.text">No surprises, no hand-offs, no waiting. The same four steps, every time, with the same specialist from your first call to your last follow-up.</p>
+                </div>
+                <div class="process-grid">
+                    <article class="process-step reveal" data-i="0">
+                        <span class="step-marker">A</span>
+                        <h3 data-i18n="process.steps.0.title">Listen</h3>
+                        <p data-i18n="process.steps.0.desc">Your first visit is a conversation, not an exam. We hear your story before we look at your teeth.</p>
+                    </article>
+                    <article class="process-step reveal" data-i="1">
+                        <span class="step-marker">B</span>
+                        <h3 data-i18n="process.steps.1.title">Plan</h3>
+                        <p data-i18n="process.steps.1.desc">Full imaging, a written plan, and an itemized cost. You see exactly what we see before you sign anything.</p>
+                    </article>
+                    <article class="process-step reveal" data-i="2">
+                        <span class="step-marker">C</span>
+                        <h3 data-i18n="process.steps.2.title">Treat</h3>
+                        <p data-i18n="process.steps.2.desc">The same specialist from consultation to final restoration. No handoffs to junior associates, ever.</p>
+                    </article>
+                    <article class="process-step reveal" data-i="3">
+                        <span class="step-marker">D</span>
+                        <h3 data-i18n="process.steps.3.title">Follow up</h3>
+                        <p data-i18n="process.steps.3.desc">We check in. Not a call center reading a script — the doctor who treated you, calling to ask how you're doing.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- TECHNOLOGY -->
+        <section class="section section-alt" id="tech">
+            <div class="container">
+                <div class="grid-2">
+                    <div class="text-block reveal">
+                        <span class="kicker" data-i18n="tech.kicker">The equipment</span>
+                        <h2 class="title" data-i18n-html="tech.title">Most clinics have a<br>2010 x-ray. We don't.</h2>
+                        <p data-i18n="tech.text">We re-invested the practice into gear that makes appointments shorter, diagnoses more accurate, and procedures less invasive. You'll notice the difference from your first visit.</p>
+                        <ul class="tech-list">
+                            <li data-i="0">
+                                <span class="tech-marker">A</span>
+                                <div>
+                                    <strong data-i18n="tech.items.0.name">3D CBCT cone-beam imaging</strong>
+                                    <p data-i18n="tech.items.0.desc">See the full picture — bone, nerves, sinuses — in a single low-dose scan.</p>
+                                </div>
+                            </li>
+                            <li data-i="1">
+                                <span class="tech-marker">B</span>
+                                <div>
+                                    <strong data-i18n="tech.items.1.name">Intraoral scanners</strong>
+                                    <p data-i18n="tech.items.1.desc">No more goop in your mouth. Digital impressions in under a minute.</p>
+                                </div>
+                            </li>
+                            <li data-i="2">
+                                <span class="tech-marker">C</span>
+                                <div>
+                                    <strong data-i18n="tech.items.2.name">Diode laser surgery</strong>
+                                    <p data-i18n="tech.items.2.desc">Faster healing, less bleeding, no stitches for most soft-tissue work.</p>
+                                </div>
+                            </li>
+                            <li data-i="3">
+                                <span class="tech-marker">D</span>
+                                <div>
+                                    <strong data-i18n="tech.items.3.name">CAD/CAM milling</strong>
+                                    <p data-i18n="tech.items.3.desc">Crowns and veneers designed and milled in-house, often in a single visit.</p>
+                                </div>
+                            </li>
+                        </ul>
+                        <div class="chips">
+                            <span data-i18n="tech.chips.0">3D CBCT</span>
+                            <span data-i18n="tech.chips.1">iTero</span>
+                            <span data-i18n="tech.chips.2">Soft-tissue laser</span>
+                            <span data-i18n="tech.chips.3">CEREC</span>
+                            <span data-i18n="tech.chips.4">Surgical microscope</span>
+                        </div>
+                    </div>
+                    <div class="image-block reveal">
+                        <div class="img-main tilt-img">
+                            <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=1400&q=85" alt="Surgical microscope" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TEAM -->
+        <section class="section" id="team">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="kicker center" data-i18n="team.kicker">The dentists</span>
+                    <h2 class="title center" data-i18n-html="team.title">Real specialists.<br>No junior associates.</h2>
+                    <p class="lead center" data-i18n="team.text">Every clinician you see here is a board-certified specialist with deep experience in their field. We do not delegate. The doctor you meet is the doctor who treats you.</p>
+                    <p class="lead center" data-i18n="team.text2">Every member of the team maintains active continuing education, and we bring back techniques and tools from international conferences every year.</p>
+                </div>
+                <div class="doctors-grid">
+                    <article class="doctor reveal" data-i="0">
+                        <div class="doc-photo">
+                            <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=800&q=85" alt="Dr. Elias Vaughn" loading="lazy">
+                        </div>
+                        <div class="doc-info">
+                            <h3 data-i18n="team.doctors.0.name">Dr. Elias Vaughn</h3>
+                            <p class="doc-spec" data-i18n="team.doctors.0.spec">Prosthodontist</p>
+                            <p class="doc-bio" data-i18n="team.doctors.0.bio">Specializes in complex full-mouth rehabilitation and implant-supported restorations. Trained at Columbia.</p>
+                        </div>
+                    </article>
+                    <article class="doctor reveal" data-i="1">
+                        <div class="doc-photo">
+                            <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=800&q=85" alt="Dr. Maya Santos" loading="lazy">
+                        </div>
+                        <div class="doc-info">
+                            <h3 data-i18n="team.doctors.1.name">Dr. Maya Santos</h3>
+                            <p class="doc-spec" data-i18n="team.doctors.1.spec">Orthodontist</p>
+                            <p class="doc-bio" data-i18n="team.doctors.1.bio">Invisalign Diamond Provider. Aesthetic alignment for adult patients, with a focus on retention.</p>
+                        </div>
+                    </article>
+                    <article class="doctor reveal" data-i="2">
+                        <div class="doc-photo">
+                            <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=800&q=85" alt="Dr. Julian Kim" loading="lazy">
+                        </div>
+                        <div class="doc-info">
+                            <h3 data-i18n="team.doctors.2.name">Dr. Julian Kim</h3>
+                            <p class="doc-spec" data-i18n="team.doctors.2.spec">Oral surgeon</p>
+                            <p class="doc-bio" data-i18n="team.doctors.2.bio">Fellow of the American Board of Oral and Maxillofacial Surgery. Focuses on minimally invasive implant placement.</p>
+                        </div>
+                    </article>
+                    <article class="doctor reveal" data-i="3">
+                        <div class="doc-photo">
+                            <img src="https://images.unsplash.com/photo-1594824476967-48c8b964ac31?w=800&q=85" alt="Dr. Elena Rostova" loading="lazy">
+                        </div>
+                        <div class="doc-info">
+                            <h3 data-i18n="team.doctors.3.name">Dr. Elena Rostova</h3>
+                            <p class="doc-spec" data-i18n="team.doctors.3.spec">Endodontist</p>
+                            <p class="doc-bio" data-i18n="team.doctors.3.bio">Microscope-enhanced root canal therapy. Known for treating referred complex cases other offices turn away.</p>
+                        </div>
+                    </article>
+                </div>
+                <div class="center reveal">
+                    <a href="#contact" class="btn btn-solid" data-i18n="team.cta">Request a consult</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- PHILOSOPHY -->
+        <section class="section section-philosophy" id="philosophy">
+            <div class="container">
+                <div class="philosophy-grid">
+                    <div class="philosophy-left reveal">
+                        <span class="kicker" data-i18n="philosophy.kicker">What we believe</span>
+                        <h2 class="title" data-i18n-html="philosophy.title">Small on purpose.<br>Slow by design.</h2>
+                        <p data-i18n="philosophy.lead">A short list of things we hold to be true. They shape every decision in the practice — from the specialists we hire to the way we answer the phone.</p>
+                    </div>
+                    <ul class="principles">
+                        <li class="principle reveal" data-i="0">
+                            <span class="principle-marker">A</span>
+                            <p data-i18n="philosophy.principles.0">We never delegate. The doctor you meet is the doctor who treats you, from the first x-ray to the last follow-up.</p>
+                        </li>
+                        <li class="principle reveal" data-i="1">
+                            <span class="principle-marker">B</span>
+                            <p data-i18n="philosophy.principles.1">A small practice on purpose. Same doctors, same hygienists, same faces. You'll know everyone by name.</p>
+                        </li>
+                        <li class="principle reveal" data-i="2">
+                            <span class="principle-marker">C</span>
+                            <p data-i18n="philosophy.principles.2">Plans first, treatments second. You see the plan and the cost before you sign anything.</p>
+                        </li>
+                        <li class="principle reveal" data-i="3">
+                            <span class="principle-marker">D</span>
+                            <p data-i18n="philosophy.principles.3">No waiting list, no upsell, no follow-up calls asking how your visit went. The work speaks.</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- RESULTS -->
+        <section class="section section-dark" id="results">
+            <div class="container">
+                <div class="grid-2">
+                    <div class="text-block reveal">
+                        <span class="kicker light" data-i18n="results.kicker">Real patients</span>
+                        <h2 class="title light" data-i18n-html="results.title">A few of our<br>favorite results.</h2>
+                        <p class="dim" data-i18n="results.text">Every case below was completed in our office. No stock photography, no composites. Drag the slider to compare before and after.</p>
+                        <div class="result-quote">
+                            <p data-i18n="results.quote">"My veneers look like the teeth I always wished I had. People notice but can't tell."</p>
+                            <span data-i18n="results.quoteBy">Smile design patient</span>
+                        </div>
+                    </div>
+                    <div class="ba-block reveal">
+                        <div class="ba" id="ba">
+                            <div class="ba-label ba-label-before" data-i18n="results.before">Before</div>
+                            <div class="ba-label ba-label-after" data-i18n="results.after">After</div>
+                            <img class="ba-img ba-base" src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?w=1400&q=85" alt="Before" loading="lazy">
+                            <div class="ba-clip" id="baClip">
+                                <img class="ba-img" src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=1400&q=85" alt="After" loading="lazy">
+                            </div>
+                            <div class="ba-bar" id="baBar"><div class="ba-knob">&#x27FA;</div></div>
+                        </div>
+                        <div class="ba-dots" id="baDots">
+                            <button class="ba-dot active" data-pair="0" aria-label="Case 1"></button>
+                            <button class="ba-dot" data-pair="1" aria-label="Case 2"></button>
+                            <button class="ba-dot" data-pair="2" aria-label="Case 3"></button>
+                            <button class="ba-dot" data-pair="3" aria-label="Case 4"></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TESTIMONIALS -->
+        <section class="section" id="testimonials">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="kicker center" data-i18n="testimonials.kicker">In their words</span>
+                    <h2 class="title center" data-i18n-html="testimonials.title">What patients say<br>after a few visits.</h2>
+                </div>
+                <div class="testimonials-grid">
+                    <article class="testimonial testimonial-large reveal" data-i="0">
+                        <p class="testimonial-text" data-i18n="testimonials.items.0.text">"After three dentists and two consults, this was the only office that actually listened before opening a drawer."</p>
+                        <span class="testimonial-by" data-i18n="testimonials.items.0.by">First-time patient</span>
+                    </article>
+                    <div class="testimonials-stack">
+                        <article class="testimonial reveal" data-i="1">
+                            <p class="testimonial-text" data-i18n="testimonials.items.1.text">"My nine-year-old asks when she's going back to the dentist. That's all you need to know."</p>
+                            <span class="testimonial-by" data-i18n="testimonials.items.1.by">Parent of a young patient</span>
+                        </article>
+                        <article class="testimonial reveal" data-i="2">
+                            <p class="testimonial-text" data-i18n="testimonials.items.2.text">"The office doesn't feel like a clinic. The work feels like it was done by people who care."</p>
+                            <span class="testimonial-by" data-i18n="testimonials.items.2.by">Long-term patient</span>
+                        </article>
+                        <article class="testimonial reveal" data-i="3">
+                            <p class="testimonial-text" data-i18n="testimonials.items.3.text">"I came in terrified. I left wondering why I waited so long. Worth every dollar and every minute."</p>
+                            <span class="testimonial-by" data-i18n="testimonials.items.3.by">Anxious patient</span>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="section section-alt" id="faq">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="kicker center" data-i18n="faq.kicker">Before you book</span>
+                    <h2 class="title center" data-i18n-html="faq.title">Things people ask<br>before they call.</h2>
+                </div>
+                <div class="faq-list">
+                    <details class="faq-item reveal">
+                        <summary>
+                            <span data-i18n="faq.items.0.q">Do you take insurance?</span>
+                            <span class="faq-icon" aria-hidden="true">+</span>
+                        </summary>
+                        <div class="faq-answer">
+                            <p data-i18n="faq.items.0.a">We're out-of-network for most plans, but we submit claims on your behalf and many patients with PPO coverage receive partial reimbursement. We'll always give you the cost upfront before any treatment begins.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item reveal">
+                        <summary>
+                            <span data-i18n="faq.items.1.q">How long is the first appointment?</span>
+                            <span class="faq-icon" aria-hidden="true">+</span>
+                        </summary>
+                        <div class="faq-answer">
+                            <p data-i18n="faq.items.1.a">Around 60 minutes. We use the time to listen, take a full set of images, and put together a written plan. You'll leave with answers and a clear path forward — not a quote.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item reveal">
+                        <summary>
+                            <span data-i18n="faq.items.2.q">Can I get everything done in one visit?</span>
+                            <span class="faq-icon" aria-hidden="true">+</span>
+                        </summary>
+                        <div class="faq-answer">
+                            <p data-i18n="faq.items.2.a">Sometimes. Single crowns, veneers, and many cleanings can be done same-day thanks to our in-house lab. Full-mouth restoration and implant cases are staged over multiple visits for your comfort and the best result.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item reveal">
+                        <summary>
+                            <span data-i18n="faq.items.3.q">Do you offer payment plans?</span>
+                            <span class="faq-icon" aria-hidden="true">+</span>
+                        </summary>
+                        <div class="faq-answer">
+                            <p data-i18n="faq.items.3.a">Yes. For treatment over a certain threshold, we offer 0% financing through a third party. We'll lay out the options — including the all-upfront cost — before you commit to anything.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item reveal">
+                        <summary>
+                            <span data-i18n="faq.items.4.q">What if I just need a cleaning?</span>
+                            <span class="faq-icon" aria-hidden="true">+</span>
+                        </summary>
+                        <div class="faq-answer">
+                            <p data-i18n="faq.items.4.a">That's most of what we do. Same-day hygienist appointments are often available, and ours are worth the trip. Preventive care is the foundation of the practice.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item reveal">
+                        <summary>
+                            <span data-i18n="faq.items.5.q">Is the practice accessible?</span>
+                            <span class="faq-icon" aria-hidden="true">+</span>
+                        </summary>
+                        <div class="faq-answer">
+                            <p data-i18n="faq.items.5.a">Yes. The practice is on the ground floor, with step-free access from the street, ADA-compliant restrooms, and quiet treatment rooms for patients who prefer a calmer environment.</p>
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="section" id="contact">
+            <div class="container">
+                <div class="grid-2">
+                    <div class="text-block reveal">
+                        <span class="kicker" data-i18n="contact.kicker">Visit us</span>
+                        <h2 class="title" data-i18n-html="contact.title">Let's plan your<br>first appointment.</h2>
+                        <p data-i18n="contact.text">Send us a few details and we'll reply within a business day with available times. No waiting list, no obligations, no follow-up calls asking how your visit went.</p>
+                        <ul class="contact-info">
+                            <li>
+                                <span class="contact-key" data-i18n="contact.addressKey">Address</span>
+                                <span class="contact-val" data-i18n-html="contact.address">417 Fifth Avenue, 9th Floor<br>New York, NY 10001</span>
+                            </li>
+                            <li>
+                                <span class="contact-key" data-i18n="contact.phoneKey">Phone</span>
+                                <a href="tel:+12125550198" class="contact-val" data-i18n="contact.phone">+1 (212) 555-0198</a>
+                            </li>
+                            <li>
+                                <span class="contact-key" data-i18n="contact.hoursKey">Hours</span>
+                                <span class="contact-val" data-i18n-html="contact.hours">Mon – Fri · 8:00 to 18:00<br>Saturday · 10:00 to 14:00</span>
+                            </li>
+                            <li>
+                                <span class="contact-key" data-i18n="contact.emailKey">Email</span>
+                                <a href="mailto:hello@dentavia.nyc" class="contact-val" data-i18n="contact.email">hello@dentavia.nyc</a>
+                            </li>
+                        </ul>
+                        <div class="follow">
+                            <span class="follow-label" data-i18n="contact.follow">Follow us</span>
+                            <div class="socials">
+                                <a href="#" aria-label="Instagram">
+                                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5">
+                                        <rect x="3" y="3" width="18" height="18" rx="5"/>
+                                        <circle cx="12" cy="12" r="4"/>
+                                        <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor"/>
+                                    </svg>
+                                </a>
+                                <a href="#" aria-label="Facebook">
+                                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5">
+                                        <path d="M14 8h2V5h-2c-2 0-3 1-3 3v2H9v3h2v8h3v-8h2.5l.5-3H14V8z"/>
+                                    </svg>
+                                </a>
+                                <a href="#" aria-label="LinkedIn">
+                                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5">
+                                        <rect x="3" y="3" width="18" height="18" rx="3"/>
+                                        <path d="M8 10v7M8 7v.01M12 17v-4c0-1.5 1-2 2-2s2 .5 2 2v4M12 11v6"/>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-block reveal">
+                        <form id="form" novalidate>
+                            <div class="form-row">
+                                <label>
+                                    <span data-i18n="contact.form.nameLabel">Name</span>
+                                    <input type="text" name="name" data-i18n-placeholder="contact.form.name" placeholder="Your name" required>
+                                </label>
+                                <label>
+                                    <span data-i18n="contact.form.emailLabel">Email</span>
+                                    <input type="email" name="email" data-i18n-placeholder="contact.form.email" placeholder="Email" required>
+                                </label>
+                            </div>
+                            <div class="form-row">
+                                <label>
+                                    <span data-i18n="contact.form.phoneLabel">Phone</span>
+                                    <input type="tel" name="phone" data-i18n-placeholder="contact.form.phone" placeholder="Phone (optional)">
+                                </label>
+                                <label>
+                                    <span data-i18n="contact.form.treatmentLabel">Treatment</span>
+                                    <select name="treatment" required>
+                                        <option value="" disabled selected data-i18n="contact.form.treatment">Treatment</option>
+                                        <option data-i18n="contact.form.opt0">Smile design</option>
+                                        <option data-i18n="contact.form.opt1">Implants</option>
+                                        <option data-i18n="contact.form.opt2">Orthodontics</option>
+                                        <option data-i18n="contact.form.opt3">General check-up</option>
+                                    </select>
+                                </label>
+                            </div>
+                            <label class="form-full">
+                                <span data-i18n="contact.form.messageLabel">Message</span>
+                                <textarea name="msg" rows="3" data-i18n-placeholder="contact.form.message" placeholder="Anything we should know?"></textarea>
+                            </label>
+                            <button type="submit" class="btn btn-solid btn-block" data-i18n="contact.form.submit">Request appointment</button>
+                        </form>
+                        <div class="form-thanks" id="formThanks">
+                            <div class="thanks-check">&#10003;</div>
+                            <h3 data-i18n="contact.thanks.title">Thanks, we'll be in touch.</h3>
+                            <p data-i18n="contact.thanks.text">Expect a reply within one business day.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <div class="logo">Dentavia</div>
+                    <p data-i18n="footer.tagline">A small premium dental practice on Fifth Avenue, New York. Quiet, careful work for people who want it done well.</p>
+                </div>
+                <div class="footer-col">
+                    <h5 data-i18n="footer.explore">Explore</h5>
+                    <a href="#about" data-i18n="nav.about">About</a>
+                    <a href="#services" data-i18n="nav.treatments">Treatments</a>
+                    <a href="#process" data-i18n="nav.process">Process</a>
+                    <a href="#team" data-i18n="nav.team">Team</a>
+                    <a href="#results" data-i18n="nav.results">Results</a>
+                    <a href="#faq" data-i18n="nav.faq">FAQ</a>
+                </div>
+                <div class="footer-col">
+                    <h5 data-i18n="footer.visit">Visit</h5>
+                    <a href="#contact" data-i18n="nav.contact">Contact</a>
+                    <a href="tel:+12125550198">+1 (212) 555-0198</a>
+                    <a href="mailto:hello@dentavia.nyc">hello@dentavia.nyc</a>
+                    <span data-i18n-html="footer.addressShort">417 5th Ave, 9th Fl · NY 10001</span>
+                </div>
+                <div class="footer-col">
+                    <h5 data-i18n="footer.hours">Hours</h5>
+                    <span data-i18n-html="footer.hoursWeek">Mon – Fri · 8:00 – 18:00</span>
+                    <span data-i18n-html="footer.hoursSat">Saturday · 10:00 – 14:00</span>
+                    <span data-i18n="footer.closed" class="muted">Closed Sunday</span>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n-html="footer.copyright">© 2026 Dentavia. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#" data-i18n="footer.privacy">Privacy</a>
+                    <a href="#" data-i18n="footer.terms">Terms</a>
+                    <a href="#" data-i18n="footer.imprint">Imprint</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
