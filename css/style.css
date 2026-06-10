@@ -3009,6 +3009,268 @@ body.fade-out { opacity: 0; transition: opacity 0.35s var(--ease); }
 }
 
 /* ==============================
+   FAN STACK (CardStack adaptation)
+   ============================== */
+.fan-stack {
+  margin-top: 40px;
+  user-select: none;
+}
+.fan-stage {
+  position: relative;
+  width: 100%;
+  min-height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.fan-card {
+  position: absolute;
+  width: 420px;
+  background: var(--white);
+  border: 1px solid var(--line);
+  padding: 28px;
+  cursor: pointer;
+  transition: transform 0.5s cubic-bezier(0.22, 0.61, 0.36, 1), opacity 0.4s ease, box-shadow 0.4s ease;
+  will-change: transform, opacity;
+  pointer-events: auto;
+}
+.fan-card:hover {
+  box-shadow: 0 12px 40px rgba(0,0,0,0.06);
+}
+.fan-card.active {
+  box-shadow: 0 20px 60px rgba(0,0,0,0.08);
+  z-index: 10 !important;
+  pointer-events: auto;
+}
+.fan-card.inactive {
+  pointer-events: none;
+  cursor: default;
+}
+.fan-card-body {
+  position: relative;
+  z-index: 2;
+}
+.fan-card-num {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 2.5px;
+  color: var(--blue);
+  font-weight: 700;
+  margin-bottom: 12px;
+  min-height: 12px;
+}
+.fan-card-title {
+  font-family: var(--sans);
+  font-size: 1.2rem;
+  font-weight: 400;
+  letter-spacing: -0.3px;
+  color: var(--ink);
+  margin-bottom: 10px;
+  min-height: 1.3em;
+}
+.fan-card-desc {
+  font-size: 0.9rem;
+  color: var(--gray);
+  line-height: 1.6;
+  max-width: 360px;
+  min-height: 1.4em;
+}
+
+/* Fan dots */
+.fan-dots {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+  min-height: 24px;
+}
+.fan-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: none;
+  background: var(--gray-xl);
+  cursor: pointer;
+  transition: background 0.3s, transform 0.3s;
+  padding: 0;
+  flex-shrink: 0;
+}
+.fan-dot.active {
+  background: var(--ink);
+  transform: scale(1.4);
+}
+.fan-dot:hover {
+  background: var(--gray-l);
+}
+
+/* ==============================
+   BREAKABLE CARDS (BreakableCard adaptation)
+   ============================== */
+.approach-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  margin-top: 40px;
+}
+.break-card {
+  position: relative;
+  background: var(--white);
+  border: 1px solid var(--line);
+  padding: 0;
+  cursor: pointer;
+  min-height: 240px;
+  overflow: hidden;
+  transition: box-shadow 0.3s;
+}
+.break-card:hover {
+  box-shadow: 0 8px 30px rgba(0,0,0,0.05);
+}
+.break-card-inner {
+  padding: 32px;
+  position: relative;
+  z-index: 2;
+  transition: opacity 0.3s;
+}
+.break-card-front {
+  position: relative;
+}
+.break-card-back {
+  position: absolute;
+  inset: 0;
+  padding: 32px;
+  background: var(--cream);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  pointer-events: none;
+  z-index: 3;
+}
+.break-card.open .break-card-front {
+  opacity: 1;
+}
+.break-card.open .break-card-back {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* Crack SVG overlay */
+.break-crack {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+.break-card.cracking .break-crack {
+  opacity: 1;
+}
+
+/* Break card content */
+.break-letter {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background: var(--ink);
+  color: var(--white);
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+.break-title {
+  font-family: var(--sans);
+  font-size: 1.2rem;
+  font-weight: 400;
+  letter-spacing: -0.3px;
+  color: var(--ink);
+  margin-bottom: 10px;
+  min-height: 1.3em;
+}
+.break-snippet {
+  font-size: 0.9rem;
+  color: var(--gray);
+  line-height: 1.6;
+  max-width: 360px;
+  min-height: 1.4em;
+}
+.break-hint {
+  display: inline-block;
+  font-size: 9px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--gray-l);
+  font-weight: 700;
+  margin-top: 20px;
+  min-height: 12px;
+}
+
+/* Back content */
+.break-back-title {
+  font-family: var(--sans);
+  font-size: 1.1rem;
+  font-weight: 400;
+  letter-spacing: -0.3px;
+  color: var(--ink);
+  margin-bottom: 14px;
+  min-height: 1.3em;
+}
+.break-back-text {
+  font-size: 0.92rem;
+  color: var(--gray);
+  line-height: 1.7;
+  max-width: 400px;
+  min-height: 1.4em;
+}
+.break-close {
+  display: inline-block;
+  margin-top: 20px;
+  font-size: 9px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--blue);
+  font-weight: 700;
+  border: none;
+  background: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+/* Breakable card damage bar */
+.break-bar {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 3px;
+  background: var(--ink);
+  transition: width 0.1s linear;
+  z-index: 5;
+}
+.break-bar.damaged {
+  background: var(--ink);
+}
+
+/* Respawn bar on broken card */
+.break-respawn {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 3px;
+  background: var(--gray-l);
+  z-index: 5;
+}
+
+.break-card.fallen .break-card-inner {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.4s, transform 0.5s;
+}
+
+/* ==============================
    RESPONSIVE
    ============================== */
 @media (max-width: 1100px) {
@@ -3036,6 +3298,8 @@ body.fade-out { opacity: 0; transition: opacity 0.35s var(--ease); }
   .article-card-cover { aspect-ratio: 16/9; }
   .compare-table th, .compare-table td { padding: 14px 16px; font-size: 14px; }
   .tab-facts { padding: 30px; }
+  .fan-card { width: 360px; padding: 24px; }
+  .fan-stage { min-height: 360px; }
 }
 
 @media (max-width: 900px) {
@@ -3087,6 +3351,13 @@ body.fade-out { opacity: 0; transition: opacity 0.35s var(--ease); }
   .tab-facts { padding: 24px; }
   .tab-facts h4 { font-size: 1.1rem; }
   .tabs-pane { padding: 30px 0; }
+  .fan-card { width: 300px; padding: 20px; }
+  .fan-stage { min-height: 340px; }
+  .fan-card-title { font-size: 1.05rem; }
+  .approach-grid { grid-template-columns: repeat(2, 1fr); gap: 18px; }
+  .break-card-inner { padding: 24px; }
+  .break-card-back { padding: 24px; }
+  .break-card { min-height: 200px; }
 }
 
 @media (max-width: 600px) {
@@ -3151,4 +3422,17 @@ body.fade-out { opacity: 0; transition: opacity 0.35s var(--ease); }
   .form-thanks h3 { font-size: 1.4rem; }
   .reading-progress { height: 2px; }
   .socials { width: 100%; justify-content: flex-start; }
+  .fan-card { width: 240px; padding: 18px; }
+  .fan-stage { min-height: 280px; }
+  .fan-card-title { font-size: 1rem; }
+  .fan-card-desc { font-size: 0.82rem; }
+  .fan-dots { gap: 8px; }
+  .fan-dot { width: 6px; height: 6px; }
+  .approach-grid { grid-template-columns: 1fr; gap: 16px; }
+  .break-card { min-height: 180px; }
+  .break-card-inner { padding: 20px; }
+  .break-card-back { padding: 20px; }
+  .break-letter { width: 32px; height: 32px; font-size: 12px; }
+  .break-title { font-size: 1rem; }
+  .break-hint { margin-top: 12px; }
 }
