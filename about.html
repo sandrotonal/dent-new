@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <meta name="description" content="The story behind Dentavia. Four specialists, a small practice on Fifth Avenue, and the list of things we won't compromise on.">
+    <title>About — Dentavia · Fifth Avenue, New York</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="about">
+
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <div id="loader">
+        <div class="loader-logo">Dentavia</div>
+        <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+    </div>
+
+    <div class="cookie" id="cookie">
+        <div class="cookie-inner">
+            <div class="cookie-text">
+                <h4 data-i18n="cookie.title">A small note about cookies</h4>
+                <p data-i18n="cookie.text">We use a few essential cookies to keep the site running and optional analytics to understand how it's used. You can accept or reject the optional ones.</p>
+            </div>
+            <div class="cookie-actions">
+                <button class="btn-text" id="cookieReject" data-i18n="cookie.reject">Reject</button>
+                <button class="btn btn-solid" id="cookieAccept" data-i18n="cookie.accept">Accept all</button>
+            </div>
+        </div>
+    </div>
+
+    <header class="header" id="header">
+        <div class="header-inner">
+            <a href="index.html" class="logo">Dentavia</a>
+            <nav class="nav">
+                <a href="about.html" class="nav-link" data-i18n="nav.about">About</a>
+                <a href="services.html" class="nav-link" data-i18n="nav.treatments">Treatments</a>
+                <a href="results.html" class="nav-link" data-i18n="nav.results">Results</a>
+                <a href="journal.html" class="nav-link" data-i18n="nav.journal">Journal</a>
+                <a href="contact.html" class="nav-link" data-i18n="nav.contact">Contact</a>
+            </nav>
+            <div class="header-right">
+                <div class="lang-switch" id="langSwitch">
+                    <button data-lang="en" class="active">EN</button>
+                    <span class="lang-sep">·</span>
+                    <button data-lang="de">DE</button>
+                    <span class="lang-sep">·</span>
+                    <button data-lang="tr">TR</button>
+                </div>
+                <a href="contact.html" class="btn btn-solid header-cta" data-i18n="nav.book">Book</a>
+                <button class="burger" id="burger" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <nav class="mobile-nav">
+            <a href="about.html" data-i18n="nav.about">About</a>
+            <a href="services.html" data-i18n="nav.treatments">Treatments</a>
+            <a href="results.html" data-i18n="nav.results">Results</a>
+            <a href="journal.html" data-i18n="nav.journal">Journal</a>
+            <a href="contact.html" data-i18n="nav.contact">Contact</a>
+        </nav>
+        <a href="contact.html" class="btn btn-solid mobile-cta" data-i18n="nav.bookCta">Book a visit</a>
+        <div class="lang-switch lang-switch-mobile">
+            <button data-lang="en" class="active">EN</button>
+            <span class="lang-sep">·</span>
+            <button data-lang="de">DE</button>
+            <span class="lang-sep">·</span>
+            <button data-lang="tr">TR</button>
+        </div>
+    </div>
+
+    <main>
+
+        <!-- PAGE HEADER -->
+        <section class="page-head" id="head">
+            <div class="page-head-bg" style="background-image: url('https://images.unsplash.com/photo-1629909615184-74f495363b67?w=2000&q=85')"></div>
+            <div class="page-head-overlay"></div>
+            <div class="page-head-inner">
+                <nav class="breadcrumbs">
+                    <a href="index.html" data-i18n="common.crumb.home">Home</a>
+                    <span class="sep">/</span>
+                    <span class="current" data-i18n="about.head.crumb">About</span>
+                </nav>
+                <span class="page-head-kicker" data-i18n="about.head.kicker">The practice</span>
+                <h1 class="page-head-title" data-i18n-html="about.head.title">A small office<br>on purpose.<br>Quiet by design.</h1>
+                <p class="page-head-sub" data-i18n="about.head.sub">We didn't set out to be the biggest practice in the city. We set out to be the one that takes the longest with each patient, answers the phone, and remembers your name. The rest of the page is the long version of that story.</p>
+                <div class="page-head-meta">
+                    <div class="page-head-meta-item">
+                        <span class="key" data-i18n="about.head.meta.founded">Founded</span>
+                        <span class="val" data-i18n="about.head.meta.foundedVal">On Fifth Avenue</span>
+                    </div>
+                    <div class="page-head-meta-item">
+                        <span class="key" data-i18n="about.head.meta.team">The team</span>
+                        <span class="val" data-i18n="about.head.meta.teamVal">Four specialists, in-house</span>
+                    </div>
+                    <div class="page-head-meta-item">
+                        <span class="key" data-i18n="about.head.meta.focus">Our focus</span>
+                        <span class="val" data-i18n="about.head.meta.focusVal">Quality over volume</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- STORY -->
+        <section class="section" id="story">
+            <div class="container">
+                <div class="grid-2">
+                    <div class="text-block reveal">
+                        <span class="kicker" data-i18n="about.story.kicker">The long story</span>
+                        <h2 class="title" data-i18n-html="about.story.title">A practice built on<br>quiet excellence.</h2>
+                        <p data-i18n="about.story.text">Dentavia started as a two-chair office with a single specialist and a list of patients who'd been coming in since the early years. The waiting room was small because the practice was small. The work was quiet because the work was careful.</p>
+                        <p data-i18n="about.story.text2">Years later, the chairs are still the same number. The specialists are still the same people. We added a hygienist, then another, then the specialists we needed to stop referring out — but the structure stayed. Small on purpose. Slow by design.</p>
+                    </div>
+                    <div class="image-block reveal">
+                        <div class="img-main"><img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=1400&q=85" alt="Practice interior" loading="lazy"></div>
+                        <div class="img-thumb"><img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?w=600&q=85" alt="Patient care" loading="lazy"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TIMELINE -->
+        <section class="section section-alt" id="timeline">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="kicker" data-i18n="about.timeline.kicker">A few years in brief</span>
+                    <h2 class="title" data-i18n-html="about.timeline.title">How the practice<br>got here.</h2>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-track"></div>
+                    <div class="timeline-step reveal" data-i="0">
+                        <div class="timeline-marker">A</div>
+                        <div class="timeline-when" data-i18n="about.timeline.steps.0.when">The beginning</div>
+                        <h3 data-i18n="about.timeline.steps.0.title">A two-chair practice opens on Fifth Avenue.</h3>
+                        <p data-i18n="about.timeline.steps.0.desc">Dr. Vaughn and a single hygienist. No front desk, no logo, no website. The first patients came by word of mouth.</p>
+                    </div>
+                    <div class="timeline-step reveal" data-i="1">
+                        <div class="timeline-marker">B</div>
+                        <div class="timeline-when" data-i18n="about.timeline.steps.1.when">A few years in</div>
+                        <h3 data-i18n="about.timeline.steps.1.title">Dr. Santos joins as our orthodontist.</h3>
+                        <p data-i18n="about.timeline.steps.1.desc">Brought Invisalign into the practice. Started seeing adult patients who'd been told they were "too old" for orthodontics elsewhere.</p>
+                    </div>
+                    <div class="timeline-step reveal" data-i="2">
+                        <div class="timeline-marker">C</div>
+                        <div class="timeline-when" data-i18n="about.timeline.steps.2.when">A renovation, not an expansion</div>
+                        <h3 data-i18n="about.timeline.steps.2.title">CEREC, CBCT, and a microscope in every operatory.</h3>
+                        <p data-i18n="about.timeline.steps.2.desc">We didn't add chairs. We added equipment — same-day crowns, 3D imaging, surgical microscopes — so we could do more for the patients we already had.</p>
+                    </div>
+                    <div class="timeline-step reveal" data-i="3">
+                        <div class="timeline-marker">D</div>
+                        <div class="timeline-when" data-i18n="about.timeline.steps.3.when">The surgical team</div>
+                        <h3 data-i18n="about.timeline.steps.3.title">Dr. Kim joins as our oral surgeon.</h3>
+                        <p data-i18n="about.timeline.steps.3.desc">Stops the referrals out for implants, grafts, and complex extractions. Everything happens in-house now, with the same specialist every time.</p>
+                    </div>
+                    <div class="timeline-step reveal" data-i="4">
+                        <div class="timeline-marker">E</div>
+                        <div class="timeline-when" data-i18n="about.timeline.steps.4.when">Most recently</div>
+                        <h3 data-i18n="about.timeline.steps.4.title">Dr. Rostova closes the referral loop.</h3>
+                        <p data-i18n="about.timeline.steps.4.desc">Microscope-enhanced endodontics for the cases other offices turn away. The practice is now fully self-contained — eight disciplines, four specialists, no hand-offs.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- VALUES / MANIFESTO -->
+        <section class="section section-philosophy" id="values">
+            <div class="container">
+                <div class="philosophy-grid">
+                    <div class="philosophy-left reveal">
+                        <span class="kicker" data-i18n="about.values.kicker">The manifesto</span>
+                        <h2 class="title" data-i18n-html="about.values.title">The list of things<br>we won&rsquo;t compromise on.</h2>
+                        <p data-i18n="about.values.text">A practice is the sum of its small decisions. These are the ones we keep coming back to — the ones that shape who we hire, how we work, and what we say no to.</p>
+                    </div>
+                    <ul class="principles">
+                        <li class="principle reveal" data-i="0">
+                            <span class="principle-marker">A</span>
+                            <div>
+                                <h3 data-i18n="about.values.principle.0.title">We never delegate.</h3>
+                                <p data-i18n="about.values.principle.0.desc">The doctor you meet is the doctor who treats you. We don't rotate providers or hand work to junior associates. The relationship is part of the result.</p>
+                            </div>
+                        </li>
+                        <li class="principle reveal" data-i="1">
+                            <span class="principle-marker">B</span>
+                            <div>
+                                <h3 data-i18n="about.values.principle.1.title">A small practice, on purpose.</h3>
+                                <p data-i18n="about.values.principle.1.desc">We don't take on more patients than we can care for properly. Same doctors, same hygienists, same faces. You'll know everyone by name.</p>
+                            </div>
+                        </li>
+                        <li class="principle reveal" data-i="2">
+                            <span class="principle-marker">C</span>
+                            <div>
+                                <h3 data-i18n="about.values.principle.2.title">Plans first, treatments second.</h3>
+                                <p data-i18n="about.values.principle.2.desc">You see the diagnosis and the cost in writing before you sign anything. The conservative option, the mid-range, the comprehensive — laid out, then your choice.</p>
+                            </div>
+                        </li>
+                        <li class="principle reveal" data-i="3">
+                            <span class="principle-marker">D</span>
+                            <div>
+                                <h3 data-i18n="about.values.principle.3.title">We answer the phone.</h3>
+                                <p data-i18n="about.values.principle.3.desc">No call center, no automated menu for emergencies. The front desk knows who you are. The doctor calls you back the same day when something matters.</p>
+                            </div>
+                        </li>
+                        <li class="principle reveal" data-i="4">
+                            <span class="principle-marker">E</span>
+                            <div>
+                                <h3 data-i18n="about.values.principle.4.title">The work speaks.</h3>
+                                <p data-i18n="about.values.principle.4.desc">We don't run promotions. We don't advertise discounts. We don't follow up asking how your visit went. The result is the marketing.</p>
+                            </div>
+                        </li>
+                        <li class="principle reveal" data-i="5">
+                            <span class="principle-marker">F</span>
+                            <div>
+                                <h3 data-i18n="about.values.principle.5.title">Continuing education, always.</h3>
+                                <p data-i18n="about.values.principle.5.desc">Every specialist maintains active training. We bring back techniques and tools from international conferences. The work you get today is the work we know how to do today.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- TEAM -->
+        <section class="section" id="team">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="kicker" data-i18n="about.team.kicker">The team</span>
+                    <h2 class="title" data-i18n-html="about.team.title">Four specialists.<br>One practice.</h2>
+                    <p class="lead" data-i18n="about.team.text">Every clinician you see here is a board-certified specialist with deep experience in their field. We do not delegate. The doctor you meet is the doctor who treats you.</p>
+                </div>
+                <div class="team-grid">
+                    <article class="team-card reveal" data-i="0">
+                        <div class="team-photo"><img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=800&q=85" alt="Dr. Elias Vaughn" loading="lazy"></div>
+                        <div class="team-info">
+                            <h3 data-i18n="team.doctors.0.name">Dr. Elias Vaughn</h3>
+                            <p class="team-spec" data-i18n="team.doctors.0.spec">Prosthodontist</p>
+                            <p class="team-bio" data-i18n="team.doctors.0.bio">Specializes in complex full-mouth rehabilitation and implant-supported restorations. Trained at Columbia.</p>
+                            <dl class="team-creds">
+                                <div><dt data-i18n="about.team.0.credentials.school">Training</dt><dd data-i18n="about.team.0.credentials.schoolVal">Columbia University</dd></div>
+                                <div><dt data-i18n="about.team.0.credentials.board">Board</dt><dd data-i18n="about.team.0.credentials.boardVal">American Board of Prosthodontics</dd></div>
+                                <div><dt data-i18n="about.team.0.credentials.focus">Focus</dt><dd data-i18n="about.team.0.credentials.focusVal">Full-mouth rehabilitation, implant restoration</dd></div>
+                                <div><dt data-i18n="about.team.0.credentials.languages">Languages</dt><dd data-i18n="about.team.0.credentials.languagesVal">English, French</dd></div>
+                            </dl>
+                            <p data-i18n="about.team.0.bio2">Dr. Vaughn trained at Columbia and has practiced prosthodontics in New York for over two decades. He is the lead on the practice's most complex cases — full-mouth reconstructions, implant-supported restorations, and the patients who have been told elsewhere that nothing more can be done.</p>
+                            <p data-i18n="about.team.0.bio3">He writes and lectures on implant prosthodontics at the post-graduate level, and serves as a peer reviewer for the Journal of Prosthetic Dentistry.</p>
+                        </div>
+                    </article>
+                    <article class="team-card reveal" data-i="1">
+                        <div class="team-photo"><img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=800&q=85" alt="Dr. Maya Santos" loading="lazy"></div>
+                        <div class="team-info">
+                            <h3 data-i18n="team.doctors.1.name">Dr. Maya Santos</h3>
+                            <p class="team-spec" data-i18n="team.doctors.1.spec">Orthodontist</p>
+                            <p class="team-bio" data-i18n="team.doctors.1.bio">Invisalign Diamond Provider. Aesthetic alignment for adult patients, with a focus on retention.</p>
+                            <dl class="team-creds">
+                                <div><dt data-i18n="about.team.1.credentials.school">Training</dt><dd data-i18n="about.team.1.credentials.schoolVal">University of Pennsylvania</dd></div>
+                                <div><dt data-i18n="about.team.1.credentials.board">Provider tier</dt><dd data-i18n="about.team.1.credentials.boardVal">Invisalign Diamond Provider</dd></div>
+                                <div><dt data-i18n="about.team.1.credentials.focus">Focus</dt><dd data-i18n="about.team.1.credentials.focusVal">Adult aesthetic alignment, retention</dd></div>
+                                <div><dt data-i18n="about.team.1.credentials.languages">Languages</dt><dd data-i18n="about.team.1.credentials.languagesVal">English, Spanish, Portuguese</dd></div>
+                            </dl>
+                            <p data-i18n="about.team.1.bio2">Dr. Santos is one of a small number of Invisalign Diamond Providers in the city, a tier reserved for clinicians with the deepest case experience. Her work focuses on adult aesthetic alignment, with particular attention to long-term retention — the part of orthodontics that determines whether the result lasts.</p>
+                            <p data-i18n="about.team.1.bio3">She is a member of the American Association of Orthodontists and an active participant in the Invisalign study club.</p>
+                        </div>
+                    </article>
+                    <article class="team-card reveal" data-i="2">
+                        <div class="team-photo"><img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=800&q=85" alt="Dr. Julian Kim" loading="lazy"></div>
+                        <div class="team-info">
+                            <h3 data-i18n="team.doctors.2.name">Dr. Julian Kim</h3>
+                            <p class="team-spec" data-i18n="team.doctors.2.spec">Oral surgeon</p>
+                            <p class="team-bio" data-i18n="team.doctors.2.bio">Fellow of the American Board of Oral and Maxillofacial Surgery. Focuses on minimally invasive implant placement.</p>
+                            <dl class="team-creds">
+                                <div><dt data-i18n="about.team.2.credentials.school">Training</dt><dd data-i18n="about.team.2.credentials.schoolVal">NYU College of Dentistry</dd></div>
+                                <div><dt data-i18n="about.team.2.credentials.board">Board</dt><dd data-i18n="about.team.2.credentials.boardVal">American Board of Oral & Maxillofacial Surgery</dd></div>
+                                <div><dt data-i18n="about.team.2.credentials.focus">Focus</dt><dd data-i18n="about.team.2.credentials.focusVal">Minimally invasive implant placement</dd></div>
+                                <div><dt data-i18n="about.team.2.credentials.languages">Languages</dt><dd data-i18n="about.team.2.credentials.languagesVal">English, Korean</dd></div>
+                            </dl>
+                            <p data-i18n="about.team.2.bio2">Dr. Kim is a Fellow of the American Board of Oral and Maxillofacial Surgery. His focus is minimally invasive implant placement using 3D-guided surgical protocols — an approach that reduces chair time, swelling, and recovery for the patient.</p>
+                            <p data-i18n="about.team.2.bio3">He completed his residency at NYU and maintains hospital privileges at Lenox Hill for cases requiring general anesthesia.</p>
+                        </div>
+                    </article>
+                    <article class="team-card reveal" data-i="3">
+                        <div class="team-photo"><img src="https://images.unsplash.com/photo-1594824476967-48c8b964ac31?w=800&q=85" alt="Dr. Elena Rostova" loading="lazy"></div>
+                        <div class="team-info">
+                            <h3 data-i18n="team.doctors.3.name">Dr. Elena Rostova</h3>
+                            <p class="team-spec" data-i18n="team.doctors.3.spec">Endodontist</p>
+                            <p class="team-bio" data-i18n="team.doctors.3.bio">Microscope-enhanced root canal therapy. Known for treating referred complex cases other offices turn away.</p>
+                            <dl class="team-creds">
+                                <div><dt data-i18n="about.team.3.credentials.school">Training</dt><dd data-i18n="about.team.3.credentials.schoolVal">Tufts University School of Dental Medicine</dd></div>
+                                <div><dt data-i18n="about.team.3.credentials.board">Specialty</dt><dd data-i18n="about.team.3.credentials.boardVal">Microscope-enhanced endodontics</dd></div>
+                                <div><dt data-i18n="about.team.3.credentials.focus">Focus</dt><dd data-i18n="about.team.3.credentials.focusVal">Complex root canal, retreatments</dd></div>
+                                <div><dt data-i18n="about.team.3.credentials.languages">Languages</dt><dd data-i18n="about.team.3.credentials.languagesVal">English, Russian</dd></div>
+                            </dl>
+                            <p data-i18n="about.team.3.bio2">Dr. Rostova specializes in microscope-enhanced endodontics — root canal therapy performed under high magnification, which preserves more tooth structure and dramatically improves outcomes on difficult cases. About a third of her patients are referred in from other offices.</p>
+                            <p data-i18n="about.team.3.bio3">She is a member of the American Association of Endodontists and a contributor to continuing education for general dentists in the region.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- CREW -->
+        <section class="section section-alt" id="crew">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="kicker" data-i18n="about.crew.kicker">Beyond the specialists</span>
+                    <h2 class="title" data-i18n-html="about.crew.title">The people who hold<br>the place together.</h2>
+                    <p class="lead" data-i18n="about.crew.text">A dental visit is rarely remembered for the doctor. It's remembered for the hygienist who remembered your name, the front desk that called you back the same day, the assistant who noticed you were nervous. The specialists lead the work. The rest of the team makes it feel like the right place.</p>
+                </div>
+                <div class="crew-grid">
+                    <article class="crew-card reveal" data-i="0">
+                        <h3 data-i18n="about.crew.0.name">Sofia Marchetti</h3>
+                        <p class="crew-role" data-i18n="about.crew.0.role">Practice manager</p>
+                        <p data-i18n="about.crew.0.bio">The person who answers the phone, knows your history, and finds a way to fit you in when it matters.</p>
+                    </article>
+                    <article class="crew-card reveal" data-i="1">
+                        <h3 data-i18n="about.crew.1.name">Lena Park</h3>
+                        <p class="crew-role" data-i18n="about.crew.1.role">Lead hygienist</p>
+                        <p data-i18n="about.crew.1.bio">A cleaning that's actually worth the trip, with the same hygienist every visit and a home-care plan you can use.</p>
+                    </article>
+                    <article class="crew-card reveal" data-i="2">
+                        <h3 data-i18n="about.crew.2.name">Theo Adebayo</h3>
+                        <p class="crew-role" data-i18n="about.crew.2.role">Surgical assistant</p>
+                        <p data-i18n="about.crew.2.bio">Works alongside Dr. Kim on every implant and graft. The reason long procedures feel shorter.</p>
+                    </article>
+                    <article class="crew-card reveal" data-i="3">
+                        <h3 data-i18n="about.crew.3.name">Iris Volkov</h3>
+                        <p class="crew-role" data-i18n="about.crew.3.role">Patient coordinator</p>
+                        <p data-i18n="about.crew.3.bio">Walks you through the plan, the cost, the insurance, and the schedule — calmly, in plain language.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="section" id="cta">
+            <div class="container">
+                <div class="cta-block reveal">
+                    <h2 data-i18n="about.cta.title">Come say hello.</h2>
+                    <p data-i18n="about.cta.text">A first visit is mostly a conversation. No commitment, no follow-up calls, no quote to take home and think about.</p>
+                    <div class="cta-actions">
+                        <a href="contact.html" class="btn btn-solid magnetic" data-i18n="nav.bookCta">Book a visit</a>
+                        <a href="services.html" class="btn btn-ghost" data-i18n="about.cta.alt">See the treatments</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <div class="logo">Dentavia</div>
+                    <p data-i18n="footer.tagline">A small premium dental practice on Fifth Avenue, New York. Quiet, careful work for people who want it done well.</p>
+                </div>
+                <div class="footer-col">
+                    <h5 data-i18n="footer.explore">Explore</h5>
+                    <a href="about.html" data-i18n="nav.about">About</a>
+                    <a href="services.html" data-i18n="nav.treatments">Treatments</a>
+                    <a href="results.html" data-i18n="nav.results">Results</a>
+                    <a href="journal.html" data-i18n="nav.journal">Journal</a>
+                </div>
+                <div class="footer-col">
+                    <h5 data-i18n="footer.visit">Visit</h5>
+                    <a href="contact.html" data-i18n="nav.contact">Contact</a>
+                    <a href="tel:+12125550198">+1 (212) 555-0198</a>
+                    <a href="mailto:hello@dentavia.nyc">hello@dentavia.nyc</a>
+                    <span data-i18n-html="footer.addressShort">417 5th Ave, 9th Fl · NY 10001</span>
+                </div>
+                <div class="footer-col">
+                    <h5 data-i18n="footer.hours">Hours</h5>
+                    <span data-i18n-html="footer.hoursWeek">Mon – Fri · 8:00 – 18:00</span>
+                    <span data-i18n-html="footer.hoursSat">Saturday · 10:00 – 14:00</span>
+                    <span data-i18n="footer.closed" class="muted">Closed Sunday</span>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n-html="footer.copyright">&copy; 2026 Dentavia. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#" data-i18n="footer.privacy">Privacy</a>
+                    <a href="#" data-i18n="footer.terms">Terms</a>
+                    <a href="#" data-i18n="footer.imprint">Imprint</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/i18n.js"></script>
+    <script src="js/common.js"></script>
+</body>
+</html>

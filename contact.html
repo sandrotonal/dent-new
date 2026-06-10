@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <meta name="description" content="Plan your first visit to Dentavia on Fifth Avenue. 60-minute consultation, full imaging, written plan. Reply within one business day.">
+    <title>Contact — Dentavia · Fifth Avenue, New York</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="contact">
+
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <div id="loader">
+        <div class="loader-logo">Dentavia</div>
+        <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+    </div>
+
+    <div class="cookie" id="cookie">
+        <div class="cookie-inner">
+            <div class="cookie-text">
+                <h4 data-i18n="cookie.title">A small note about cookies</h4>
+                <p data-i18n="cookie.text">We use a few essential cookies to keep the site running and optional analytics to understand how it's used. You can accept or reject the optional ones.</p>
+            </div>
+            <div class="cookie-actions">
+                <button class="btn-text" id="cookieReject" data-i18n="cookie.reject">Reject</button>
+                <button class="btn btn-solid" id="cookieAccept" data-i18n="cookie.accept">Accept all</button>
+            </div>
+        </div>
+    </div>
+
+    <header class="header" id="header">
+        <div class="header-inner">
+            <a href="index.html" class="logo">Dentavia</a>
+            <nav class="nav">
+                <a href="about.html" class="nav-link" data-i18n="nav.about">About</a>
+                <a href="services.html" class="nav-link" data-i18n="nav.treatments">Treatments</a>
+                <a href="results.html" class="nav-link" data-i18n="nav.results">Results</a>
+                <a href="journal.html" class="nav-link" data-i18n="nav.journal">Journal</a>
+                <a href="contact.html" class="nav-link" data-i18n="nav.contact">Contact</a>
+            </nav>
+            <div class="header-right">
+                <div class="lang-switch" id="langSwitch">
+                    <button data-lang="en" class="active">EN</button>
+                    <span class="lang-sep">·</span>
+                    <button data-lang="de">DE</button>
+                    <span class="lang-sep">·</span>
+                    <button data-lang="tr">TR</button>
+                </div>
+                <a href="#form" class="btn btn-solid header-cta" data-i18n="nav.book">Book</a>
+                <button class="burger" id="burger" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <nav class="mobile-nav">
+            <a href="about.html" data-i18n="nav.about">About</a>
+            <a href="services.html" data-i18n="nav.treatments">Treatments</a>
+            <a href="results.html" data-i18n="nav.results">Results</a>
+            <a href="journal.html" data-i18n="nav.journal">Journal</a>
+            <a href="#form" data-i18n="nav.contact">Contact</a>
+        </nav>
+        <a href="#form" class="btn btn-solid mobile-cta" data-i18n="nav.bookCta">Book a visit</a>
+        <div class="lang-switch lang-switch-mobile">
+            <button data-lang="en" class="active">EN</button>
+            <span class="lang-sep">·</span>
+            <button data-lang="de">DE</button>
+            <span class="lang-sep">·</span>
+            <button data-lang="tr">TR</button>
+        </div>
+    </div>
+
+    <main>
+
+        <section class="page-head" id="head">
+            <div class="page-head-bg" style="background-image: url('https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=2000&q=85')"></div>
+            <div class="page-head-overlay"></div>
+            <div class="page-head-inner">
+                <nav class="breadcrumbs">
+                    <a href="index.html" data-i18n="common.crumb.home">Home</a>
+                    <span class="sep">/</span>
+                    <span class="current" data-i18n="contact.head.crumb">Contact</span>
+                </nav>
+                <span class="page-head-kicker" data-i18n="contact.head.kicker">Visit us</span>
+                <h1 class="page-head-title" data-i18n-html="contact.head.title">Plan your first<br>appointment.</h1>
+                <p class="page-head-sub" data-i18n="contact.head.sub">A first visit is around 60 minutes, mostly conversation, with a full set of images and a written plan. We'll reply within one business day with available times. No waiting list, no obligations, no follow-up calls.</p>
+                <div class="page-head-meta">
+                    <div class="page-head-meta-item">
+                        <span class="key" data-i18n="contact.head.meta.replies">Reply time</span>
+                        <span class="val" data-i18n="contact.head.meta.repliesVal">Within one business day</span>
+                    </div>
+                    <div class="page-head-meta-item">
+                        <span class="key" data-i18n="contact.head.meta.consult">Free consult</span>
+                        <span class="val" data-i18n="contact.head.meta.consultVal">For complex cases</span>
+                    </div>
+                    <div class="page-head-meta-item">
+                        <span class="key" data-i18n="contact.head.meta.accessibility">Accessibility</span>
+                        <span class="val" data-i18n="contact.head.meta.accessibilityVal">Step-free, ADA compliant</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="form">
+            <div class="container">
+                <div class="grid-2">
+                    <div class="text-block reveal">
+                        <span class="kicker" data-i18n="contact.form.kicker">Send a note</span>
+                        <h2 class="title" data-i18n-html="contact.form.title">Tell us a little<br>about you.</h2>
+                        <p data-i18n="contact.form.text">Fill in the form on the right, or use the details below to reach us directly. Either way, a real person from the practice will reply — not a confirmation bot.</p>
+                        <ul class="contact-info">
+                            <li><span class="contact-key" data-i18n="contact.visit.addressKey">Address</span><span class="contact-val" data-i18n-html="contact.visit.address">417 Fifth Avenue, 9th Floor<br>New York, NY 10001</span></li>
+                            <li><span class="contact-key" data-i18n="contact.visit.phoneKey">Phone</span><a href="tel:+12125550198" class="contact-val" data-i18n="contact.visit.phone">+1 (212) 555-0198</a></li>
+                            <li><span class="contact-key" data-i18n="contact.visit.hoursKey">Hours</span><span class="contact-val" data-i18n-html="contact.visit.hours">Mon – Fri · 8:00 to 18:00<br>Saturday · 10:00 to 14:00</span></li>
+                            <li><span class="contact-key" data-i18n="contact.visit.emailKey">Email</span><a href="mailto:hello@dentavia.nyc" class="contact-val" data-i18n="contact.visit.email">hello@dentavia.nyc</a></li>
+                            <li><span class="contact-key" data-i18n="contact.visit.transitKey">Subway</span><span class="contact-val" data-i18n="contact.visit.transit">4, 5, 6, 7, S at Grand Central · B, D, F, M at 47–50th – Rockefeller</span></li>
+                            <li><span class="contact-key" data-i18n="contact.visit.parkingKey">Parking</span><span class="contact-val" data-i18n="contact.visit.parking">Validated rate at the Icon garage on 48th, between 5th and Madison</span></li>
+                        </ul>
+                        <div class="follow">
+                            <span class="follow-label" data-i18n="contact.visit.follow">Follow us</span>
+                            <div class="socials">
+                                <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor"/></svg></a>
+                                <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 8h2V5h-2c-2 0-3 1-3 3v2H9v3h2v8h3v-8h2.5l.5-3H14V8z"/></svg></a>
+                                <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4c0-1.5 1-2 2-2s2 .5 2 2v4M12 11v6"/></svg></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-block reveal">
+                        <form id="formEl" novalidate>
+                            <div class="form-row">
+                                <label><span data-i18n="contact.form.nameLabel">Name</span><input type="text" name="name" data-i18n-placeholder="contact.form.name" placeholder="Your name" required></label>
+                                <label><span data-i18n="contact.form.emailLabel">Email</span><input type="email" name="email" data-i18n-placeholder="contact.form.email" placeholder="Email" required></label>
+                            </div>
+                            <div class="form-row">
+                                <label><span data-i18n="contact.form.phoneLabel">Phone</span><input type="tel" name="phone" data-i18n-placeholder="contact.form.phone" placeholder="Phone (optional)"></label>
+                                <label><span data-i18n="contact.form.treatmentLabel">Treatment</span><select name="treatment" required><option value="" disabled selected data-i18n="contact.form.treatment">Treatment</option><option data-i18n="contact.form.opt0">Smile design</option><option data-i18n="contact.form.opt1">Implants</option><option data-i18n="contact.form.opt2">Orthodontics</option><option data-i18n="contact.form.opt3">Endodontics</option><option data-i18n="contact.form.opt4">Oral surgery</option><option data-i18n="contact.form.opt5">General check-up</option><option data-i18n="contact.form.opt6">I'm not sure yet</option></select></label>
+                            </div>
+                            <label class="form-full"><span data-i18n="contact.form.messageLabel">Message</span><textarea name="msg" rows="4" data-i18n-placeholder="contact.form.message" placeholder="Anything we should know?"></textarea></label>
+                            <button type="submit" class="btn btn-solid btn-block magnetic" data-i18n="contact.form.submit">Request appointment</button>
+                        </form>
+                        <div class="form-thanks" id="formThanks">
+                            <div class="thanks-check">&#10003;</div>
+                            <h3 data-i18n="contact.form.thanks.title">Thanks, we'll be in touch.</h3>
+                            <p data-i18n="contact.form.thanks.text">Expect a reply within one business day.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-alt" id="visit">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="kicker" data-i18n="contact.visit.kicker">The address</span>
+                    <h2 class="title" data-i18n-html="contact.visit.title">On Fifth Avenue,<br>in the heart of the city.</h2>
+                    <p class="lead" data-i18n="contact.visit.text">The practice is on the ninth floor of a pre-war building on Fifth Avenue, between 47th and 48th. Step-free access from the street, ADA-compliant throughout, and quiet treatment rooms for patients who prefer a calmer environment.</p>
+                </div>
+                <div class="visit-img reveal"><img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=2000&q=85" alt="Practice exterior" loading="lazy"></div>
+            </div>
+        </section>
+
+        <section class="section" id="team">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="kicker" data-i18n="contact.team.kicker">Who you'll meet</span>
+                    <h2 class="title" data-i18n-html="contact.team.title">The specialists on call.</h2>
+                    <p class="lead" data-i18n="contact.team.text">When you book, we'll match you to the specialist whose work most closely fits what you need. You'll meet that person at the first visit.</p>
+                </div>
+                <div class="crew-grid">
+                    <article class="crew-card reveal" data-i="0"><h3 data-i18n="team.doctors.0.name">Dr. Elias Vaughn</h3><p class="crew-role" data-i18n="team.doctors.0.spec">Prosthodontist</p><p data-i18n="contact.team.0.bio">Smile design, veneers, full-mouth restoration, and the most complex implant cases.</p></article>
+                    <article class="crew-card reveal" data-i="1"><h3 data-i18n="team.doctors.1.name">Dr. Maya Santos</h3><p class="crew-role" data-i18n="team.doctors.1.spec">Orthodontist</p><p data-i18n="contact.team.1.bio">Invisalign and aesthetic alignment for adults, with a focus on long-term retention.</p></article>
+                    <article class="crew-card reveal" data-i="2"><h3 data-i18n="team.doctors.2.name">Dr. Julian Kim</h3><p class="crew-role" data-i18n="team.doctors.2.spec">Oral surgeon</p><p data-i18n="contact.team.2.bio">Implants, grafts, wisdom teeth, and minimally invasive surgical protocols.</p></article>
+                    <article class="crew-card reveal" data-i="3"><h3 data-i18n="team.doctors.3.name">Dr. Elena Rostova</h3><p class="crew-role" data-i18n="team.doctors.3.spec">Endodontist</p><p data-i18n="contact.team.3.bio">Microscope-enhanced root canal therapy and complex retreatments from other offices.</p></article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-alt" id="urgent">
+            <div class="container">
+                <div class="urgent-block reveal">
+                    <div>
+                        <span class="kicker" data-i18n="contact.urgent.kicker">Urgent care</span>
+                        <h2 data-i18n-html="contact.urgent.title">For current patients with<br>an active problem.</h2>
+                        <p data-i18n="contact.urgent.text">If you're an existing patient and something is wrong — a broken tooth, sudden pain, a lost crown — call the practice directly. The front desk has a same-day line for current patients with urgent issues.</p>
+                    </div>
+                    <a href="tel:+12125550198" class="btn btn-solid magnetic" data-i18n="contact.urgent.cta">Call the practice</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <div class="logo">Dentavia</div>
+                    <p data-i18n="footer.tagline">A small premium dental practice on Fifth Avenue, New York. Quiet, careful work for people who want it done well.</p>
+                </div>
+                <div class="footer-col">
+                    <h5 data-i18n="footer.explore">Explore</h5>
+                    <a href="about.html" data-i18n="nav.about">About</a>
+                    <a href="services.html" data-i18n="nav.treatments">Treatments</a>
+                    <a href="results.html" data-i18n="nav.results">Results</a>
+                    <a href="journal.html" data-i18n="nav.journal">Journal</a>
+                </div>
+                <div class="footer-col">
+                    <h5 data-i18n="footer.visit">Visit</h5>
+                    <a href="contact.html" data-i18n="nav.contact">Contact</a>
+                    <a href="tel:+12125550198">+1 (212) 555-0198</a>
+                    <a href="mailto:hello@dentavia.nyc">hello@dentavia.nyc</a>
+                    <span data-i18n-html="footer.addressShort">417 5th Ave, 9th Fl · NY 10001</span>
+                </div>
+                <div class="footer-col">
+                    <h5 data-i18n="footer.hours">Hours</h5>
+                    <span data-i18n-html="footer.hoursWeek">Mon – Fri · 8:00 – 18:00</span>
+                    <span data-i18n-html="footer.hoursSat">Saturday · 10:00 – 14:00</span>
+                    <span data-i18n="footer.closed" class="muted">Closed Sunday</span>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n-html="footer.copyright">&copy; 2026 Dentavia. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#" data-i18n="footer.privacy">Privacy</a>
+                    <a href="#" data-i18n="footer.terms">Terms</a>
+                    <a href="#" data-i18n="footer.imprint">Imprint</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/i18n.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/page-contact.js"></script>
+</body>
+</html>

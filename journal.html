@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <meta name="description" content="Notes from the Dentavia practice. Short pieces on technology, technique, and patient care — written by the specialists.">
+    <title>Journal — Dentavia · Fifth Avenue, New York</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="journal">
+
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <div id="loader">
+        <div class="loader-logo">Dentavia</div>
+        <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+    </div>
+
+    <div class="cookie" id="cookie">
+        <div class="cookie-inner">
+            <div class="cookie-text">
+                <h4 data-i18n="cookie.title">A small note about cookies</h4>
+                <p data-i18n="cookie.text">We use a few essential cookies to keep the site running and optional analytics to understand how it's used. You can accept or reject the optional ones.</p>
+            </div>
+            <div class="cookie-actions">
+                <button class="btn-text" id="cookieReject" data-i18n="cookie.reject">Reject</button>
+                <button class="btn btn-solid" id="cookieAccept" data-i18n="cookie.accept">Accept all</button>
+            </div>
+        </div>
+    </div>
+
+    <header class="header" id="header">
+        <div class="header-inner">
+            <a href="index.html" class="logo">Dentavia</a>
+            <nav class="nav">
+                <a href="about.html" class="nav-link" data-i18n="nav.about">About</a>
+                <a href="services.html" class="nav-link" data-i18n="nav.treatments">Treatments</a>
+                <a href="results.html" class="nav-link" data-i18n="nav.results">Results</a>
+                <a href="journal.html" class="nav-link" data-i18n="nav.journal">Journal</a>
+                <a href="contact.html" class="nav-link" data-i18n="nav.contact">Contact</a>
+            </nav>
+            <div class="header-right">
+                <div class="lang-switch" id="langSwitch">
+                    <button data-lang="en" class="active">EN</button>
+                    <span class="lang-sep">·</span>
+                    <button data-lang="de">DE</button>
+                    <span class="lang-sep">·</span>
+                    <button data-lang="tr">TR</button>
+                </div>
+                <a href="contact.html" class="btn btn-solid header-cta" data-i18n="nav.book">Book</a>
+                <button class="burger" id="burger" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <nav class="mobile-nav">
+            <a href="about.html" data-i18n="nav.about">About</a>
+            <a href="services.html" data-i18n="nav.treatments">Treatments</a>
+            <a href="results.html" data-i18n="nav.results">Results</a>
+            <a href="journal.html" data-i18n="nav.journal">Journal</a>
+            <a href="contact.html" data-i18n="nav.contact">Contact</a>
+        </nav>
+        <a href="contact.html" class="btn btn-solid mobile-cta" data-i18n="nav.bookCta">Book a visit</a>
+        <div class="lang-switch lang-switch-mobile">
+            <button data-lang="en" class="active">EN</button>
+            <span class="lang-sep">·</span>
+            <button data-lang="de">DE</button>
+            <span class="lang-sep">·</span>
+            <button data-lang="tr">TR</button>
+        </div>
+    </div>
+
+    <main>
+
+        <!-- PAGE HEADER -->
+        <section class="page-head" id="head">
+            <div class="page-head-bg" style="background-image: url('https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=2000&q=85')"></div>
+            <div class="page-head-overlay"></div>
+            <div class="page-head-inner">
+                <nav class="breadcrumbs">
+                    <a href="index.html" data-i18n="common.crumb.home">Home</a>
+                    <span class="sep">/</span>
+                    <span class="current" data-i18n="journal.head.crumb">Journal</span>
+                </nav>
+                <span class="page-head-kicker" data-i18n="journal.head.kicker">The journal</span>
+                <h1 class="page-head-title" data-i18n-html="journal.head.title">Notes from<br>the practice.</h1>
+                <p class="page-head-sub" data-i18n="journal.head.sub">Short pieces on technology, technique, and patient care — written by the specialists, with the kind of depth that doesn't fit on a website footer. Updated when there's something worth saying.</p>
+                <div class="page-head-meta">
+                    <div class="page-head-meta-item">
+                        <span class="key" data-i18n="journal.head.meta.articles">Articles</span>
+                        <span class="val" data-i18n="journal.head.meta.articlesVal">Three, and counting</span>
+                    </div>
+                    <div class="page-head-meta-item">
+                        <span class="key" data-i18n="journal.head.meta.authors">Authors</span>
+                        <span class="val" data-i18n="journal.head.meta.authorsVal">Our specialists, bylined</span>
+                    </div>
+                    <div class="page-head-meta-item">
+                        <span class="key" data-i18n="journal.head.meta.cadence">Cadence</span>
+                        <span class="val" data-i18n="journal.head.meta.cadenceVal">When there's something to say</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ARTICLES -->
+        <section class="section" id="articles">
+            <div class="container">
+                <div class="chip-row reveal">
+                    <button class="chip active" data-filter="all" data-i18n="journal.filter.all">All</button>
+                    <button class="chip" data-filter="tech" data-i18n="journal.filter.tech">Technology</button>
+                    <button class="chip" data-filter="care" data-i18n="journal.filter.care">Patient care</button>
+                    <button class="chip" data-filter="technique" data-i18n="journal.filter.technique">Technique</button>
+                </div>
+
+                <div class="article-grid">
+                    <a class="article-card reveal" data-cat="tech" href="article.html?id=0">
+                        <div class="article-cover"><img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=1400&q=85" alt="3D scan" loading="lazy"></div>
+                        <div class="article-body-card">
+                            <span class="article-meta" data-i18n="journal.article.0.meta">Technology</span>
+                            <h3 data-i18n="journal.article.0.title">What a 3D cone-beam scan actually does for your diagnosis.</h3>
+                            <p data-i18n="journal.article.0.excerpt">A 2D x-ray tells you whether there's a problem. A 3D scan tells you exactly where it is, how big it is, and what's around it. Here's how we use it, and why we don't charge extra for it.</p>
+                            <span class="article-read" data-i18n="journal.article.0.read">About a six-minute read</span>
+                        </div>
+                    </a>
+                    <a class="article-card reveal" data-cat="care" href="article.html?id=1">
+                        <div class="article-cover"><img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=1400&q=85" alt="First visit" loading="lazy"></div>
+                        <div class="article-body-card">
+                            <span class="article-meta" data-i18n="journal.article.1.meta">Patient care</span>
+                            <h3 data-i18n="journal.article.1.title">On the first visit, and why we run long.</h3>
+                            <p data-i18n="journal.article.1.excerpt">A first appointment at our office is around 60 minutes. Most of that is conversation. Here's what we're listening for, what we ask, and what we never put on the form.</p>
+                            <span class="article-read" data-i18n="journal.article.1.read">About a four-minute read</span>
+                        </div>
+                    </a>
+                    <a class="article-card reveal" data-cat="technique" href="article.html?id=2">
+                        <div class="article-cover"><img src="https://images.unsplash.com/photo-1594824476967-48c8b964ac31?w=1400&q=85" alt="Microscope endodontics" loading="lazy"></div>
+                        <div class="article-body-card">
+                            <span class="article-meta" data-i18n="journal.article.2.meta">Technique</span>
+                            <h3 data-i18n="journal.article.2.title">The case for microscope-enhanced root canal therapy.</h3>
+                            <p data-i18n="journal.article.2.excerpt">Root canal therapy has a reputation. Most of that reputation comes from work done without magnification. Here's what changes when you can actually see what you're doing.</p>
+                            <span class="article-read" data-i18n="journal.article.2.read">About an eight-minute read</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <div class="logo">Dentavia</div>
+                    <p data-i18n="footer.tagline">A small premium dental practice on Fifth Avenue, New York. Quiet, careful work for people who want it done well.</p>
+                </div>
+                <div class="footer-col">
+                    <h5 data-i18n="footer.explore">Explore</h5>
+                    <a href="about.html" data-i18n="nav.about">About</a>
+                    <a href="services.html" data-i18n="nav.treatments">Treatments</a>
+                    <a href="results.html" data-i18n="nav.results">Results</a>
+                    <a href="journal.html" data-i18n="nav.journal">Journal</a>
+                </div>
+                <div class="footer-col">
+                    <h5 data-i18n="footer.visit">Visit</h5>
+                    <a href="contact.html" data-i18n="nav.contact">Contact</a>
+                    <a href="tel:+12125550198">+1 (212) 555-0198</a>
+                    <a href="mailto:hello@dentavia.nyc">hello@dentavia.nyc</a>
+                    <span data-i18n-html="footer.addressShort">417 5th Ave, 9th Fl · NY 10001</span>
+                </div>
+                <div class="footer-col">
+                    <h5 data-i18n="footer.hours">Hours</h5>
+                    <span data-i18n-html="footer.hoursWeek">Mon – Fri · 8:00 – 18:00</span>
+                    <span data-i18n-html="footer.hoursSat">Saturday · 10:00 – 14:00</span>
+                    <span data-i18n="footer.closed" class="muted">Closed Sunday</span>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n-html="footer.copyright">&copy; 2026 Dentavia. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#" data-i18n="footer.privacy">Privacy</a>
+                    <a href="#" data-i18n="footer.terms">Terms</a>
+                    <a href="#" data-i18n="footer.imprint">Imprint</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/i18n.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/page-journal.js"></script>
+</body>
+</html>

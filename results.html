@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <meta name="description" content="Real patient cases from Dentavia. Six recent treatments — implants, veneers, full-mouth restoration, Invisalign, retreatments, and same-day full-arch — with before and after details.">
+    <title>Results — Dentavia · Fifth Avenue, New York</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="results">
+
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <div id="loader">
+        <div class="loader-logo">Dentavia</div>
+        <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+    </div>
+
+    <div class="cookie" id="cookie">
+        <div class="cookie-inner">
+            <div class="cookie-text">
+                <h4 data-i18n="cookie.title">A small note about cookies</h4>
+                <p data-i18n="cookie.text">We use a few essential cookies to keep the site running and optional analytics to understand how it's used. You can accept or reject the optional ones.</p>
+            </div>
+            <div class="cookie-actions">
+                <button class="btn-text" id="cookieReject" data-i18n="cookie.reject">Reject</button>
+                <button class="btn btn-solid" id="cookieAccept" data-i18n="cookie.accept">Accept all</button>
+            </div>
+        </div>
+    </div>
+
+    <header class="header" id="header">
+        <div class="header-inner">
+            <a href="index.html" class="logo">Dentavia</a>
+            <nav class="nav">
+                <a href="about.html" class="nav-link" data-i18n="nav.about">About</a>
+                <a href="services.html" class="nav-link" data-i18n="nav.treatments">Treatments</a>
+                <a href="results.html" class="nav-link" data-i18n="nav.results">Results</a>
+                <a href="journal.html" class="nav-link" data-i18n="nav.journal">Journal</a>
+                <a href="contact.html" class="nav-link" data-i18n="nav.contact">Contact</a>
+            </nav>
+            <div class="header-right">
+                <div class="lang-switch" id="langSwitch">
+                    <button data-lang="en" class="active">EN</button>
+                    <span class="lang-sep">·</span>
+                    <button data-lang="de">DE</button>
+                    <span class="lang-sep">·</span>
+                    <button data-lang="tr">TR</button>
+                </div>
+                <a href="contact.html" class="btn btn-solid header-cta" data-i18n="nav.book">Book</a>
+                <button class="burger" id="burger" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <nav class="mobile-nav">
+            <a href="about.html" data-i18n="nav.about">About</a>
+            <a href="services.html" data-i18n="nav.treatments">Treatments</a>
+            <a href="results.html" data-i18n="nav.results">Results</a>
+            <a href="journal.html" data-i18n="nav.journal">Journal</a>
+            <a href="contact.html" data-i18n="nav.contact">Contact</a>
+        </nav>
+        <a href="contact.html" class="btn btn-solid mobile-cta" data-i18n="nav.bookCta">Book a visit</a>
+        <div class="lang-switch lang-switch-mobile">
+            <button data-lang="en" class="active">EN</button>
+            <span class="lang-sep">·</span>
+            <button data-lang="de">DE</button>
+            <span class="lang-sep">·</span>
+            <button data-lang="tr">TR</button>
+        </div>
+    </div>
+
+    <main>
+
+        <!-- PAGE HEADER -->
+        <section class="page-head" id="head">
+            <div class="page-head-bg" style="background-image: url('https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=2000&q=85')"></div>
+            <div class="page-head-overlay"></div>
+            <div class="page-head-inner">
+                <nav class="breadcrumbs">
+                    <a href="index.html" data-i18n="common.crumb.home">Home</a>
+                    <span class="sep">/</span>
+                    <span class="current" data-i18n="results.head.crumb">Results</span>
+                </nav>
+                <span class="page-head-kicker" data-i18n="results.head.kicker">A few of our cases</span>
+                <h1 class="page-head-title" data-i18n-html="results.head.title">Real patients.<br>Real work.<br>No composites.</h1>
+                <p class="page-head-sub" data-i18n="results.head.sub">Every case on this page was completed in our office, by the specialists you can read about on the team page. We don't use stock photography, and we don't edit images. Drag the sliders, read the case notes, and reach out if any of it looks like you.</p>
+                <div class="page-head-meta">
+                    <div class="page-head-meta-item">
+                        <span class="key" data-i18n="results.head.meta.cases">Cases shown</span>
+                        <span class="val" data-i18n="results.head.meta.casesVal">Six completed in-office</span>
+                    </div>
+                    <div class="page-head-meta-item">
+                        <span class="key" data-i18n="results.head.meta.years">Time span</span>
+                        <span class="val" data-i18n="results.head.meta.yearsVal">Recent quarters</span>
+                    </div>
+                    <div class="page-head-meta-item">
+                        <span class="key" data-i18n="results.head.meta.specialists">Treated by</span>
+                        <span class="val" data-i18n="results.head.meta.specialistsVal">The same team you'd see</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FEATURED CASES -->
+        <section class="section" id="featured">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="kicker" data-i18n="results.featured.kicker">The most recent work</span>
+                    <h2 class="title" data-i18n-html="results.featured.title">Six cases, in detail.</h2>
+                    <p class="lead" data-i18n="results.featured.text">Each case below includes the diagnosis, the treatment, the timeline, and the result. Most of these patients are happy to talk about their experience if you'd like a reference.</p>
+                </div>
+
+                <article class="case-study reveal" data-i="0" data-img="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?w=1400&q=85">
+                    <div class="case-study-media">
+                        <div class="case-study-img"><img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?w=1400&q=85" alt="Case one: implant with bone graft" loading="lazy"></div>
+                    </div>
+                    <div class="case-study-body">
+                        <span class="case-study-num" data-i18n="results.case.0.num">Case one</span>
+                        <h3 data-i18n="results.case.0.title">A single implant, replacing a long-absent front tooth.</h3>
+                        <p data-i18n="results.case.0.text">A patient in her thirties had been wearing a removable flipper for years after losing a front tooth in a fall. The bone had resorbed significantly. We rebuilt the site with a graft, allowed four months of healing, then placed the implant with a surgical guide. The final crown was placed in a single visit.</p>
+                        <dl class="case-study-facts">
+                            <div><dt data-i18n="results.case.0.facts.specialist">Treated by</dt><dd data-i18n="results.case.0.facts.specialistVal">Dr. Kim &amp; Dr. Vaughn</dd></div>
+                            <div><dt data-i18n="results.case.0.facts.duration">Duration</dt><dd data-i18n="results.case.0.facts.durationVal">About nine months</dd></div>
+                            <div><dt data-i18n="results.case.0.facts.visits">Visits</dt><dd data-i18n="results.case.0.facts.visitsVal">Five total</dd></div>
+                        </dl>
+                        <p class="case-study-caption" data-i18n="results.case.0.caption">Implant + bone graft, before and after final restoration</p>
+                    </div>
+                </article>
+
+                <article class="case-study reveal" data-i="1" data-img="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=1400&q=85">
+                    <div class="case-study-media">
+                        <div class="case-study-img"><img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=1400&q=85" alt="Case two: eight veneers" loading="lazy"></div>
+                    </div>
+                    <div class="case-study-body">
+                        <span class="case-study-num" data-i18n="results.case.1.num">Case two</span>
+                        <h3 data-i18n="results.case.1.title">Eight veneers, replacing a decade of bonding.</h3>
+                        <p data-i18n="results.case.1.text">A patient in his forties had accumulated years of composite bonding on his front teeth. The bonding had stained, chipped, and aged unevenly. We removed the bonding, mocked up the new shape digitally, and placed eight minimal-prep veneers over two visits.</p>
+                        <dl class="case-study-facts">
+                            <div><dt data-i18n="results.case.1.facts.specialist">Treated by</dt><dd data-i18n="results.case.1.facts.specialistVal">Dr. Vaughn</dd></div>
+                            <div><dt data-i18n="results.case.1.facts.duration">Duration</dt><dd data-i18n="results.case.1.facts.durationVal">Three weeks</dd></div>
+                            <div><dt data-i18n="results.case.1.facts.visits">Visits</dt><dd data-i18n="results.case.1.facts.visitsVal">Three total</dd></div>
+                        </dl>
+                        <p class="case-study-caption" data-i18n="results.case.1.caption">Eight minimal-prep veneers, no drilling on most teeth</p>
+                    </div>
+                </article>
+
+                <article class="case-study reveal" data-i="2" data-img="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=1400&q=85">
+                    <div class="case-study-media">
+                        <div class="case-study-img"><img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=1400&q=85" alt="Case three: full-mouth restoration" loading="lazy"></div>
+                    </div>
+                    <div class="case-study-body">
+                        <span class="case-study-num" data-i18n="results.case.2.num">Case three</span>
+                        <h3 data-i18n="results.case.2.title">Full-mouth restoration after years of grinding.</h3>
+                        <p data-i18n="results.case.2.text">A patient in her fifties had worn her teeth down significantly from decades of unconscious grinding. The bite had collapsed. We rebuilt the occlusion with a combination of onlays, crowns, and a night guard — staged over four months, with the same specialist throughout.</p>
+                        <dl class="case-study-facts">
+                            <div><dt data-i18n="results.case.2.facts.specialist">Treated by</dt><dd data-i18n="results.case.2.facts.specialistVal">Dr. Vaughn</dd></div>
+                            <div><dt data-i18n="results.case.2.facts.duration">Duration</dt><dd data-i18n="results.case.2.facts.durationVal">Four months</dd></div>
+                            <div><dt data-i18n="results.case.2.facts.visits">Visits</dt><dd data-i18n="results.case.2.facts.visitsVal">Six total</dd></div>
+                        </dl>
+                        <p class="case-study-caption" data-i18n="results.case.2.caption">Full-mouth rehabilitation with onlays and crowns</p>
+                    </div>
+                </article>
+
+                <article class="case-study reveal" data-i="3" data-img="https://images.unsplash.com/photo-1629909615184-74f495363b67?w=1400&q=85">
+                    <div class="case-study-media">
+                        <div class="case-study-img"><img src="https://images.unsplash.com/photo-1629909615184-74f495363b67?w=1400&q=85" alt="Case four: Invisalign" loading="lazy"></div>
+                    </div>
+                    <div class="case-study-body">
+                        <span class="case-study-num" data-i18n="results.case.3.num">Case four</span>
+                        <h3 data-i18n="results.case.3.title">Invisalign for a relapse from teen orthodontics.</h3>
+                        <p data-i18n="results.case.3.text">A patient in her late twenties had braces as a teen, didn't wear her retainers, and saw the teeth drift back over a decade. We scanned, planned a nine-month course of aligners, and finished with bonded retainers on the lower arch and a removable retainer for the upper.</p>
+                        <dl class="case-study-facts">
+                            <div><dt data-i18n="results.case.3.facts.specialist">Treated by</dt><dd data-i18n="results.case.3.facts.specialistVal">Dr. Santos</dd></div>
+                            <div><dt data-i18n="results.case.3.facts.duration">Duration</dt><dd data-i18n="results.case.3.facts.durationVal">About ten months</dd></div>
+                            <div><dt data-i18n="results.case.3.facts.visits">Visits</dt><dd data-i18n="results.case.3.facts.visitsVal">Twelve total</dd></div>
+                        </dl>
+                        <p class="case-study-caption" data-i18n="results.case.3.caption">Invisalign with bonded retention, before and after</p>
+                    </div>
+                </article>
+
+                <article class="case-study reveal" data-i="4" data-img="https://images.unsplash.com/photo-1594824476967-48c8b964ac31?w=1400&q=85">
+                    <div class="case-study-media">
+                        <div class="case-study-img"><img src="https://images.unsplash.com/photo-1594824476967-48c8b964ac31?w=1400&q=85" alt="Case five: endodontic retreatment" loading="lazy"></div>
+                    </div>
+                    <div class="case-study-body">
+                        <span class="case-study-num" data-i18n="results.case.4.num">Case five</span>
+                        <h3 data-i18n="results.case.4.title">A retreat of a failing root canal from another office.</h3>
+                        <p data-i18n="results.case.4.text">A patient referred in with persistent infection around a root canal done three years prior. The original treatment had missed a canal. Under the microscope, Dr. Rostova located the missed anatomy, retreated, and the lesion resolved within six months.</p>
+                        <dl class="case-study-facts">
+                            <div><dt data-i18n="results.case.4.facts.specialist">Treated by</dt><dd data-i18n="results.case.4.facts.specialistVal">Dr. Rostova</dd></div>
+                            <div><dt data-i18n="results.case.4.facts.duration">Duration</dt><dd data-i18n="results.case.4.facts.durationVal">Two visits</dd></div>
+                            <div><dt data-i18n="results.case.4.facts.visits">Visits</dt><dd data-i18n="results.case.4.facts.visitsVal">Two total</dd></div>
+                        </dl>
+                        <p class="case-study-caption" data-i18n="results.case.4.caption">Microscope-assisted retreatment, before and after healing</p>
+                    </div>
+                </article>
+
+                <article class="case-study reveal" data-i="5" data-img="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=1400&q=85">
+                    <div class="case-study-media">
+                        <div class="case-study-img"><img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=1400&q=85" alt="Case six: full-arch" loading="lazy"></div>
+                    </div>
+                    <div class="case-study-body">
+                        <span class="case-study-num" data-i18n="results.case.5.num">Case six</span>
+                        <h3 data-i18n="results.case.5.title">Four implants in the upper arch, same day.</h3>
+                        <p data-i18n="results.case.5.text">A patient in his sixties had been struggling with a loose upper partial. We extracted the remaining compromised teeth, placed four implants with a guided surgical protocol, and fitted a temporary fixed bridge the same day. The final restoration was placed four months later.</p>
+                        <dl class="case-study-facts">
+                            <div><dt data-i18n="results.case.5.facts.specialist">Treated by</dt><dd data-i18n="results.case.5.facts.specialistVal">Dr. Kim &amp; Dr. Vaughn</dd></div>
+                            <div><dt data-i18n="results.case.5.facts.duration">Duration</dt><dd data-i18n="results.case.5.facts.durationVal">About five months</dd></div>
+                            <div><dt data-i18n="results.case.5.facts.visits">Visits</dt><dd data-i18n="results.case.5.facts.visitsVal">Six total</dd></div>
+                        </dl>
+                        <p class="case-study-caption" data-i18n="results.case.5.caption">All-on-four protocol, same-day temporary bridge</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- TESTIMONIALS -->
+        <section class="section section-alt" id="test">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="kicker" data-i18n="results.test.kicker">In their own words</span>
+                    <h2 class="title" data-i18n-html="results.test.title">What patients say<br>after a few visits.</h2>
+                </div>
+                <div class="testimonials-grid">
+                    <article class="testimonial testimonial-large reveal" data-i="0">
+                        <p class="testimonial-text" data-i18n="results.test.items.0.text">"After three dentists and two consults, this was the only office that actually listened before opening a drawer."</p>
+                        <span class="testimonial-by" data-i18n="results.test.items.0.by">First-time patient</span>
+                    </article>
+                    <div class="testimonials-stack">
+                        <article class="testimonial reveal" data-i="1">
+                            <p class="testimonial-text" data-i18n="results.test.items.1.text">"My nine-year-old asks when she's going back to the dentist. That's all you need to know."</p>
+                            <span class="testimonial-by" data-i18n="results.test.items.1.by">Parent of a young patient</span>
+                        </article>
+                        <article class="testimonial reveal" data-i="2">
+                            <p class="testimonial-text" data-i18n="results.test.items.2.text">"The office doesn't feel like a clinic. The work feels like it was done by people who care."</p>
+                            <span class="testimonial-by" data-i18n="results.test.items.2.by">Long-term patient</span>
+                        </article>
+                        <article class="testimonial reveal" data-i="3">
+                            <p class="testimonial-text" data-i18n="results.test.items.3.text">"I came in terrified. I left wondering why I waited so long. Worth every dollar and every minute."</p>
+                            <span class="testimonial-by" data-i18n="results.test.items.3.by">Anxious patient</span>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- REFERENCES -->
+        <section class="section" id="ref">
+            <div class="container">
+                <div class="ref-block reveal">
+                    <div>
+                        <span class="kicker" data-i18n="results.ref.kicker">A note on references</span>
+                        <h2 data-i18n-html="results.ref.title">Talk to a patient who&rsquo;s<br>been through it.</h2>
+                        <p data-i18n="results.ref.text">Most of our long-term patients are open to a phone call with someone considering a similar treatment. If you'd like a reference, mention it at the consultation and we'll connect you with a patient whose case resembles yours.</p>
+                    </div>
+                    <a href="contact.html" class="btn btn-solid magnetic" data-i18n="nav.bookCta">Book a visit</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <div class="logo">Dentavia</div>
+                    <p data-i18n="footer.tagline">A small premium dental practice on Fifth Avenue, New York. Quiet, careful work for people who want it done well.</p>
+                </div>
+                <div class="footer-col">
+                    <h5 data-i18n="footer.explore">Explore</h5>
+                    <a href="about.html" data-i18n="nav.about">About</a>
+                    <a href="services.html" data-i18n="nav.treatments">Treatments</a>
+                    <a href="results.html" data-i18n="nav.results">Results</a>
+                    <a href="journal.html" data-i18n="nav.journal">Journal</a>
+                </div>
+                <div class="footer-col">
+                    <h5 data-i18n="footer.visit">Visit</h5>
+                    <a href="contact.html" data-i18n="nav.contact">Contact</a>
+                    <a href="tel:+12125550198">+1 (212) 555-0198</a>
+                    <a href="mailto:hello@dentavia.nyc">hello@dentavia.nyc</a>
+                    <span data-i18n-html="footer.addressShort">417 5th Ave, 9th Fl · NY 10001</span>
+                </div>
+                <div class="footer-col">
+                    <h5 data-i18n="footer.hours">Hours</h5>
+                    <span data-i18n-html="footer.hoursWeek">Mon – Fri · 8:00 – 18:00</span>
+                    <span data-i18n-html="footer.hoursSat">Saturday · 10:00 – 14:00</span>
+                    <span data-i18n="footer.closed" class="muted">Closed Sunday</span>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n-html="footer.copyright">&copy; 2026 Dentavia. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#" data-i18n="footer.privacy">Privacy</a>
+                    <a href="#" data-i18n="footer.terms">Terms</a>
+                    <a href="#" data-i18n="footer.imprint">Imprint</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/i18n.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/page-results.js"></script>
+</body>
+</html>

@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <meta name="description" content="The full menu at Dentavia. Smile design, implants, orthodontics, endodontics, restoration, oral surgery, hygiene, pediatric care — all under one roof on Fifth Avenue.">
+    <title>Treatments — Dentavia · Fifth Avenue, New York</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="services">
+
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <div id="loader">
+        <div class="loader-logo">Dentavia</div>
+        <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+    </div>
+
+    <div class="cookie" id="cookie">
+        <div class="cookie-inner">
+            <div class="cookie-text">
+                <h4 data-i18n="cookie.title">A small note about cookies</h4>
+                <p data-i18n="cookie.text">We use a few essential cookies to keep the site running and optional analytics to understand how it's used. You can accept or reject the optional ones.</p>
+            </div>
+            <div class="cookie-actions">
+                <button class="btn-text" id="cookieReject" data-i18n="cookie.reject">Reject</button>
+                <button class="btn btn-solid" id="cookieAccept" data-i18n="cookie.accept">Accept all</button>
+            </div>
+        </div>
+    </div>
+
+    <header class="header" id="header">
+        <div class="header-inner">
+            <a href="index.html" class="logo">Dentavia</a>
+            <nav class="nav">
+                <a href="about.html" class="nav-link" data-i18n="nav.about">About</a>
+                <a href="services.html" class="nav-link" data-i18n="nav.treatments">Treatments</a>
+                <a href="results.html" class="nav-link" data-i18n="nav.results">Results</a>
+                <a href="journal.html" class="nav-link" data-i18n="nav.journal">Journal</a>
+                <a href="#faq" class="nav-link" data-i18n="nav.faq">FAQ</a>
+                <a href="contact.html" class="nav-link" data-i18n="nav.contact">Contact</a>
+            </nav>
+            <div class="header-right">
+                <div class="lang-switch" id="langSwitch">
+                    <button data-lang="en" class="active">EN</button>
+                    <span class="lang-sep">·</span>
+                    <button data-lang="de">DE</button>
+                    <span class="lang-sep">·</span>
+                    <button data-lang="tr">TR</button>
+                </div>
+                <a href="contact.html" class="btn btn-solid header-cta" data-i18n="nav.book">Book</a>
+                <button class="burger" id="burger" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <nav class="mobile-nav">
+            <a href="about.html" data-i18n="nav.about">About</a>
+            <a href="services.html" data-i18n="nav.treatments">Treatments</a>
+            <a href="results.html" data-i18n="nav.results">Results</a>
+            <a href="journal.html" data-i18n="nav.journal">Journal</a>
+            <a href="#faq" data-i18n="nav.faq">FAQ</a>
+            <a href="contact.html" data-i18n="nav.contact">Contact</a>
+        </nav>
+        <a href="contact.html" class="btn btn-solid mobile-cta" data-i18n="nav.bookCta">Book a visit</a>
+        <div class="lang-switch lang-switch-mobile">
+            <button data-lang="en" class="active">EN</button>
+            <span class="lang-sep">·</span>
+            <button data-lang="de">DE</button>
+            <span class="lang-sep">·</span>
+            <button data-lang="tr">TR</button>
+        </div>
+    </div>
+
+    <main>
+
+        <!-- PAGE HEADER -->
+        <section class="page-head" id="head">
+            <div class="page-head-bg" style="background-image: url('https://images.unsplash.com/photo-1606811971618-4486d14f3f99?w=2000&q=85')"></div>
+            <div class="page-head-overlay"></div>
+            <div class="page-head-inner">
+                <nav class="breadcrumbs">
+                    <a href="index.html" data-i18n="common.crumb.home">Home</a>
+                    <span class="sep">/</span>
+                    <span class="current" data-i18n="services.head.crumb">Treatments</span>
+                </nav>
+                <span class="page-head-kicker" data-i18n="services.head.kicker">What we treat</span>
+                <h1 class="page-head-title" data-i18n-html="services.head.title">A full menu.<br>One specialist<br>at a time.</h1>
+                <p class="page-head-sub" data-i18n="services.head.sub">We do the work that other practices refer out. From a same-day cleaning to full-arch restoration, every plan starts with a conversation and ends with the same doctor you met on day one.</p>
+                <div class="page-head-meta">
+                    <div class="page-head-meta-item">
+                        <span class="key" data-i18n="services.head.meta.disciplines">Disciplines</span>
+                        <span class="val" data-i18n="services.head.meta.disciplinesVal">Eight in-house</span>
+                    </div>
+                    <div class="page-head-meta-item">
+                        <span class="key" data-i18n="services.head.meta.duration">First visit</span>
+                        <span class="val" data-i18n="services.head.meta.durationVal">About an hour</span>
+                    </div>
+                    <div class="page-head-meta-item">
+                        <span class="key" data-i18n="services.head.meta.consult">Free consult</span>
+                        <span class="val" data-i18n="services.head.meta.consultVal">For complex cases</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- JOURNEY TIMELINE -->
+        <section class="section" id="journey">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="kicker" data-i18n="services.journey.kicker">The arc of a visit</span>
+                    <h2 class="title" data-i18n-html="services.journey.title">What a course of<br>treatment actually feels like.</h2>
+                    <p class="lead" data-i18n="services.journey.text">A simple timeline — so you know what's coming, when, and how long it takes. Most patients tell us the worst part is the anticipation.</p>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-track"></div>
+                    <div class="timeline-step reveal" data-i="0">
+                        <div class="timeline-marker">A</div>
+                        <div class="timeline-when" data-i18n="services.journey.steps.0.when">Same week</div>
+                        <h3 data-i18n="services.journey.steps.0.title">Discovery call</h3>
+                        <p data-i18n="services.journey.steps.0.desc">A short call so we can match you to the right specialist and answer the basic questions — no forms, no commitment.</p>
+                    </div>
+                    <div class="timeline-step reveal" data-i="1">
+                        <div class="timeline-marker">B</div>
+                        <div class="timeline-when" data-i18n="services.journey.steps.1.when">Within 10 days</div>
+                        <h3 data-i18n="services.journey.steps.1.title">First visit</h3>
+                        <p data-i18n="services.journey.steps.1.desc">A 60-minute conversation, full imaging, a written plan, and an itemized cost. You leave with the answers, not a quote to think about.</p>
+                    </div>
+                    <div class="timeline-step reveal" data-i="2">
+                        <div class="timeline-marker">C</div>
+                        <div class="timeline-when" data-i18n="services.journey.steps.2.when">One or more visits</div>
+                        <h3 data-i18n="services.journey.steps.2.title">Treatment</h3>
+                        <p data-i18n="services.journey.steps.2.desc">Same specialist throughout, with surgical guides, microscope-enhanced work, and same-day crowns when possible.</p>
+                    </div>
+                    <div class="timeline-step reveal" data-i="3">
+                        <div class="timeline-marker">D</div>
+                        <div class="timeline-when" data-i18n="services.journey.steps.3.when">Two weeks, then as needed</div>
+                        <h3 data-i18n="services.journey.steps.3.title">Aftercare</h3>
+                        <p data-i18n="services.journey.steps.3.desc">A direct line to the doctor who treated you. We don't put you through a call center to ask how it's going.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TABS -->
+        <section class="section section-alt" id="tabs-section">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="kicker" data-i18n="services.tabs.kicker">The disciplines</span>
+                    <h2 class="title" data-i18n-html="services.tabs.title">Pick a treatment,<br>see how we do it.</h2>
+                    <p class="lead" data-i18n="services.tabs.text">Every discipline is led by a board-certified specialist on staff. No referrals, no hand-offs, no waiting for someone else's schedule.</p>
+                </div>
+                <div class="tabs" id="tabs">
+                    <div class="tabs-nav">
+                        <button class="tabs-nav-item active" data-i="0" data-i18n="services.tabs.0">Smile design</button>
+                        <button class="tabs-nav-item" data-i="1" data-i18n="services.tabs.1">Implants</button>
+                        <button class="tabs-nav-item" data-i="2" data-i18n="services.tabs.2">Orthodontics</button>
+                        <button class="tabs-nav-item" data-i="3" data-i18n="services.tabs.3">Endodontics</button>
+                        <button class="tabs-nav-item" data-i="4" data-i18n="services.tabs.4">Restoration</button>
+                        <button class="tabs-nav-item" data-i="5" data-i18n="services.tabs.5">Surgery</button>
+                        <button class="tabs-nav-item" data-i="6" data-i18n="services.tabs.6">Hygiene</button>
+                        <button class="tabs-nav-item" data-i="7" data-i18n="services.tabs.7">Pediatric</button>
+                    </div>
+
+                    <div class="tabs-pane active" data-i="0">
+                        <div class="grid-2">
+                            <div class="text-block">
+                                <span class="kicker" data-i18n="services.tab.0.kicker">Cosmetic dentistry</span>
+                                <h3 data-i18n="services.tab.0.title">Smile design</h3>
+                                <p data-i18n="services.tab.0.desc">A smile that looks like the one you always wished you had. Veneers, whitening, gum contouring, bonding — designed on a screen and tried in your mouth before we touch a tooth.</p>
+                                <ul class="tab-details">
+                                    <li><span class="td-key" data-i18n="services.tab.indications">Indications</span><span data-i18n="services.tab.0.indications">Worn edges, discoloration that doesn't respond to whitening, uneven shapes, gummy smile, small chips from grinding.</span></li>
+                                    <li><span class="td-key" data-i18n="services.tab.process">Process</span><span data-i18n="services.tab.0.process">Mock-up, try-in, two visits for the final ceramics, and a follow-up at two weeks.</span></li>
+                                    <li><span class="td-key" data-i18n="services.tab.recovery">Recovery</span><span data-i18n="services.tab.0.recovery">None for veneers and bonding. Whitening may cause one day of sensitivity.</span></li>
+                                </ul>
+                            </div>
+                            <div class="tab-facts">
+                                <div class="tab-fact"><span data-i18n="services.tab.fact.duration">Duration</span><strong data-i18n="services.tab.0.facts.duration">Two to four visits</strong></div>
+                                <div class="tab-fact"><span data-i18n="services.tab.fact.anaesthesia">Anaesthesia</span><strong data-i18n="services.tab.0.facts.anaesthesia">Local, when needed</strong></div>
+                                <div class="tab-fact"><span data-i18n="services.tab.fact.longevity">Longevity</span><strong data-i18n="services.tab.0.facts.longevity">Ten to fifteen years</strong></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tabs-pane" data-i="1">
+                        <div class="grid-2">
+                            <div class="text-block">
+                                <span class="kicker" data-i18n="services.tab.1.kicker">Surgical restoration</span>
+                                <h3 data-i18n="services.tab.1.title">Dental implants</h3>
+                                <p data-i18n="services.tab.1.desc">A titanium root, a custom abutment, and a ceramic crown that looks like the tooth next to it. Planned in 3D, placed with a surgical guide, restored by the same specialist from start to finish.</p>
+                                <ul class="tab-details">
+                                    <li><span class="td-key" data-i18n="services.tab.indications">Indications</span><span data-i18n="services.tab.1.indications">Single missing tooth, multiple adjacent, full-arch rehabilitation, ill-fitting dentures, bone loss after long absence.</span></li>
+                                    <li><span class="td-key" data-i18n="services.tab.process">Process</span><span data-i18n="services.tab.1.process">3D scan, surgical guide, implant placement, healing period of three to four months, then the final crown.</span></li>
+                                    <li><span class="td-key" data-i18n="services.tab.recovery">Recovery</span><span data-i18n="services.tab.1.recovery">A few days of mild discomfort. Most patients return to work the next day.</span></li>
+                                </ul>
+                            </div>
+                            <div class="tab-facts">
+                                <div class="tab-fact"><span data-i18n="services.tab.fact.duration">Duration</span><strong data-i18n="services.tab.1.facts.duration">Three to six months</strong></div>
+                                <div class="tab-fact"><span data-i18n="services.tab.fact.anaesthesia">Anaesthesia</span><strong data-i18n="services.tab.1.facts.anaesthesia">Local, with sedation available</strong></div>
+                                <div class="tab-fact"><span data-i18n="services.tab.fact.longevity">Longevity</span><strong data-i18n="services.tab.1.facts.longevity">Lifetime with maintenance</strong></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tabs-pane" data-i="2">
+                        <div class="grid-2">
+                            <div class="text-block">
+                                <span class="kicker" data-i18n="services.tab.2.kicker">Tooth alignment</span>
+                                <h3 data-i18n="services.tab.2.title">Orthodontics</h3>
+                                <p data-i18n="services.tab.2.desc">Invisalign and self-ligating braces for adult and teen patients. Treatment plans designed with retention in mind from day one — so the result lasts.</p>
+                                <ul class="tab-details">
+                                    <li><span class="td-key" data-i18n="services.tab.indications">Indications</span><span data-i18n="services.tab.2.indications">Crowding, spacing, bite issues, relapse from earlier treatment, pre-restorative alignment.</span></li>
+                                    <li><span class="td-key" data-i18n="services.tab.process">Process</span><span data-i18n="services.tab.2.process">Digital scan, treatment preview, aligner delivery every two weeks, retainers at the end.</span></li>
+                                    <li><span class="td-key" data-i18n="services.tab.recovery">Recovery</span><span data-i18n="services.tab.2.recovery">No downtime. Mild pressure for a day or two after each aligner change.</span></li>
+                                </ul>
+                            </div>
+                            <div class="tab-facts">
+                                <div class="tab-fact"><span data-i18n="services.tab.fact.duration">Duration</span><strong data-i18n="services.tab.2.facts.duration">Six to twenty-four months</strong></div>
+                                <div class="tab-fact"><span data-i18n="services.tab.fact.anaesthesia">Anaesthesia</span><strong data-i18n="services.tab.2.facts.anaesthesia">None</strong></div>
+                                <div class="tab-fact"><span data-i18n="services.tab.fact.longevity">Longevity</span><strong data-i18n="services.tab.2.facts.longevity">Permanent with retention</strong></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tabs-pane" data-i="3">
+                        <div class="grid-2">
+                            <div class="text-block">
+                                <span class="kicker" data-i18n="services.tab.3.kicker">Root canal therapy</span>
+                                <h3 data-i18n="services.tab.3.title">Endodontics</h3>
+                                <p data-i18n="services.tab.3.desc">Microscope-enhanced root canal therapy for teeth other offices have given up on. We accept referred cases from across the region.</p>
+                                <ul class="tab-details">
+                                    <li><span class="td-key" data-i18n="services.tab.indications">Indications</span><span data-i18n="services.tab.3.indications">Deep decay reaching the nerve, persistent infection, failed prior root canal, cracked tooth with pulp involvement.</span></li>
+                                    <li><span class="td-key" data-i18n="services.tab.process">Process</span><span data-i18n="services.tab.3.process">Microscope examination, isolation, cleaning, shaping, and sealing of the canal system in one or two visits.</span></li>
+                                    <li><span class="td-key" data-i18n="services.tab.recovery">Recovery</span><span data-i18n="services.tab.3.recovery">Mild tenderness for a day or two. Most patients return to normal activities immediately.</span></li>
+                                </ul>
+                            </div>
+                            <div class="tab-facts">
+                                <div class="tab-fact"><span data-i18n="services.tab.fact.duration">Duration</span><strong data-i18n="services.tab.3.facts.duration">One to two visits</strong></div>
+                                <div class="tab-fact"><span data-i18n="services.tab.fact.anaesthesia">Anaesthesia</span><strong data-i18n="services.tab.3.facts.anaesthesia">Local</strong></div>
+                                <div class="tab-fact"><span data-i18n="services.tab.fact.longevity">Longevity</span><strong data-i18n="services.tab.3.facts.longevity">Lifetime with crown</strong></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tabs-pane" data-i="4">
+                        <div class="grid-2">
+                            <div class="text-block">
+                                <span class="kicker" data-i18n="services.tab.4.kicker">Crowns, bridges, onlays</span>
+                                <h3 data-i18n="services.tab.4.title">Restoration</h3>
+                                <p data-i18n="services.tab.4.desc">Same-day crowns and onlays designed and milled in-house with our CEREC system. No temporary, no second visit, no goop.</p>
+                                <ul class="tab-details">
+                                    <li><span class="td-key" data-i18n="services.tab.indications">Indications</span><span data-i18n="services.tab.4.indications">Large cavities, cracked teeth, replacement of old failing restorations, post-implant crowns.</span></li>
+                                    <li><span class="td-key" data-i18n="services.tab.process">Process</span><span data-i18n="services.tab.4.process">Digital scan, in-house design, milling, glaze, fit, and cement — often in a single appointment.</span></li>
+                                    <li><span class="td-key" data-i18n="services.tab.recovery">Recovery</span><span data-i18n="services.tab.4.recovery">None. You leave with a permanent restoration.</span></li>
+                                </ul>
+                            </div>
+                            <div class="tab-facts">
+                                <div class="tab-fact"><span data-i18n="services.tab.fact.duration">Duration</span><strong data-i18n="services.tab.4.facts.duration">A single visit</strong></div>
+                                <div class="tab-fact"><span data-i18n="services.tab.fact.anaesthesia">Anaesthesia</span><strong data-i18n="services.tab.4.facts.anaesthesia">Local</strong></div>
+                                <div class="tab-fact"><span data-i18n="services.tab.fact.longevity">Longevity</span><strong data-i18n="services.tab.4.facts.longevity">Ten to twenty years</strong></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tabs-pane" data-i="5">
+                        <div class="grid-2">
+                            <div class="text-block">
+                                <span class="kicker" data-i18n="services.tab.5.kicker">Extractions, grafts, soft tissue</span>
+                                <h3 data-i18n="services.tab.5.title">Oral surgery</h3>
+                                <p data-i18n="services.tab.5.desc">Wisdom teeth, complex extractions, bone grafts, soft-tissue grafts, and pre-implant preparation. Diode-laser-assisted for faster healing.</p>
+                                <ul class="tab-details">
+                                    <li><span class="td-key" data-i18n="services.tab.indications">Indications</span><span data-i18n="services.tab.5.indications">Impacted wisdom teeth, severely damaged teeth beyond restoration, bone loss, gum recession.</span></li>
+                                    <li><span class="td-key" data-i18n="services.tab.process">Process</span><span data-i18n="services.tab.5.process">3D imaging, sedation if requested, the procedure itself, and a follow-up call from the surgeon.</span></li>
+                                    <li><span class="td-key" data-i18n="services.tab.recovery">Recovery</span><span data-i18n="services.tab.5.recovery">Two to seven days depending on the case. Most patients return to normal activities within 48 hours.</span></li>
+                                </ul>
+                            </div>
+                            <div class="tab-facts">
+                                <div class="tab-fact"><span data-i18n="services.tab.fact.duration">Duration</span><strong data-i18n="services.tab.5.facts.duration">One visit</strong></div>
+                                <div class="tab-fact"><span data-i18n="services.tab.fact.anaesthesia">Anaesthesia</span><strong data-i18n="services.tab.5.facts.anaesthesia">Local or sedation</strong></div>
+                                <div class="tab-fact"><span data-i18n="services.tab.fact.longevity">Longevity</span><strong data-i18n="services.tab.5.facts.longevity">Permanent</strong></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tabs-pane" data-i="6">
+                        <div class="grid-2">
+                            <div class="text-block">
+                                <span class="kicker" data-i18n="services.tab.6.kicker">Preventive care</span>
+                                <h3 data-i18n="services.tab.6.title">Hygiene</h3>
+                                <p data-i18n="services.tab.6.desc">A cleaning worth the trip. The same hygienist you saw last time, using ultrasonic and hand instrumentation, with a focus on early detection.</p>
+                                <ul class="tab-details">
+                                    <li><span class="td-key" data-i18n="services.tab.indications">Indications</span><span data-i18n="services.tab.6.indications">Every six months for most adults. Every four months for patients with a history of gum disease.</span></li>
+                                    <li><span class="td-key" data-i18n="services.tab.process">Process</span><span data-i18n="services.tab.6.process">Exam, scaling, polishing, fluoride if indicated, and a home-care plan that's actually usable.</span></li>
+                                    <li><span class="td-key" data-i18n="services.tab.recovery">Recovery</span><span data-i18n="services.tab.6.recovery">None.</span></li>
+                                </ul>
+                            </div>
+                            <div class="tab-facts">
+                                <div class="tab-fact"><span data-i18n="services.tab.fact.duration">Duration</span><strong data-i18n="services.tab.6.facts.duration">About an hour</strong></div>
+                                <div class="tab-fact"><span data-i18n="services.tab.fact.anaesthesia">Anaesthesia</span><strong data-i18n="services.tab.6.facts.anaesthesia">None</strong></div>
+                                <div class="tab-fact"><span data-i18n="services.tab.fact.longevity">Longevity</span><strong data-i18n="services.tab.6.facts.longevity">Ongoing</strong></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tabs-pane" data-i="7">
+                        <div class="grid-2">
+                            <div class="text-block">
+                                <span class="kicker" data-i18n="services.tab.7.kicker">For our youngest patients</span>
+                                <h3 data-i18n="services.tab.7.title">Pediatric care</h3>
+                                <p data-i18n="services.tab.7.desc">The first dental experiences set the tone for a lifetime. We go slow, we explain everything, and we never make a child feel bad for being nervous.</p>
+                                <ul class="tab-details">
+                                    <li><span class="td-key" data-i18n="services.tab.indications">Indications</span><span data-i18n="services.tab.7.indications">First visit by age one, then routine check-ups, sealants, fluoride, and interceptive orthodontics when needed.</span></li>
+                                    <li><span class="td-key" data-i18n="services.tab.process">Process</span><span data-i18n="services.tab.7.process">A tour of the room, a count of the teeth, gentle cleaning if appropriate, and a take-home plan for parents.</span></li>
+                                    <li><span class="td-key" data-i18n="services.tab.recovery">Recovery</span><span data-i18n="services.tab.7.recovery">None. Most children ask when they're coming back.</span></li>
+                                </ul>
+                            </div>
+                            <div class="tab-facts">
+                                <div class="tab-fact"><span data-i18n="services.tab.fact.duration">Duration</span><strong data-i18n="services.tab.7.facts.duration">30 to 45 minutes</strong></div>
+                                <div class="tab-fact"><span data-i18n="services.tab.fact.anaesthesia">Anaesthesia</span><strong data-i18n="services.tab.7.facts.anaesthesia">None</strong></div>
+                                <div class="tab-fact"><span data-i18n="services.tab.fact.longevity">Longevity</span><strong data-i18n="services.tab.7.facts.longevity">Foundation for life</strong></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- COMPARISON TABLE -->
+        <section class="section" id="compare">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="kicker" data-i18n="services.compare.kicker">A clear-eyed view</span>
+                    <h2 class="title" data-i18n-html="services.compare.title">Implants vs bridges<br>vs dentures.</h2>
+                    <p class="lead" data-i18n="services.compare.text">Patients often come in thinking they have one option. There are usually three — here's an honest comparison, with the trade-offs of each laid out side by side.</p>
+                </div>
+                <div class="reveal">
+                    <table class="compare-table">
+                        <thead>
+                            <tr>
+                                <th data-i18n="services.compare.headers.option">Option</th>
+                                <th data-i18n="services.compare.headers.implant">Implant</th>
+                                <th data-i18n="services.compare.headers.bridge">Bridge</th>
+                                <th data-i18n="services.compare.headers.denture">Denture</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td data-i18n="services.compare.row.0.label">Effect on neighboring teeth</td>
+                                <td data-i18n="services.compare.row.0.implant">None — stands alone</td>
+                                <td data-i18n="services.compare.row.0.bridge">Two healthy teeth ground down</td>
+                                <td data-i18n="services.compare.row.0.denture">None</td>
+                            </tr>
+                            <tr>
+                                <td data-i18n="services.compare.row.1.label">Longevity</td>
+                                <td data-i18n="services.compare.row.1.implant">Lifetime with care</td>
+                                <td data-i18n="services.compare.row.1.bridge">Ten to fifteen years</td>
+                                <td data-i18n="services.compare.row.1.denture">Refit every few years</td>
+                            </tr>
+                            <tr>
+                                <td data-i18n="services.compare.row.2.label">Bone preservation</td>
+                                <td data-i18n="services.compare.row.2.implant">Yes — root preserves bone</td>
+                                <td data-i18n="services.compare.row.2.bridge">No — bone continues to recede</td>
+                                <td data-i18n="services.compare.row.2.denture">No — accelerates loss</td>
+                            </tr>
+                            <tr>
+                                <td data-i18n="services.compare.row.3.label">Cleaning</td>
+                                <td data-i18n="services.compare.row.3.implant">Brush and floss like natural</td>
+                                <td data-i18n="services.compare.row.3.bridge">Special floss threader</td>
+                                <td data-i18n="services.compare.row.3.denture">Removed nightly</td>
+                            </tr>
+                            <tr>
+                                <td data-i18n="services.compare.row.4.label">Upfront cost</td>
+                                <td data-i18n="services.compare.row.4.implant">Higher</td>
+                                <td data-i18n="services.compare.row.4.bridge">Moderate</td>
+                                <td data-i18n="services.compare.row.4.denture">Lower</td>
+                            </tr>
+                            <tr>
+                                <td data-i18n="services.compare.row.5.label">Time to completion</td>
+                                <td data-i18n="services.compare.row.5.implant">Three to six months</td>
+                                <td data-i18n="services.compare.row.5.bridge">Two to three weeks</td>
+                                <td data-i18n="services.compare.row.5.denture">Two to six weeks</td>
+                            </tr>
+                            <tr>
+                                <td data-i18n="services.compare.row.6.label">Best for</td>
+                                <td data-i18n="services.compare.row.6.implant">Single tooth, full arch, long term</td>
+                                <td data-i18n="services.compare.row.6.bridge">Adjacent teeth already crowned</td>
+                                <td data-i18n="services.compare.row.6.denture">Multiple missing, budget conscious</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- PULL QUOTE -->
+        <section class="pull-quote">
+            <div class="pull-quote-inner">
+                <span class="pull-quote-mark">&ldquo;</span>
+                <p class="pull-quote-text" data-i18n-html="services.sticky.quote">A first visit that&rsquo;s mostly a conversation.<br>The rest follows from that.</p>
+            </div>
+        </section>
+
+        <!-- INVESTMENT -->
+        <section class="section" id="invest">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="kicker" data-i18n="services.invest.kicker">The cost question</span>
+                    <h2 class="title" data-i18n-html="services.invest.title">We&rsquo;ll never surprise you<br>with the bill.</h2>
+                    <p class="lead" data-i18n="services.invest.text">Pricing in dentistry is famously opaque. We do the opposite. Every plan comes with a written, itemized quote before any work begins. We'll always show you the cheaper options when they exist. And we'll never recommend treatment you don't need.</p>
+                </div>
+                <ul class="principles">
+                    <li class="principle reveal" data-i="0">
+                        <span class="principle-marker">A</span>
+                        <div>
+                            <h3 data-i18n="services.invest.point.0.title">Plans before prices</h3>
+                            <p data-i18n="services.invest.point.0.desc">You see the diagnosis, the recommendation, and the cost in writing. Then you decide — not under the light, not under time pressure.</p>
+                        </div>
+                    </li>
+                    <li class="principle reveal" data-i="1">
+                        <span class="principle-marker">B</span>
+                        <div>
+                            <h3 data-i18n="services.invest.point.1.title">Itemized, every time</h3>
+                            <p data-i18n="services.invest.point.1.desc">Each procedure on its own line. Each option with its own price. Nothing bundled, nothing vague, nothing added at the end.</p>
+                        </div>
+                    </li>
+                    <li class="principle reveal" data-i="2">
+                        <span class="principle-marker">C</span>
+                        <div>
+                            <h3 data-i18n="services.invest.point.2.title">Options, not upsells</h3>
+                            <p data-i18n="services.invest.point.2.desc">There's almost always more than one way to treat a problem. We'll show you the conservative option, the mid-range, and the most comprehensive — and let you choose.</p>
+                        </div>
+                    </li>
+                    <li class="principle reveal" data-i="3">
+                        <span class="principle-marker">D</span>
+                        <div>
+                            <h3 data-i18n="services.invest.point.3.title">Financing, when it helps</h3>
+                            <p data-i18n="services.invest.point.3.desc">For treatment over a certain threshold, we offer 0% financing through a third party. The all-cash price is always lower — we'll show you both before you commit.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="section section-alt" id="faq">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="kicker" data-i18n="services.faq.kicker">Common questions</span>
+                    <h2 class="title" data-i18n-html="services.faq.title">Things people ask<br>before they book.</h2>
+                </div>
+                <div class="faq-list">
+                    <details class="faq-item reveal">
+                        <summary><span data-i18n="services.faq.items.0.q">Will I see the same doctor every time?</span><span class="faq-icon">+</span></summary>
+                        <div class="faq-answer"><p data-i18n="services.faq.items.0.a">Yes. The specialist you meet at consultation is the specialist who treats you through the final restoration. We do not rotate providers or hand off to junior associates.</p></div>
+                    </details>
+                    <details class="faq-item reveal">
+                        <summary><span data-i18n="services.faq.items.1.q">Do you offer same-day crowns?</span><span class="faq-icon">+</span></summary>
+                        <div class="faq-answer"><p data-i18n="services.faq.items.1.a">Yes. Our in-house CEREC system lets us design, mill, and seat a permanent crown in a single visit for most cases. No temporaries, no second appointment, no goop in your mouth.</p></div>
+                    </details>
+                    <details class="faq-item reveal">
+                        <summary><span data-i18n="services.faq.items.2.q">How do I know which treatment I need?</span><span class="faq-icon">+</span></summary>
+                        <div class="faq-answer"><p data-i18n="services.faq.items.2.a">You don't have to know. The first visit is a full exam and a conversation. We'll lay out what we see, what your options are, and what each one involves — then you decide what's right for you.</p></div>
+                    </details>
+                    <details class="faq-item reveal">
+                        <summary><span data-i18n="services.faq.items.3.q">Can I combine treatments into one plan?</span><span class="faq-icon">+</span></summary>
+                        <div class="faq-answer"><p data-i18n="services.faq.items.3.a">Yes. Many patients come in needing more than one thing — a cleaning, an implant, and some veneers, for example. We'll sequence the work so it makes sense clinically and financially.</p></div>
+                    </details>
+                    <details class="faq-item reveal">
+                        <summary><span data-i18n="services.faq.items.4.q">What if I'm anxious about the visit?</span><span class="faq-icon">+</span></summary>
+                        <div class="faq-answer"><p data-i18n="services.faq.items.4.a">You're not alone — about a third of our patients describe themselves as anxious at the first call. We go slowly, we explain everything, and we offer sedation for longer procedures. You're in control of the pace.</p></div>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="section" id="cta">
+            <div class="container">
+                <div class="cta-block reveal">
+                    <h2 data-i18n="services.cta.title">Ready to plan your first visit?</h2>
+                    <p data-i18n="services.cta.text">A 60-minute conversation, a full set of images, and a written plan — before you commit to anything.</p>
+                    <div class="cta-actions">
+                        <a href="contact.html" class="btn btn-solid magnetic" data-i18n="nav.bookCta">Book a visit</a>
+                        <a href="about.html" class="btn btn-ghost" data-i18n="services.cta.alt">Meet the team</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <div class="logo">Dentavia</div>
+                    <p data-i18n="footer.tagline">A small premium dental practice on Fifth Avenue, New York. Quiet, careful work for people who want it done well.</p>
+                </div>
+                <div class="footer-col">
+                    <h5 data-i18n="footer.explore">Explore</h5>
+                    <a href="about.html" data-i18n="nav.about">About</a>
+                    <a href="services.html" data-i18n="nav.treatments">Treatments</a>
+                    <a href="results.html" data-i18n="nav.results">Results</a>
+                    <a href="journal.html" data-i18n="nav.journal">Journal</a>
+                </div>
+                <div class="footer-col">
+                    <h5 data-i18n="footer.visit">Visit</h5>
+                    <a href="contact.html" data-i18n="nav.contact">Contact</a>
+                    <a href="tel:+12125550198">+1 (212) 555-0198</a>
+                    <a href="mailto:hello@dentavia.nyc">hello@dentavia.nyc</a>
+                    <span data-i18n-html="footer.addressShort">417 5th Ave, 9th Fl · NY 10001</span>
+                </div>
+                <div class="footer-col">
+                    <h5 data-i18n="footer.hours">Hours</h5>
+                    <span data-i18n-html="footer.hoursWeek">Mon – Fri · 8:00 – 18:00</span>
+                    <span data-i18n-html="footer.hoursSat">Saturday · 10:00 – 14:00</span>
+                    <span data-i18n="footer.closed" class="muted">Closed Sunday</span>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n-html="footer.copyright">&copy; 2026 Dentavia. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#" data-i18n="footer.privacy">Privacy</a>
+                    <a href="#" data-i18n="footer.terms">Terms</a>
+                    <a href="#" data-i18n="footer.imprint">Imprint</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/i18n.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/page-services.js"></script>
+</body>
+</html>
