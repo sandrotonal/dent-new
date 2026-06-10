@@ -84,7 +84,7 @@
         if (st.closeTimer) clearTimeout(st.closeTimer);
         st.state = 'idle';
         st.crackProgress = 0;
-        card.classList.remove('cracking', 'open', 'fallen');
+        card.classList.remove('cracking', 'open');
         clearCracks();
         bar.style.width = '0%';
         bar.classList.remove('damaged');
@@ -107,11 +107,9 @@
             clearInterval(st.crackTimer);
             bar.style.width = '100%';
             bar.classList.add('damaged');
-            st.fallTimer = setTimeout(() => {
-              st.state = 'fallen';
-              card.classList.add('fallen');
-              st.closeTimer = setTimeout(() => resetCard(), 2000);
-            }, 500);
+            st.state = 'open';
+            card.classList.remove('cracking');
+            card.classList.add('open');
           }
         }, 80);
       }

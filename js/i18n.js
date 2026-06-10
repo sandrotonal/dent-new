@@ -354,6 +354,7 @@ window.DENTAVIA_I18N = {
     'services.visual.kicker': 'At a glance',
     'services.visual.title': 'All treatments<br>in one view.',
     'services.visual.text': 'Swipe or click through every discipline available in-house. Each one is led by a board-certified specialist on staff.',
+    'services.visual.lead': 'Every treatment follows the same principle — careful planning, precise execution, genuine follow-through.',
     'services.visual.0.title': 'Smile design',
     'services.visual.0.desc': 'Veneers, whitening, gum contouring - designed on a screen and tried in before we touch a tooth.',
     'services.visual.1.title': 'Implants',

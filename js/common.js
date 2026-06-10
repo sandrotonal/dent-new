@@ -212,21 +212,6 @@
     });
   }
 
-  // LOADER
-  const loader = document.getElementById('loader');
-  const fill = document.querySelector('.loader-bar-fill');
-  if (loader && fill) {
-    document.documentElement.style.overflow = 'hidden';
-    setTimeout(() => {
-      fill.style.transition = 'width 0.6s ease';
-      fill.style.width = '100%';
-      setTimeout(() => {
-        loader.classList.add('hidden');
-        document.documentElement.style.overflow = '';
-      }, 700);
-    }, 100);
-  }
-
   // INIT
   applyLang(currentLang);
   updateHeader();
