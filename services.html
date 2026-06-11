@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -9,6 +9,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
 </head>
 <body data-page="services">
 
@@ -33,8 +34,11 @@
             <nav class="nav">
                 <a href="about.html" class="nav-link" data-i18n="nav.about">About</a>
                 <a href="services.html" class="nav-link" data-i18n="nav.treatments">Treatments</a>
+                <a href="index.html#process" class="nav-link" data-i18n="nav.process">Process</a>
+                <a href="about.html#team" class="nav-link" data-i18n="nav.team">Team</a>
                 <a href="results.html" class="nav-link" data-i18n="nav.results">Results</a>
                 <a href="journal.html" class="nav-link" data-i18n="nav.journal">Journal</a>
+                <a href="index.html#faq" class="nav-link" data-i18n="nav.faq">FAQ</a>
                 <a href="contact.html" class="nav-link" data-i18n="nav.contact">Contact</a>
             </nav>
             <div class="header-right">
@@ -57,8 +61,11 @@
         <nav class="mobile-nav">
             <a href="about.html" data-i18n="nav.about">About</a>
             <a href="services.html" data-i18n="nav.treatments">Treatments</a>
+            <a href="index.html#process" data-i18n="nav.process">Process</a>
+            <a href="about.html#team" data-i18n="nav.team">Team</a>
             <a href="results.html" data-i18n="nav.results">Results</a>
             <a href="journal.html" data-i18n="nav.journal">Journal</a>
+            <a href="index.html#faq" data-i18n="nav.faq">FAQ</a>
             <a href="contact.html" data-i18n="nav.contact">Contact</a>
         </nav>
         <a href="contact.html" class="btn btn-solid mobile-cta" data-i18n="nav.bookCta">Book a visit</a>
@@ -141,17 +148,38 @@
             </div>
         </section>
 
-        <!-- FAN STACK (CardStack adaptation) -->
+        <!-- TREATMENT PICKER (zero layout shift) -->
         <section class="section section-alt" id="visual">
             <div class="container">
                 <div class="section-head reveal">
                     <span class="kicker" data-i18n="services.visual.kicker">At a glance</span>
                     <h2 class="title" data-i18n-html="services.visual.title">All treatments<br>in one view.</h2>
-                    <p class="lead" data-i18n="services.visual.text">Swipe or click through every discipline available in-house. Each one is led by a board-certified specialist on staff.</p>
+                    <p class="lead" data-i18n="services.visual.text">Click any discipline to learn more. Each one is led by a board-certified specialist on staff.</p>
                 </div>
-                <div class="fan-stack reveal" id="fanStack">
-                    <div class="fan-stage" id="fanStage"></div>
-                    <div class="fan-dots" id="fanDots"></div>
+                <div class="tpicker reveal" id="tpicker">
+                    <div class="tpicker-list" role="tablist">
+                        <button class="tpicker-btn active" role="tab" aria-selected="true" data-tp="0"><span class="tpicker-num">I</span><span class="tpicker-label" data-i18n="services.visual.0.title">Smile design</span><span class="tpicker-arrow">→</span></button>
+                        <button class="tpicker-btn" role="tab" aria-selected="false" data-tp="1"><span class="tpicker-num">II</span><span class="tpicker-label" data-i18n="services.visual.1.title">Dental implants</span><span class="tpicker-arrow">→</span></button>
+                        <button class="tpicker-btn" role="tab" aria-selected="false" data-tp="2"><span class="tpicker-num">III</span><span class="tpicker-label" data-i18n="services.visual.2.title">Orthodontics</span><span class="tpicker-arrow">→</span></button>
+                        <button class="tpicker-btn" role="tab" aria-selected="false" data-tp="3"><span class="tpicker-num">IV</span><span class="tpicker-label" data-i18n="services.visual.3.title">Preventive care</span><span class="tpicker-arrow">→</span></button>
+                        <button class="tpicker-btn" role="tab" aria-selected="false" data-tp="4"><span class="tpicker-num">V</span><span class="tpicker-label" data-i18n="services.visual.4.title">Oral surgery</span><span class="tpicker-arrow">→</span></button>
+                        <button class="tpicker-btn" role="tab" aria-selected="false" data-tp="5"><span class="tpicker-num">VI</span><span class="tpicker-label" data-i18n="services.visual.5.title">Periodontics</span><span class="tpicker-arrow">→</span></button>
+                        <button class="tpicker-btn" role="tab" aria-selected="false" data-tp="6"><span class="tpicker-num">VII</span><span class="tpicker-label" data-i18n="services.visual.6.title">Endodontics</span><span class="tpicker-arrow">→</span></button>
+                        <button class="tpicker-btn" role="tab" aria-selected="false" data-tp="7"><span class="tpicker-num">VIII</span><span class="tpicker-label" data-i18n="services.visual.7.title">Pediatric dentistry</span><span class="tpicker-arrow">→</span></button>
+                    </div>
+                    <div class="tpicker-panel-wrap">
+                        <div class="tpicker-progress"><div class="tpicker-progress-bar" id="tpickerBar"></div></div>
+                        <div class="tpicker-panels" id="tpickerPanels">
+                            <div class="tpicker-panel active" data-tp="0"><span class="tpicker-panel-num">I</span><h3 class="tpicker-panel-title" data-i18n="services.visual.0.title">Smile design</h3><p class="tpicker-panel-desc" data-i18n="services.visual.0.desc">Veneers and restorations designed to match your face.</p><a href="contact.html" class="btn btn-solid tpicker-cta" data-i18n="services.visual.cta">Book a consultation</a></div>
+                            <div class="tpicker-panel" data-tp="1"><span class="tpicker-panel-num">II</span><h3 class="tpicker-panel-title" data-i18n="services.visual.1.title">Dental implants</h3><p class="tpicker-panel-desc" data-i18n="services.visual.1.desc">Permanent surgical tooth replacements.</p><a href="contact.html" class="btn btn-solid tpicker-cta" data-i18n="services.visual.cta">Book a consultation</a></div>
+                            <div class="tpicker-panel" data-tp="2"><span class="tpicker-panel-num">III</span><h3 class="tpicker-panel-title" data-i18n="services.visual.2.title">Orthodontics</h3><p class="tpicker-panel-desc" data-i18n="services.visual.2.desc">Clear aligners and modern braces.</p><a href="contact.html" class="btn btn-solid tpicker-cta" data-i18n="services.visual.cta">Book a consultation</a></div>
+                            <div class="tpicker-panel" data-tp="3"><span class="tpicker-panel-num">IV</span><h3 class="tpicker-panel-title" data-i18n="services.visual.3.title">Preventive care</h3><p class="tpicker-panel-desc" data-i18n="services.visual.3.desc">Regular check-ups and hygiene.</p><a href="contact.html" class="btn btn-solid tpicker-cta" data-i18n="services.visual.cta">Book a consultation</a></div>
+                            <div class="tpicker-panel" data-tp="4"><span class="tpicker-panel-num">V</span><h3 class="tpicker-panel-title" data-i18n="services.visual.4.title">Oral surgery</h3><p class="tpicker-panel-desc" data-i18n="services.visual.4.desc">Wisdom teeth extraction and grafting.</p><a href="contact.html" class="btn btn-solid tpicker-cta" data-i18n="services.visual.cta">Book a consultation</a></div>
+                            <div class="tpicker-panel" data-tp="5"><span class="tpicker-panel-num">VI</span><h3 class="tpicker-panel-title" data-i18n="services.visual.5.title">Periodontics</h3><p class="tpicker-panel-desc" data-i18n="services.visual.5.desc">Gum disease treatment and laser surgery.</p><a href="contact.html" class="btn btn-solid tpicker-cta" data-i18n="services.visual.cta">Book a consultation</a></div>
+                            <div class="tpicker-panel" data-tp="6"><span class="tpicker-panel-num">VII</span><h3 class="tpicker-panel-title" data-i18n="services.visual.6.title">Endodontics</h3><p class="tpicker-panel-desc" data-i18n="services.visual.6.desc">Precise and pain-free root canals.</p><a href="contact.html" class="btn btn-solid tpicker-cta" data-i18n="services.visual.cta">Book a consultation</a></div>
+                            <div class="tpicker-panel" data-tp="7"><span class="tpicker-panel-num">VIII</span><h3 class="tpicker-panel-title" data-i18n="services.visual.7.title">Pediatric dentistry</h3><p class="tpicker-panel-desc" data-i18n="services.visual.7.desc">Friendly dental care for children.</p><a href="contact.html" class="btn btn-solid tpicker-cta" data-i18n="services.visual.cta">Book a consultation</a></div>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>

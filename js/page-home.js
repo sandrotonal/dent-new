@@ -145,106 +145,104 @@
   const fanStage = document.getElementById('fanStageHome');
   const fanDots = document.getElementById('fanDotsHome');
   if (fanStage && fanDots) {
-    const fdata = [
-      { n: 'I', k: 'services.visual.0.title', d: 'services.visual.0.desc' },
-      { n: 'II', k: 'services.visual.1.title', d: 'services.visual.1.desc' },
-      { n: 'III', k: 'services.visual.2.title', d: 'services.visual.2.desc' },
-      { n: 'IV', k: 'services.visual.3.title', d: 'services.visual.3.desc' },
-      { n: 'V', k: 'services.visual.4.title', d: 'services.visual.4.desc' },
-      { n: 'VI', k: 'services.visual.5.title', d: 'services.visual.5.desc' },
-      { n: 'VII', k: 'services.visual.6.title', d: 'services.visual.6.desc' },
-      { n: 'VIII', k: 'services.visual.7.title', d: 'services.visual.7.desc' },
-    ];
-    function ft(key) {
-      const lang = localStorage.getItem('dentavia-lang') || 'en';
-      const I = window.DENTAVIA_I18N;
-      if (!I) return '';
-      for (const l of [lang, 'en']) { const d = I[l]; if (d && d[key] !== undefined) return d[key]; }
-      return '';
+    const cards = Array.from(fanStage.querySelectorAll('.fan-card'));
+    const dots = Array.from(fanDots.querySelectorAll('.fan-dot'));
+    const len = cards.length;
+    let fanActive = 0;
+    let fanTimer = null;
+
+    function measureMaxHeight() {
+      // Force all cards visible & unstyled for measurement
+      cards.forEach(c => {
+        c.style.display = '';
+        c.style.transform = 'none';
+        c.style.opacity = '1';
+        c.style.position = 'absolute';
+      });
+      // Force reflow
+      fanStage.style.height = 'auto';
+      void fanStage.offsetHeight;
+      let maxH = 0;
+      cards.forEach(c => { if (c.offsetHeight > maxH) maxH = c.offsetHeight; });
+      return maxH;
     }
+
     function fLayout() {
-      const cards = fanStage.querySelectorAll('.fan-card');
-      const len = cards.length;
       if (!len) return;
       const isMob = window.innerWidth <= 600;
       const spread = Math.min(len - 1, isMob ? 3 : 4);
-      const step = (cards[0].offsetWidth || 300) * (isMob ? 0.55 : 0.42);
+      const cardW = cards[0].offsetWidth || (isMob ? 240 : 420);
+      const step = cardW * (isMob ? 0.52 : 0.42);
+
+      const maxHeight = measureMaxHeight();
+      if (maxHeight > 0) {
+        fanStage.style.height = maxHeight + 'px';
+      }
+
       cards.forEach((card, i) => {
         const off = i - fanActive;
         const abs = Math.abs(off);
         const vis = abs <= spread + 1;
         card.style.display = vis ? '' : 'none';
         card.classList.toggle('active', off === 0);
-        if (!vis) return;
-        const dir = off > 0 ? 1 : -1;
+        if (!vis) { card.style.transform = ''; card.style.opacity = '0'; return; }
         const x = off * step * (1 - abs * 0.06);
         const scale = 1 - abs * 0.07;
         card.style.transform = off === 0 ? 'translateX(0) scale(1)' : `translateX(${x}px) scale(${Math.max(0.75, scale)})`;
         card.style.zIndex = 10 - abs;
-        card.style.opacity = abs > spread ? 0 : Math.max(0.35, 1 - abs * 0.18);
+        card.style.opacity = abs > spread ? '0' : String(Math.max(0.35, 1 - abs * 0.18));
         card.classList.toggle('inactive', off !== 0);
+        card.style.position = 'absolute';
       });
-      fanDots.querySelectorAll('.fan-dot').forEach((d, j) => d.classList.toggle('active', j === fanActive));
+      dots.forEach((d, j) => d.classList.toggle('active', j === fanActive));
     }
-    let fanActive = 0;
-    let fanTimer = null;
-    function fGo(i) { if (i < 0 || i >= fdata.length || i === fanActive) return; fanActive = i; fLayout(); fRestart(); }
-    function fNext() { fGo((fanActive + 1) % fdata.length); }
+
+    function fGo(i) { if (i < 0 || i >= len || i === fanActive) return; fanActive = i; fLayout(); fRestart(); }
+    function fNext() { fGo((fanActive + 1) % len); }
     function fStart() { fStop(); fanTimer = setInterval(fNext, 4500); }
     function fStop() { if (fanTimer) { clearInterval(fanTimer); fanTimer = null; } }
     function fRestart() { fStart(); }
-    fdata.forEach((item, i) => {
-      const c = document.createElement('div');
-      c.className = 'fan-card' + (i === 0 ? ' active' : '') + (i !== 0 ? ' inactive' : '');
-      c.dataset.i = i;
-      c.innerHTML = `<div class="fan-card-body"><div class="fan-card-num">${item.n}</div><div class="fan-card-title">${ft(item.k)}</div><div class="fan-card-desc">${ft(item.d)}</div></div>`;
-      c.addEventListener('click', () => fGo(i));
-      fanStage.appendChild(c);
-      const d = document.createElement('button');
-      d.className = 'fan-dot' + (i === 0 ? ' active' : '');
-      d.setAttribute('aria-label', 'Card ' + (i + 1));
-      d.addEventListener('click', (e) => { e.stopPropagation(); fGo(i); });
-      fanDots.appendChild(d);
-    });
+
+    cards.forEach((c, i) => { c.addEventListener('click', () => fGo(i)); });
+    dots.forEach((d, i) => { d.addEventListener('click', (e) => { e.stopPropagation(); fGo(i); }); });
+
     fanStage.addEventListener('mouseenter', fStop);
     fanStage.addEventListener('mouseleave', fStart);
     fanDots.addEventListener('mouseenter', fStop);
     fanDots.addEventListener('mouseleave', fStart);
-    window.addEventListener('keydown', (e) => { if (e.key === 'ArrowLeft') fGo((fanActive - 1 + fdata.length) % fdata.length); if (e.key === 'ArrowRight') fNext(); });
+
+    // Swipe support
+    let swipeStartX = 0;
+    fanStage.addEventListener('touchstart', (e) => { swipeStartX = e.touches[0].clientX; }, { passive: true });
+    fanStage.addEventListener('touchend', (e) => {
+      const dx = e.changedTouches[0].clientX - swipeStartX;
+      if (Math.abs(dx) > 40) { if (dx < 0) fNext(); else fGo((fanActive - 1 + len) % len); }
+    }, { passive: true });
+
+    window.addEventListener('keydown', (e) => { if (e.key === 'ArrowLeft') fGo((fanActive - 1 + len) % len); if (e.key === 'ArrowRight') fNext(); });
+
     let fRAF = null;
-    window.addEventListener('resize', () => { if (!fRAF) { fRAF = requestAnimationFrame(() => { fLayout(); fRAF = null; }); } });
-    new MutationObserver(() => {
-      const cards = fanStage.querySelectorAll('.fan-card');
-      fdata.forEach((item, i) => {
-        if (cards[i]) {
-          const t = cards[i].querySelector('.fan-card-title');
-          const d = cards[i].querySelector('.fan-card-desc');
-          if (t) t.textContent = ft(item.k);
-          if (d) d.textContent = ft(item.d);
-        }
-      });
-    }).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
-    fLayout();
-    fStart();
+    window.addEventListener('resize', () => {
+      if (!fRAF) { fRAF = requestAnimationFrame(() => { fLayout(); fRAF = null; }); }
+    });
+
+    document.addEventListener('dentavia-lang-change', () => { setTimeout(fLayout, 80); });
+
+    // Initial layout — run once now and again after full load (fonts etc.)
+    requestAnimationFrame(() => {
+      fLayout();
+      fStart();
+    });
+    window.addEventListener('load', () => {
+      requestAnimationFrame(() => fLayout());
+    });
   }
 
   // BREAKABLE CARDS (home page)
   const brGrid = document.getElementById('approachGridHome');
   if (brGrid) {
-    function bt(key) {
-      const lang = localStorage.getItem('dentavia-lang') || 'en';
-      const I = window.DENTAVIA_I18N;
-      if (!I) return '';
-      for (const l of [lang, 'en']) { const d = I[l]; if (d && d[key] !== undefined) return d[key]; }
-      return '';
-    }
-    const brData = [
-      { letter: 'A', title: 'about.approach.0.title', snippet: 'about.approach.0.snippet', backTitle: 'about.approach.0.backTitle', backText: 'about.approach.0.backText' },
-      { letter: 'B', title: 'about.approach.1.title', snippet: 'about.approach.1.snippet', backTitle: 'about.approach.1.backTitle', backText: 'about.approach.1.backText' },
-      { letter: 'C', title: 'about.approach.2.title', snippet: 'about.approach.2.snippet', backTitle: 'about.approach.2.backTitle', backText: 'about.approach.2.backText' },
-      { letter: 'D', title: 'about.approach.3.title', snippet: 'about.approach.3.snippet', backTitle: 'about.approach.3.backTitle', backText: 'about.approach.3.backText' },
-    ];
-    const brStates = brData.map(() => ({ state: 'idle', crackProgress: 0, crackTimer: null }));
+    const cards = Array.from(brGrid.querySelectorAll('.break-card'));
+    const brStates = cards.map(() => ({ state: 'idle', crackProgress: 0, crackTimer: null }));
     function brClearCracks(cracks) { cracks.forEach(p => { p.style.opacity = '0'; }); }
     function brReset(card, st, cracks, bar) {
       if (st.crackTimer) clearInterval(st.crackTimer);
@@ -254,11 +252,7 @@
       bar.style.width = '0%';
       bar.classList.remove('damaged');
     }
-    brData.forEach((item, i) => {
-      const card = document.createElement('div');
-      card.className = 'break-card';
-      card.dataset.i = i;
-      card.innerHTML = `<div class="break-card-inner"><div class="break-card-front"><div class="break-letter">${item.letter}</div><div class="break-title">${bt(item.title)}</div><div class="break-snippet">${bt(item.snippet)}</div><span class="break-hint">${bt('about.approach.hint')}</span></div><div class="break-card-back"><div class="break-back-title">${bt(item.backTitle)}</div><div class="break-back-text">${bt(item.backText)}</div><button class="break-close">${bt('about.approach.close')}</button></div></div><svg class="break-crack" viewBox="0 0 200 200" preserveAspectRatio="none"><path d="M0 0 L40 20 L30 60 L70 80 L50 120 L90 150 L80 200" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M200 0 L170 30 L180 70 L140 90 L160 140 L120 180 L130 200" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 120 L50 110 L40 80 L80 60 L60 30" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><div class="break-bar" style="width:0%"></div>`;
+    cards.forEach((card, i) => {
       const st = brStates[i];
       const cracks = card.querySelectorAll('.break-crack path');
       const bar = card.querySelector('.break-bar');
@@ -291,35 +285,7 @@
       card.addEventListener('mousedown', (e) => { if (st.state !== 'idle' || e.target.closest('.break-close')) return; dragX = e.clientX; dragging = true; });
       window.addEventListener('mousemove', (e) => { if (!dragging || st.state !== 'idle') return; if (Math.abs(e.clientX - dragX) > 30) { dragging = false; card.click(); } });
       window.addEventListener('mouseup', () => { dragging = false; });
-      brGrid.appendChild(card);
     });
-    new MutationObserver(() => {
-      const cards = brGrid.querySelectorAll('.break-card');
-      brData.forEach((item, i) => {
-        if (!cards[i]) return;
-        const els = cards[i].querySelectorAll('.break-title, .break-snippet, .break-hint, .break-back-title, .break-back-text, .break-close');
-        if (els[0]) els[0].textContent = bt(item.title);
-        if (els[1]) els[1].textContent = bt(item.snippet);
-        if (els[2]) els[2].textContent = bt('about.approach.hint');
-        if (els[3]) els[3].textContent = bt(item.backTitle);
-        if (els[4]) els[4].textContent = bt(item.backText);
-        if (els[5]) els[5].textContent = bt('about.approach.close');
-      });
-    }).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
   }
 
-  // LOADER
-  const loader = document.getElementById('loader');
-  const fill = document.querySelector('.loader-bar-fill');
-  if (loader && fill) {
-    document.documentElement.style.overflow = 'hidden';
-    setTimeout(() => {
-      fill.style.transition = 'width 0.6s ease';
-      fill.style.width = '100%';
-      setTimeout(() => {
-        loader.classList.add('hidden');
-        document.documentElement.style.overflow = '';
-      }, 700);
-    }, 100);
-  }
 })();

@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -9,15 +9,11 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
 </head>
 <body data-page="home">
 
     <div class="scroll-progress" id="scrollProgress"></div>
-
-    <div id="loader">
-        <div class="loader-logo">Dentavia</div>
-        <div class="loader-bar"><div class="loader-bar-fill"></div></div>
-    </div>
 
     <div class="cookie" id="cookie">
         <div class="cookie-inner">
@@ -34,16 +30,16 @@
 
     <header class="header" id="header">
         <div class="header-inner">
-            <a href="#hero" class="logo" data-go="hero">Dentavia</a>
+            <a href="index.html" class="logo">Dentavia</a>
             <nav class="nav">
-                <a href="#about" class="nav-link" data-i18n="nav.about">About</a>
-                <a href="#services" class="nav-link" data-i18n="nav.treatments">Treatments</a>
-                <a href="#process" class="nav-link" data-i18n="nav.process">Process</a>
-                <a href="#team" class="nav-link" data-i18n="nav.team">Team</a>
-                <a href="#results" class="nav-link" data-i18n="nav.results">Results</a>
+                <a href="about.html" class="nav-link" data-i18n="nav.about">About</a>
+                <a href="services.html" class="nav-link" data-i18n="nav.treatments">Treatments</a>
+                <a href="index.html#process" class="nav-link" data-i18n="nav.process">Process</a>
+                <a href="about.html#team" class="nav-link" data-i18n="nav.team">Team</a>
+                <a href="results.html" class="nav-link" data-i18n="nav.results">Results</a>
                 <a href="journal.html" class="nav-link" data-i18n="nav.journal">Journal</a>
-                <a href="#faq" class="nav-link" data-i18n="nav.faq">FAQ</a>
-                <a href="#contact" class="nav-link" data-i18n="nav.contact">Contact</a>
+                <a href="index.html#faq" class="nav-link" data-i18n="nav.faq">FAQ</a>
+                <a href="contact.html" class="nav-link" data-i18n="nav.contact">Contact</a>
             </nav>
             <div class="header-right">
                 <div class="lang-switch" id="langSwitch">
@@ -53,7 +49,7 @@
                     <span class="lang-sep">·</span>
                     <button data-lang="tr">TR</button>
                 </div>
-                <a href="#contact" class="btn btn-solid header-cta" data-i18n="nav.book">Book</a>
+                <a href="contact.html" class="btn btn-solid header-cta" data-i18n="nav.book">Book</a>
                 <button class="burger" id="burger" aria-label="Menu">
                     <span></span><span></span><span></span>
                 </button>
@@ -63,16 +59,16 @@
 
     <div class="mobile-menu" id="mobileMenu">
         <nav class="mobile-nav">
-            <a href="#about" data-i18n="nav.about">About</a>
-            <a href="#services" data-i18n="nav.treatments">Treatments</a>
-            <a href="#process" data-i18n="nav.process">Process</a>
-            <a href="#team" data-i18n="nav.team">Team</a>
-            <a href="#results" data-i18n="nav.results">Results</a>
+            <a href="about.html" data-i18n="nav.about">About</a>
+            <a href="services.html" data-i18n="nav.treatments">Treatments</a>
+            <a href="index.html#process" data-i18n="nav.process">Process</a>
+            <a href="about.html#team" data-i18n="nav.team">Team</a>
+            <a href="results.html" data-i18n="nav.results">Results</a>
             <a href="journal.html" data-i18n="nav.journal">Journal</a>
-            <a href="#faq" data-i18n="nav.faq">FAQ</a>
-            <a href="#contact" data-i18n="nav.contact">Contact</a>
+            <a href="index.html#faq" data-i18n="nav.faq">FAQ</a>
+            <a href="contact.html" data-i18n="nav.contact">Contact</a>
         </nav>
-        <a href="#contact" class="btn btn-solid mobile-cta" data-i18n="nav.bookCta">Book a visit</a>
+        <a href="contact.html" class="btn btn-solid mobile-cta" data-i18n="nav.bookCta">Book a visit</a>
         <div class="lang-switch lang-switch-mobile">
             <button data-lang="en" class="active">EN</button>
             <span class="lang-sep">·</span>
@@ -126,6 +122,9 @@
                             <a href="#contact" class="btn btn-ghost" data-i18n="hero.slide3.cta2">Book a visit</a>
                         </div>
                     </div>
+                </div>
+                <div class="hero-badge-wrap" style="position:absolute;top:auto;bottom:170px;left:var(--pad-x);z-index:5;display:none;" class="hero-badge-outer">
+                    <span class="float-badge"><span class="float-badge-dot"></span>Accepting new patients</span>
                 </div>
                 <div class="hero-bottom">
                     <div class="hero-dots" id="heroDots"></div>
@@ -181,6 +180,30 @@
                         <div class="img-thumb">
                             <img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?w=600&q=85" alt="Patient smile" loading="lazy">
                         </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- STATS BAR -->
+        <section class="section" id="stats" style="padding-top:0;padding-bottom:var(--pad-y);">
+            <div class="container">
+                <div class="stats-bar reveal-spring">
+                    <div class="stat-item">
+                        <span class="stat-value">12+</span>
+                        <span class="stat-label" data-i18n="stats.years">Years in practice</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value" data-count="2800">2,800</span><span class="stat-suffix">+</span>
+                        <span class="stat-label" data-i18n="stats.patients">Happy patients</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value" data-count="98">98</span><span class="stat-suffix">%</span>
+                        <span class="stat-label" data-i18n="stats.satisfaction">Satisfaction rate</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value" data-count="8">8</span>
+                        <span class="stat-label" data-i18n="stats.specialists">Specialists on staff</span>
                     </div>
                 </div>
             </div>
@@ -244,22 +267,22 @@
                     <p class="lead center" data-i18n="process.text">No surprises, no hand-offs, no waiting. The same four steps, every time, with the same specialist from your first call to your last follow-up.</p>
                 </div>
                 <div class="process-grid">
-                    <article class="process-step reveal" data-i="0">
+                    <article class="process-step reveal spring-card" data-i="0">
                         <span class="step-marker">A</span>
                         <h3 data-i18n="process.steps.0.title">Listen</h3>
                         <p data-i18n="process.steps.0.desc">Your first visit is a conversation, not an exam. We hear your story before we look at your teeth.</p>
                     </article>
-                    <article class="process-step reveal" data-i="1">
+                    <article class="process-step reveal spring-card" data-i="1">
                         <span class="step-marker">B</span>
                         <h3 data-i18n="process.steps.1.title">Plan</h3>
                         <p data-i18n="process.steps.1.desc">Full imaging, a written plan, and an itemized cost. You see exactly what we see before you sign anything.</p>
                     </article>
-                    <article class="process-step reveal" data-i="2">
+                    <article class="process-step reveal spring-card" data-i="2">
                         <span class="step-marker">C</span>
                         <h3 data-i18n="process.steps.2.title">Treat</h3>
                         <p data-i18n="process.steps.2.desc">The same specialist from consultation to final restoration. No handoffs to junior associates, ever.</p>
                     </article>
-                    <article class="process-step reveal" data-i="3">
+                    <article class="process-step reveal spring-card" data-i="3">
                         <span class="step-marker">D</span>
                         <h3 data-i18n="process.steps.3.title">Follow up</h3>
                         <p data-i18n="process.steps.3.desc">We check in. Not a call center reading a script — the doctor who treated you, calling to ask how you're doing.</p>
@@ -277,8 +300,74 @@
                     <p class="lead center" data-i18n="services.visual.lead">Every treatment follows the same principle — careful planning, precise execution, genuine follow-through.</p>
                 </div>
                 <div class="fan-stack">
-                    <div class="fan-stage" id="fanStageHome"></div>
-                    <div class="fan-dots" id="fanDotsHome"></div>
+                    <div class="fan-stage" id="fanStageHome">
+                        <div class="fan-card active" data-i="0">
+                            <div class="fan-card-body">
+                                <div class="fan-card-num">I</div>
+                                <div class="fan-card-title" data-i18n="services.visual.0.title">Smile design</div>
+                                <div class="fan-card-desc" data-i18n="services.visual.0.desc">Veneers and restorations designed to match your face.</div>
+                            </div>
+                        </div>
+                        <div class="fan-card inactive" data-i="1">
+                            <div class="fan-card-body">
+                                <div class="fan-card-num">II</div>
+                                <div class="fan-card-title" data-i18n="services.visual.1.title">Dental implants</div>
+                                <div class="fan-card-desc" data-i18n="services.visual.1.desc">Permanent surgical tooth replacements.</div>
+                            </div>
+                        </div>
+                        <div class="fan-card inactive" data-i="2">
+                            <div class="fan-card-body">
+                                <div class="fan-card-num">III</div>
+                                <div class="fan-card-title" data-i18n="services.visual.2.title">Orthodontics</div>
+                                <div class="fan-card-desc" data-i18n="services.visual.2.desc">Clear aligners and modern braces.</div>
+                            </div>
+                        </div>
+                        <div class="fan-card inactive" data-i="3">
+                            <div class="fan-card-body">
+                                <div class="fan-card-num">IV</div>
+                                <div class="fan-card-title" data-i18n="services.visual.3.title">Preventive care</div>
+                                <div class="fan-card-desc" data-i18n="services.visual.3.desc">Regular check-ups and hygiene.</div>
+                            </div>
+                        </div>
+                        <div class="fan-card inactive" data-i="4">
+                            <div class="fan-card-body">
+                                <div class="fan-card-num">V</div>
+                                <div class="fan-card-title" data-i18n="services.visual.4.title">Oral surgery</div>
+                                <div class="fan-card-desc" data-i18n="services.visual.4.desc">Wisdom teeth extraction and grafting.</div>
+                            </div>
+                        </div>
+                        <div class="fan-card inactive" data-i="5">
+                            <div class="fan-card-body">
+                                <div class="fan-card-num">VI</div>
+                                <div class="fan-card-title" data-i18n="services.visual.5.title">Periodontics</div>
+                                <div class="fan-card-desc" data-i18n="services.visual.5.desc">Gum disease treatment and laser surgery.</div>
+                            </div>
+                        </div>
+                        <div class="fan-card inactive" data-i="6">
+                            <div class="fan-card-body">
+                                <div class="fan-card-num">VII</div>
+                                <div class="fan-card-title" data-i18n="services.visual.6.title">Endodontics</div>
+                                <div class="fan-card-desc" data-i18n="services.visual.6.desc">Precise and pain-free root canals.</div>
+                            </div>
+                        </div>
+                        <div class="fan-card inactive" data-i="7">
+                            <div class="fan-card-body">
+                                <div class="fan-card-num">VIII</div>
+                                <div class="fan-card-title" data-i18n="services.visual.7.title">Pediatric dentistry</div>
+                                <div class="fan-card-desc" data-i18n="services.visual.7.desc">Friendly dental care for children.</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="fan-dots" id="fanDotsHome">
+                        <button class="fan-dot active" aria-label="Card 1"></button>
+                        <button class="fan-dot" aria-label="Card 2"></button>
+                        <button class="fan-dot" aria-label="Card 3"></button>
+                        <button class="fan-dot" aria-label="Card 4"></button>
+                        <button class="fan-dot" aria-label="Card 5"></button>
+                        <button class="fan-dot" aria-label="Card 6"></button>
+                        <button class="fan-dot" aria-label="Card 7"></button>
+                        <button class="fan-dot" aria-label="Card 8"></button>
+                    </div>
                 </div>
             </div>
         </section>
@@ -434,6 +523,90 @@
                     <h2 class="title center" data-i18n-html="about.approach.title">What we stand for.</h2>
                 </div>
                 <div class="approach-grid" id="approachGridHome">
+                    <div class="break-card" data-i="0">
+                        <div class="break-card-inner">
+                            <div class="break-card-front">
+                                <div class="break-letter">A</div>
+                                <div class="break-title" data-i18n="about.approach.0.title">We listen first.</div>
+                                <div class="break-snippet" data-i18n="about.approach.0.snippet">The first visit is a conversation, not an exam. We hear your story before we look at your teeth.</div>
+                                <span class="break-hint" data-i18n="about.approach.hint">Drag or tap to break</span>
+                            </div>
+                            <div class="break-card-back">
+                                <div class="break-back-title" data-i18n="about.approach.0.backTitle">Listening is clinical.</div>
+                                <div class="break-back-text" data-i18n="about.approach.0.backText">A treatment plan built without the patient’s context is a treatment plan built on half the information. We spend the first visit understanding not just your teeth but your habits, your history, and what you actually want. The exam comes second.</div>
+                                <button class="break-close" data-i18n="about.approach.close">Close</button>
+                            </div>
+                        </div>
+                        <svg class="break-crack" viewBox="0 0 200 200" preserveAspectRatio="none">
+                            <path d="M0 0 L40 20 L30 60 L70 80 L50 120 L90 150 L80 200" fill="none" stroke="currentColor" stroke-width="1.5" style="opacity: 0;"></path>
+                            <path d="M200 0 L170 30 L180 70 L140 90 L160 140 L120 180 L130 200" fill="none" stroke="currentColor" stroke-width="1.5" style="opacity: 0;"></path>
+                            <path d="M10 120 L50 110 L40 80 L80 60 L60 30" fill="none" stroke="currentColor" stroke-width="1.5" style="opacity: 0;"></path>
+                        </svg>
+                        <div class="break-bar" style="width:0%"></div>
+                    </div>
+                    <div class="break-card" data-i="1">
+                        <div class="break-card-inner">
+                            <div class="break-card-front">
+                                <div class="break-letter">B</div>
+                                <div class="break-title" data-i18n="about.approach.1.title">Plans before treatment.</div>
+                                <div class="break-snippet" data-i18n="about.approach.1.snippet">You see the diagnosis and the cost in writing. Then you decide.</div>
+                                <span class="break-hint" data-i18n="about.approach.hint">Drag or tap to break</span>
+                            </div>
+                            <div class="break-card-back">
+                                <div class="break-back-title" data-i18n="about.approach.1.backTitle">Transparency is the starting point.</div>
+                                <div class="break-back-text" data-i18n="about.approach.1.backText">We put everything on paper — the findings, the options, the itemized cost — before a single procedure begins. The conservative option, the mid-range, the premium. You choose, not us.</div>
+                                <button class="break-close" data-i18n="about.approach.close">Close</button>
+                            </div>
+                        </div>
+                        <svg class="break-crack" viewBox="0 0 200 200" preserveAspectRatio="none">
+                            <path d="M0 0 L40 20 L30 60 L70 80 L50 120 L90 150 L80 200" fill="none" stroke="currentColor" stroke-width="1.5" style="opacity: 0;"></path>
+                            <path d="M200 0 L170 30 L180 70 L140 90 L160 140 L120 180 L130 200" fill="none" stroke="currentColor" stroke-width="1.5" style="opacity: 0;"></path>
+                            <path d="M10 120 L50 110 L40 80 L80 60 L60 30" fill="none" stroke="currentColor" stroke-width="1.5" style="opacity: 0;"></path>
+                        </svg>
+                        <div class="break-bar" style="width:0%"></div>
+                    </div>
+                    <div class="break-card" data-i="2">
+                        <div class="break-card-inner">
+                            <div class="break-card-front">
+                                <div class="break-letter">C</div>
+                                <div class="break-title" data-i18n="about.approach.2.title">The same doctor, always.</div>
+                                <div class="break-snippet" data-i18n="about.approach.2.snippet">No hand-offs, no rotating residents. The specialist you meet is the specialist who treats you.</div>
+                                <span class="break-hint" data-i18n="about.approach.hint">Drag or tap to break</span>
+                            </div>
+                            <div class="break-card-back">
+                                <div class="break-back-title" data-i18n="about.approach.2.backTitle">Continuity is care.</div>
+                                <div class="break-back-text" data-i18n="about.approach.2.backText">Every clinician here is a board-certified specialist. We do not delegate procedures to junior associates. The doctor who plans your treatment performs it. The result is predictable, and the relationship is real.</div>
+                                <button class="break-close" data-i18n="about.approach.close">Close</button>
+                            </div>
+                        </div>
+                        <svg class="break-crack" viewBox="0 0 200 200" preserveAspectRatio="none">
+                            <path d="M0 0 L40 20 L30 60 L70 80 L50 120 L90 150 L80 200" fill="none" stroke="currentColor" stroke-width="1.5" style="opacity: 0;"></path>
+                            <path d="M200 0 L170 30 L180 70 L140 90 L160 140 L120 180 L130 200" fill="none" stroke="currentColor" stroke-width="1.5" style="opacity: 0;"></path>
+                            <path d="M10 120 L50 110 L40 80 L80 60 L60 30" fill="none" stroke="currentColor" stroke-width="1.5" style="opacity: 0;"></path>
+                        </svg>
+                        <div class="break-bar" style="width:0%"></div>
+                    </div>
+                    <div class="break-card" data-i="3">
+                        <div class="break-card-inner">
+                            <div class="break-card-front">
+                                <div class="break-letter">D</div>
+                                <div class="break-title" data-i18n="about.approach.3.title">The work speaks.</div>
+                                <div class="break-snippet" data-i18n="about.approach.3.snippet">No promotions, no follow-up calls. The result is the marketing.</div>
+                                <span class="break-hint" data-i18n="about.approach.hint">Drag or tap to break</span>
+                            </div>
+                            <div class="break-card-back">
+                                <div class="break-back-title" data-i18n="about.approach.3.backTitle">Quiet confidence.</div>
+                                <div class="break-back-text" data-i18n="about.approach.3.backText">We don’t run discounts or ask how your visit went via automated calls. We focus on doing the work well, consistently, for people who appreciate it. That is the only marketing we have ever needed.</div>
+                                <button class="break-close" data-i18n="about.approach.close">Close</button>
+                            </div>
+                        </div>
+                        <svg class="break-crack" viewBox="0 0 200 200" preserveAspectRatio="none">
+                            <path d="M0 0 L40 20 L30 60 L70 80 L50 120 L90 150 L80 200" fill="none" stroke="currentColor" stroke-width="1.5" style="opacity: 0;"></path>
+                            <path d="M200 0 L170 30 L180 70 L140 90 L160 140 L120 180 L130 200" fill="none" stroke="currentColor" stroke-width="1.5" style="opacity: 0;"></path>
+                            <path d="M10 120 L50 110 L40 80 L80 60 L60 30" fill="none" stroke="currentColor" stroke-width="1.5" style="opacity: 0;"></path>
+                        </svg>
+                        <div class="break-bar" style="width:0%"></div>
+                    </div>
                 </div>
             </div>
         </section>

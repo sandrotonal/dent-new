@@ -41,6 +41,7 @@
     document.querySelectorAll('.lang-switch button[data-lang]').forEach(btn => {
       btn.classList.toggle('active', btn.dataset.lang === lang);
     });
+    document.dispatchEvent(new CustomEvent('dentavia-lang-change', { detail: { lang } }));
   }
 
   // page name from <body data-page="..."> or filename
@@ -50,12 +51,12 @@
         : location.pathname.split('/').pop().replace('.html', ''));
 
   const sectionBgs = {
-    home:     { hero: 'dark', about: 'light', services: 'light', process: 'light', tech: 'light', team: 'light', philosophy: 'light', results: 'dark', testimonials: 'light', faq: 'light', contact: 'light' },
-    services: { head: 'dark', journey: 'light', tabs: 'light', investment: 'light', faq: 'light', cta: 'light' },
-    about:    { head: 'dark', story: 'light', timeline: 'light', values: 'light', team: 'light', crew: 'light' },
-    results:  { head: 'dark', featured: 'light', test: 'light', ref: 'light' },
+    home:     { hero: 'dark', about: 'light', services: 'light', visualStack: 'light', process: 'light', tech: 'light', team: 'light', philosophy: 'light', results: 'dark', testimonials: 'light', faq: 'light', contact: 'light' },
+    services: { head: 'dark', journey: 'light', visual: 'light', tabs: 'light', investment: 'light', faq: 'light', cta: 'light' },
+    about:    { head: 'dark', story: 'light', timeline: 'light', values: 'light', team: 'light', crew: 'light', approach: 'light', cta: 'light' },
+    results:  { head: 'dark', featured: 'light', test: 'light', ref: 'light', cta: 'light' },
     journal:  { head: 'dark', articles: 'light' },
-    contact:  { head: 'dark', form: 'light', visit: 'light', team: 'light', urgent: 'light' },
+    contact:  { head: 'dark', form: 'light', visit: 'light', team: 'light', urgent: 'light', cta: 'light' },
   };
   const bgMap = sectionBgs[pageName] || {};
   const firstSectionId = Object.keys(bgMap)[0] || '';
@@ -65,6 +66,7 @@
   const mobileMenu = document.getElementById('mobileMenu');
   const sections = document.querySelectorAll('main [id], main section[id], footer');
   const navLinks = document.querySelectorAll('.header .nav a');
+  const mobileNavLinks = document.querySelectorAll('.mobile-nav a');
 
   let currentSection = firstSectionId;
   function updateHeader() {
@@ -78,6 +80,23 @@
     } else {
       header.classList.remove('over-dark');
     }
+  }
+
+  function getActiveHrefs(bestId) {
+    const activeSet = new Set();
+    if (pageName === 'home') {
+      // On homepage, only highlight links that point TO the homepage itself
+      // i.e. index.html#process and index.html#faq
+      if (bestId === 'process') activeSet.add('index.html#process');
+      if (bestId === 'faq')     activeSet.add('index.html#faq');
+    } else {
+      if (pageName === 'about')    activeSet.add('about.html');
+      if (pageName === 'services') activeSet.add('services.html');
+      if (pageName === 'results')  activeSet.add('results.html');
+      if (pageName === 'journal')  activeSet.add('journal.html');
+      if (pageName === 'contact')  activeSet.add('contact.html');
+    }
+    return activeSet;
   }
 
   function updateActiveNav() {
@@ -95,10 +114,19 @@
       currentSection = bestId;
       updateHeader();
     }
-    navLinks.forEach(a => {
-      const href = a.getAttribute('href') || '';
-      a.classList.toggle('active', href === '#' + bestId);
-    });
+
+    const activeSet = getActiveHrefs(bestId);
+
+    function applyActive(links) {
+      links.forEach(a => {
+        const href = a.getAttribute('href') || '';
+        // Match full href or just the filename part
+        const filename = href.split('/').pop();
+        a.classList.toggle('active', activeSet.has(href) || activeSet.has(filename));
+      });
+    }
+    applyActive(navLinks);
+    applyActive(mobileNavLinks);
   }
 
   const scrollProgress = document.getElementById('scrollProgress');
@@ -155,18 +183,51 @@
       applyLang(langBtn.dataset.lang);
       return;
     }
-    const a = e.target.closest('a[href^="#"]');
+    const a = e.target.closest('a');
     if (!a) return;
     const href = a.getAttribute('href');
-    if (!href || href === '#' || href.length < 2) return;
-    const target = document.querySelector(href);
-    if (!target) return;
-    e.preventDefault();
-    smoothScrollTo(target);
-    closeMobileMenu();
+    if (!href || href === '#') return;
+
+    // Close mobile menu whenever ANY nav link is clicked
+    const isNavLink = a.closest('.mobile-nav') || a.closest('.header .nav');
+    if (isNavLink) {
+      closeMobileMenu();
+    }
+
+    // Smooth-scroll ONLY for pure same-page #hash anchors (e.g. href="#contact")
+    if (href.startsWith('#')) {
+      const target = document.querySelector(href);
+      if (target) {
+        e.preventDefault();
+        smoothScrollTo(target);
+        return;
+      }
+    }
+
+    // For links like "index.html#process" or "about.html#team" — if we are already
+    // on the target page, smooth-scroll; otherwise let the browser navigate normally.
+    const hashIdx = href.indexOf('#');
+    if (hashIdx !== -1 && !href.startsWith('#')) {
+      const pathPart = href.substring(0, hashIdx);
+      const hashPart = href.substring(hashIdx);
+      const normalizedPath = pathPart.split('/').pop() || 'index.html';
+      const currentPath = (window.location.pathname.split('/').pop() || 'index.html');
+      if (normalizedPath === currentPath) {
+        const target = document.querySelector(hashPart);
+        if (target) {
+          e.preventDefault();
+          smoothScrollTo(target);
+          return;
+        }
+      }
+      // Different page — let browser navigate (do nothing, default behavior)
+    }
+
+    // All other links (about.html, services.html, journal.html, contact.html, etc.)
+    // navigate normally to their own pages — no interception.
   });
 
-  // REVEAL
+  // REVEAL (existing)
   const revealObs = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
       if (entry.isIntersecting) {
@@ -182,6 +243,56 @@
     });
   }, { threshold: 0.12, rootMargin: '0px 0px -60px 0px' });
   document.querySelectorAll('.reveal').forEach(el => revealObs.observe(el));
+
+  // REVEAL-SPRING (blur + scale reveal)
+  const springObs = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('in');
+        springObs.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.reveal-spring').forEach(el => springObs.observe(el));
+
+  // STAGGER-CHILDREN
+  const staggerObs = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('in');
+        staggerObs.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.stagger-children').forEach(el => staggerObs.observe(el));
+
+  // STAT COUNTER animate numbers up
+  function animateCount(el) {
+    const target = parseInt(el.dataset.count, 10);
+    if (isNaN(target)) return;
+    const duration = 1400;
+    const start = performance.now();
+    function step(now) {
+      const elapsed = now - start;
+      const progress = Math.min(elapsed / duration, 1);
+      // ease out cubic
+      const eased = 1 - Math.pow(1 - progress, 3);
+      const value = Math.round(eased * target);
+      el.textContent = value >= 1000 ? value.toLocaleString() : String(value);
+      if (progress < 1) requestAnimationFrame(step);
+      else el.textContent = target >= 1000 ? target.toLocaleString() : String(target);
+    }
+    requestAnimationFrame(step);
+  }
+  const countObs = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.querySelectorAll('[data-count]').forEach(animateCount);
+        countObs.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.3 });
+  document.querySelectorAll('.stats-bar').forEach(el => countObs.observe(el));
 
   // COOKIE
   const cookie = document.getElementById('cookie');
@@ -217,4 +328,14 @@
   updateHeader();
   updateActiveNav();
   updateScrollProgress();
+
+  if (window.location.hash) {
+    const hash = window.location.hash;
+    setTimeout(() => {
+      const target = document.querySelector(hash);
+      if (target) {
+        smoothScrollTo(target);
+      }
+    }, 180);
+  }
 })();

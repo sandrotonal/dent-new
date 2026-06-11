@@ -1,0 +1,599 @@
+- generic [active] [ref=e1]:
+  - generic:
+    - generic:
+      - generic:
+        - heading "A small note about cookies" [level=4]
+        - paragraph: We use a few essential cookies to keep the site running and optional analytics to understand how it’s used. You can accept or reject the optional ones.
+      - generic:
+        - button "Reject"
+        - button "Accept all"
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "Dentavia" [ref=e4] [cursor=pointer]:
+        - /url: index.html
+      - navigation [ref=e5]:
+        - link "About" [ref=e6] [cursor=pointer]:
+          - /url: about.html
+        - link "Treatments" [ref=e7] [cursor=pointer]:
+          - /url: services.html
+        - link "Process" [ref=e8] [cursor=pointer]:
+          - /url: index.html#process
+        - link "Team" [ref=e9] [cursor=pointer]:
+          - /url: about.html#team
+        - link "Results" [ref=e10] [cursor=pointer]:
+          - /url: results.html
+        - link "Journal" [ref=e11] [cursor=pointer]:
+          - /url: journal.html
+        - link "FAQ" [ref=e12] [cursor=pointer]:
+          - /url: index.html#faq
+        - link "Contact" [ref=e13] [cursor=pointer]:
+          - /url: contact.html
+      - generic [ref=e14]:
+        - generic [ref=e15]:
+          - button "EN" [ref=e16] [cursor=pointer]
+          - generic [ref=e17]: ·
+          - button "DE" [ref=e18] [cursor=pointer]
+          - generic [ref=e19]: ·
+          - button "TR" [ref=e20] [cursor=pointer]
+        - link "Book" [ref=e21] [cursor=pointer]:
+          - /url: contact.html
+  - generic:
+    - navigation:
+      - link "About":
+        - /url: about.html
+      - link "Treatments":
+        - /url: services.html
+      - link "Process":
+        - /url: index.html#process
+      - link "Team":
+        - /url: about.html#team
+      - link "Results":
+        - /url: results.html
+      - link "Journal":
+        - /url: journal.html
+      - link "FAQ":
+        - /url: index.html#faq
+      - link "Contact":
+        - /url: contact.html
+    - link "Book a visit":
+      - /url: contact.html
+    - generic:
+      - button "EN"
+      - generic: ·
+      - button "DE"
+      - generic: ·
+      - button "TR"
+  - main [ref=e22]:
+    - generic [ref=e26]:
+      - generic [ref=e27]:
+        - generic [ref=e28]:
+          - generic [ref=e29]: Premium dental care
+          - heading "Your smile, reimagined." [level=1] [ref=e30]:
+            - text: Your smile,
+            - emphasis [ref=e31]: reimagined.
+          - paragraph [ref=e32]: A small practice on Fifth Avenue doing serious work, with the kind of care that doesn’t feel like a clinic.
+          - generic [ref=e33]:
+            - link "Book a visit" [ref=e34] [cursor=pointer]:
+              - /url: "#contact"
+            - link "Our story" [ref=e35] [cursor=pointer]:
+              - /url: "#about"
+        - generic:
+          - generic: Surgical precision
+          - heading "Implants that last a lifetime." [level=1]:
+            - text: Implants that
+            - emphasis: last a lifetime.
+          - paragraph: Planned in 3D, placed with surgical guides, restored by the same specialist from start to finish.
+          - generic:
+            - link "See our tech":
+              - /url: "#tech"
+            - link "Book a consult":
+              - /url: "#contact"
+        - generic:
+          - generic: Cosmetic artistry
+          - heading "Confidence, delivered." [level=1]:
+            - text: Confidence,
+            - emphasis: delivered.
+          - paragraph: Veneers, whitening, and gum work designed to look like the teeth you always wished you had.
+          - generic:
+            - link "See results":
+              - /url: "#results"
+            - link "Our treatments":
+              - /url: "#services"
+        - generic:
+          - generic: A team you can trust
+          - heading "Care that listens first." [level=1]:
+            - text: Care that
+            - emphasis: listens first.
+          - paragraph: Board-certified specialists with deep experience. The doctor you meet is the doctor who treats you.
+          - generic:
+            - link "Meet the team":
+              - /url: "#team"
+            - link "Book a visit":
+              - /url: "#contact"
+      - generic [ref=e36]:
+        - generic [ref=e37]:
+          - button "Slide 1" [ref=e38] [cursor=pointer]
+          - button "Slide 2" [ref=e39] [cursor=pointer]
+          - button "Slide 3" [ref=e40] [cursor=pointer]
+          - button "Slide 4" [ref=e41] [cursor=pointer]
+        - link "Scroll to content" [ref=e42] [cursor=pointer]:
+          - /url: "#about"
+          - generic [ref=e43]: Scroll
+          - img [ref=e44]
+    - generic [ref=e49]:
+      - generic [ref=e50]: Dentavia
+      - generic [ref=e51]: ·
+      - generic [ref=e52]: Fifth Avenue, New York
+      - generic [ref=e53]: ·
+      - generic [ref=e54]: A small practice on purpose
+      - generic [ref=e55]: ·
+      - generic [ref=e56]: Same specialist, every visit
+      - generic [ref=e57]: ·
+      - generic [ref=e58]: No waiting list, no upsell
+      - generic [ref=e59]: ·
+      - generic [ref=e60]: Plans first, treatments second
+      - generic [ref=e61]: ·
+    - generic [ref=e64]:
+      - generic [ref=e65]:
+        - generic [ref=e66]: Our story
+        - heading "A practice built on quiet excellence." [level=2] [ref=e67]:
+          - text: A practice built on
+          - text: quiet excellence.
+        - paragraph [ref=e68]: Dentavia has been a quiet fixture on Fifth Avenue for years. No gimmicks, no upsell. Just dentists who care about the work, doing it well, in a space that doesn’t feel like a clinic.
+        - paragraph [ref=e69]: We keep the practice small on purpose. Same doctors, same hygienists, same faces. You’ll know everyone by name, and we’ll know your dental history without pulling a file.
+        - generic [ref=e70]:
+          - paragraph [ref=e71]: "\"I came in for one implant and stayed for the team. They actually care.\""
+          - generic [ref=e72]: Patient testimonial
+      - generic [ref=e73]:
+        - img "Dentavia treatment room" [ref=e75]
+        - img "Patient smile" [ref=e77]
+    - generic [ref=e80]:
+      - generic [ref=e81]:
+        - generic [ref=e82]: 12+
+        - generic [ref=e83]: Years in practice
+      - generic [ref=e84]:
+        - generic [ref=e85]: 2,800
+        - generic [ref=e86]: +
+        - generic [ref=e87]: Happy patients
+      - generic [ref=e88]:
+        - generic [ref=e89]: "98"
+        - generic [ref=e90]: "%"
+        - generic [ref=e91]: Satisfaction rate
+      - generic [ref=e92]:
+        - generic [ref=e93]: "8"
+        - generic [ref=e94]: Specialists on staff
+    - generic [ref=e97]:
+      - img "Dental instruments" [ref=e100]
+      - generic [ref=e101]:
+        - generic [ref=e102]: Treatments
+        - heading "Whatever you need, we probably do it." [level=2] [ref=e103]:
+          - text: Whatever you need,
+          - text: we probably do it.
+        - paragraph [ref=e104]: From a routine cleaning to full-mouth restoration, every plan starts with a conversation and a full set of x-rays — not a quote. You’ll see exactly what we see before we agree on anything.
+        - list [ref=e105]:
+          - listitem [ref=e106]:
+            - generic [ref=e107]: A
+            - generic [ref=e108]:
+              - heading "Smile design" [level=3] [ref=e109]
+              - paragraph [ref=e110]: Veneers, whitening, gum contouring. We mock up your new smile on a screen before we touch a tooth.
+          - listitem [ref=e111]:
+            - generic [ref=e112]: B
+            - generic [ref=e113]:
+              - heading "Implants & restoration" [level=3] [ref=e114]
+              - paragraph [ref=e115]: Single implants, full-arch, bone grafts. Planned in 3D, placed with surgical guides.
+          - listitem [ref=e116]:
+            - generic [ref=e117]: C
+            - generic [ref=e118]:
+              - heading "Orthodontics" [level=3] [ref=e119]
+              - paragraph [ref=e120]: Invisalign and self-ligating braces for discreet, efficient tooth alignment.
+          - listitem [ref=e121]:
+            - generic [ref=e122]: D
+            - generic [ref=e123]:
+              - heading "General & preventive" [level=3] [ref=e124]
+              - paragraph [ref=e125]: Cleanings, fillings, root canals — the boring stuff done exceptionally well.
+        - link "All treatments" [ref=e126] [cursor=pointer]:
+          - /url: "#contact"
+    - generic [ref=e128]:
+      - generic [ref=e129]:
+        - generic [ref=e130]: How we work
+        - heading "A simple, predictable way of working." [level=2] [ref=e131]:
+          - text: A simple, predictable
+          - text: way of working.
+        - paragraph [ref=e132]: No surprises, no hand-offs, no waiting. The same four steps, every time, with the same specialist from your first call to your last follow-up.
+      - generic [ref=e133]:
+        - article [ref=e134]:
+          - generic [ref=e135]: A
+          - heading "Listen" [level=3] [ref=e136]
+          - paragraph [ref=e137]: Your first visit is a conversation, not an exam. We hear your story before we look at your teeth.
+        - article [ref=e138]:
+          - generic [ref=e139]: B
+          - heading "Plan" [level=3] [ref=e140]
+          - paragraph [ref=e141]: Full imaging, a written plan, and an itemized cost. You see exactly what we see before you sign anything.
+        - article [ref=e142]:
+          - generic [ref=e143]: C
+          - heading "Treat" [level=3] [ref=e144]
+          - paragraph [ref=e145]: The same specialist from consultation to final restoration. No handoffs to junior associates, ever.
+        - article [ref=e146]:
+          - generic [ref=e147]: D
+          - heading "Follow up" [level=3] [ref=e148]
+          - paragraph [ref=e149]: We check in. Not a call center reading a script — the doctor who treated you, calling to ask how you’re doing.
+    - generic [ref=e151]:
+      - generic [ref=e152]:
+        - generic [ref=e153]: At a glance
+        - heading "All treatments in one view." [level=2] [ref=e154]:
+          - text: All treatments
+          - text: in one view.
+        - paragraph [ref=e155]: Every treatment follows the same principle — careful planning, precise execution, genuine follow-through.
+      - generic [ref=e156]:
+        - generic [ref=e157]:
+          - generic [ref=e159] [cursor=pointer]:
+            - generic [ref=e160]: I
+            - generic [ref=e161]: Smile design
+            - generic [ref=e162]: Veneers, whitening, gum contouring - designed on a screen and tried in before we touch a tooth.
+          - generic:
+            - generic:
+              - generic: II
+              - generic: Implants
+              - generic: A titanium root, custom abutment, ceramic crown. Planned in 3D, placed with a guide, restored by the same specialist.
+          - generic:
+            - generic:
+              - generic: III
+              - generic: Orthodontics
+              - generic: Invisalign and self-ligating braces. Designed with retention in mind from day one.
+          - generic:
+            - generic:
+              - generic: IV
+              - generic: Endodontics
+              - generic: Microscope-enhanced root canal therapy, including retreatments from other offices.
+          - generic:
+            - generic:
+              - generic: V
+              - generic: Restoration
+              - generic: Same-day crowns and onlays, milled in-house. No temporary, no second visit.
+          - generic:
+            - generic:
+              - generic: VI
+              - generic: Oral surgery
+              - generic: Wisdom teeth, bone grafts, soft-tissue grafts. Diode-laser-assisted for faster healing.
+        - generic [ref=e163]:
+          - button "Card 1" [ref=e164] [cursor=pointer]
+          - button "Card 2" [ref=e165] [cursor=pointer]
+          - button "Card 3" [ref=e166] [cursor=pointer]
+          - button "Card 4" [ref=e167] [cursor=pointer]
+          - button "Card 5" [ref=e168] [cursor=pointer]
+          - button "Card 6" [ref=e169] [cursor=pointer]
+          - button "Card 7" [ref=e170] [cursor=pointer]
+          - button "Card 8" [ref=e171] [cursor=pointer]
+    - generic [ref=e174]:
+      - generic [ref=e175]:
+        - generic [ref=e176]: The equipment
+        - heading "Most clinics have a 2010 x-ray. We don't." [level=2] [ref=e177]:
+          - text: Most clinics have a
+          - text: 2010 x-ray. We don't.
+        - paragraph [ref=e178]: We re-invested the practice into gear that makes appointments shorter, diagnoses more accurate, and procedures less invasive. You’ll notice the difference from your first visit.
+        - list [ref=e179]:
+          - listitem [ref=e180]:
+            - generic [ref=e181]: A
+            - generic [ref=e182]:
+              - strong [ref=e183]: 3D CBCT cone-beam imaging
+              - paragraph [ref=e184]: See the full picture — bone, nerves, sinuses — in a single low-dose scan.
+          - listitem [ref=e185]:
+            - generic [ref=e186]: B
+            - generic [ref=e187]:
+              - strong [ref=e188]: Intraoral scanners
+              - paragraph [ref=e189]: No more goop in your mouth. Digital impressions in under a minute.
+          - listitem [ref=e190]:
+            - generic [ref=e191]: C
+            - generic [ref=e192]:
+              - strong [ref=e193]: Diode laser surgery
+              - paragraph [ref=e194]: Faster healing, less bleeding, no stitches for most soft-tissue work.
+          - listitem [ref=e195]:
+            - generic [ref=e196]: D
+            - generic [ref=e197]:
+              - strong [ref=e198]: CAD/CAM milling
+              - paragraph [ref=e199]: Crowns and veneers designed and milled in-house, often in a single visit.
+        - generic [ref=e200]:
+          - generic [ref=e201]: 3D CBCT
+          - generic [ref=e202]: iTero
+          - generic [ref=e203]: Soft-tissue laser
+          - generic [ref=e204]: CEREC
+          - generic [ref=e205]: Surgical microscope
+      - img "Surgical microscope" [ref=e208]
+    - generic [ref=e210]:
+      - generic [ref=e211]:
+        - generic [ref=e212]: The dentists
+        - heading "Real specialists. No junior associates." [level=2] [ref=e213]:
+          - text: Real specialists.
+          - text: No junior associates.
+        - paragraph [ref=e214]: Every clinician you see here is a board-certified specialist with deep experience in their field. We do not delegate. The doctor you meet is the doctor who treats you.
+        - paragraph [ref=e215]: Every member of the team maintains active continuing education, and we bring back techniques and tools from international conferences every year.
+      - generic [ref=e216]:
+        - article [ref=e217]:
+          - img "Dr. Elias Vaughn" [ref=e219]
+          - generic [ref=e220]:
+            - heading "Dr. Elias Vaughn" [level=3] [ref=e221]
+            - paragraph [ref=e222]: Prosthodontist
+            - paragraph [ref=e223]: Specializes in complex full-mouth rehabilitation and implant-supported restorations. Trained at Columbia.
+        - article [ref=e224]:
+          - img "Dr. Maya Santos" [ref=e226]
+          - generic [ref=e227]:
+            - heading "Dr. Maya Santos" [level=3] [ref=e228]
+            - paragraph [ref=e229]: Orthodontist
+            - paragraph [ref=e230]: Invisalign Diamond Provider. Aesthetic alignment for adult patients, with a focus on retention.
+        - article [ref=e231]:
+          - img "Dr. Julian Kim" [ref=e233]
+          - generic [ref=e234]:
+            - heading "Dr. Julian Kim" [level=3] [ref=e235]
+            - paragraph [ref=e236]: Oral surgeon
+            - paragraph [ref=e237]: Fellow of the American Board of Oral and Maxillofacial Surgery. Focuses on minimally invasive implant placement.
+        - article [ref=e238]:
+          - img "Dr. Elena Rostova" [ref=e240]
+          - generic [ref=e241]:
+            - heading "Dr. Elena Rostova" [level=3] [ref=e242]
+            - paragraph [ref=e243]: Endodontist
+            - paragraph [ref=e244]: Microscope-enhanced root canal therapy. Known for treating referred complex cases other offices turn away.
+      - link "Full team page" [ref=e246] [cursor=pointer]:
+        - /url: "#contact"
+    - generic [ref=e249]:
+      - generic [ref=e250]:
+        - generic [ref=e251]: What we believe
+        - heading "Small on purpose. Slow by design." [level=2] [ref=e252]:
+          - text: Small on purpose.
+          - text: Slow by design.
+        - paragraph [ref=e253]: A short list of things we hold to be true. They shape every decision in the practice — from the specialists we hire to the way we answer the phone.
+      - list [ref=e254]:
+        - listitem [ref=e255]:
+          - generic [ref=e256]: A
+          - paragraph [ref=e257]: We never delegate. The doctor you meet is the doctor who treats you, from the first x-ray to the last follow-up.
+        - listitem [ref=e258]:
+          - generic [ref=e259]: B
+          - paragraph [ref=e260]: A small practice on purpose. Same doctors, same hygienists, same faces. You’ll know everyone by name.
+        - listitem [ref=e261]:
+          - generic [ref=e262]: C
+          - paragraph [ref=e263]: Plans first, treatments second. You see the plan and the cost before you sign anything.
+        - listitem [ref=e264]:
+          - generic [ref=e265]: D
+          - paragraph [ref=e266]: No waiting list, no upsell, no follow-up calls asking how your visit went. The work speaks.
+    - generic [ref=e268]:
+      - generic [ref=e269]:
+        - generic [ref=e270]: The approach
+        - heading "Things we believe, up close." [level=2] [ref=e271]:
+          - text: Things we believe,
+          - text: up close.
+      - generic [ref=e272]:
+        - generic [ref=e273] [cursor=pointer]:
+          - generic [ref=e274]:
+            - generic [ref=e275]:
+              - generic [ref=e276]: A
+              - generic [ref=e277]: We listen first.
+              - generic [ref=e278]: The first visit is a conversation, not an exam. We hear your story before we look at your teeth.
+              - generic [ref=e279]: Drag or tap to break
+            - generic:
+              - generic: Listening is clinical.
+              - generic: A treatment plan built without the patient’s context is a treatment plan built on half the information. We spend the first visit understanding not just your teeth but your habits, your history, and what you actually want. The exam comes second.
+              - button "Close"
+          - img
+        - generic [ref=e280] [cursor=pointer]:
+          - generic [ref=e281]:
+            - generic [ref=e282]:
+              - generic [ref=e283]: B
+              - generic [ref=e284]: Plans before treatment.
+              - generic [ref=e285]: You see the diagnosis and the cost in writing. Then you decide.
+              - generic [ref=e286]: Drag or tap to break
+            - generic:
+              - generic: Transparency is the starting point.
+              - generic: We put everything on paper — the findings, the options, the itemized cost — before a single procedure begins. The conservative option, the mid-range, the premium. You choose, not us.
+              - button "Close"
+          - img
+        - generic [ref=e287] [cursor=pointer]:
+          - generic [ref=e288]:
+            - generic [ref=e289]:
+              - generic [ref=e290]: C
+              - generic [ref=e291]: The same doctor, always.
+              - generic [ref=e292]: No hand-offs, no rotating residents. The specialist you meet is the specialist who treats you.
+              - generic [ref=e293]: Drag or tap to break
+            - generic:
+              - generic: Continuity is care.
+              - generic: Every clinician here is a board-certified specialist. We do not delegate procedures to junior associates. The doctor who plans your treatment performs it. The result is predictable, and the relationship is real.
+              - button "Close"
+          - img
+        - generic [ref=e294] [cursor=pointer]:
+          - generic [ref=e295]:
+            - generic [ref=e296]:
+              - generic [ref=e297]: D
+              - generic [ref=e298]: The work speaks.
+              - generic [ref=e299]: No promotions, no follow-up calls. The result is the marketing.
+              - generic [ref=e300]: Drag or tap to break
+            - generic:
+              - generic: Quiet confidence.
+              - generic: We don’t run discounts or ask how your visit went via automated calls. We focus on doing the work well, consistently, for people who appreciate it. That is the only marketing we have ever needed.
+              - button "Close"
+          - img
+    - generic [ref=e303]:
+      - generic [ref=e304]:
+        - generic [ref=e305]: Real patients
+        - heading "A few of our favorite results." [level=2] [ref=e306]:
+          - text: A few of our
+          - text: favorite results.
+        - paragraph [ref=e307]: Every case below was completed in our office. No stock photography, no composites. Drag the slider to compare before and after.
+        - generic [ref=e308]:
+          - paragraph [ref=e309]: "\"My veneers look like the teeth I always wished I had. People notice but can’t tell.\""
+          - text: Smile design patient
+      - generic [ref=e310]:
+        - generic [ref=e311]:
+          - generic: Before
+          - generic: After
+          - img "Before" [ref=e312]
+          - generic:
+            - img "After"
+          - generic:
+            - generic: ⟺
+        - generic [ref=e313]:
+          - button "Case 1" [ref=e314] [cursor=pointer]
+          - button "Case 2" [ref=e315] [cursor=pointer]
+          - button "Case 3" [ref=e316] [cursor=pointer]
+          - button "Case 4" [ref=e317] [cursor=pointer]
+    - generic [ref=e319]:
+      - generic [ref=e320]:
+        - generic [ref=e321]: In their words
+        - heading "What patients say after a few visits." [level=2] [ref=e322]:
+          - text: What patients say
+          - text: after a few visits.
+      - generic [ref=e323]:
+        - article [ref=e324]:
+          - paragraph [ref=e325]: "\"After three dentists and two consults, this was the only office that actually listened before opening a drawer.\""
+          - generic [ref=e326]: First-time patient
+        - generic [ref=e327]:
+          - article [ref=e328]:
+            - paragraph [ref=e329]: "\"My nine-year-old asks when she’s going back to the dentist. That’s all you need to know.\""
+            - generic [ref=e330]: Parent of a young patient
+          - article [ref=e331]:
+            - paragraph [ref=e332]: "\"The office doesn’t feel like a clinic. The work feels like it was done by people who care.\""
+            - generic [ref=e333]: Long-term patient
+          - article [ref=e334]:
+            - paragraph [ref=e335]: "\"I came in terrified. I left wondering why I waited so long. Worth every dollar and every minute.\""
+            - generic [ref=e336]: Anxious patient
+    - generic [ref=e338]:
+      - generic [ref=e339]:
+        - generic [ref=e340]: Before you book
+        - heading "Things people ask before they call." [level=2] [ref=e341]:
+          - text: Things people ask
+          - text: before they call.
+      - generic [ref=e342]:
+        - group [ref=e343]:
+          - generic "Do you take insurance?" [ref=e344] [cursor=pointer]:
+            - generic [ref=e345]: Do you take insurance?
+            - generic [ref=e346]: +
+        - group [ref=e347]:
+          - generic "How long is the first appointment?" [ref=e348] [cursor=pointer]:
+            - generic [ref=e349]: How long is the first appointment?
+            - generic [ref=e350]: +
+        - group [ref=e351]:
+          - generic "Can I get everything done in one visit?" [ref=e352] [cursor=pointer]:
+            - generic [ref=e353]: Can I get everything done in one visit?
+            - generic [ref=e354]: +
+        - group [ref=e355]:
+          - generic "Do you offer payment plans?" [ref=e356] [cursor=pointer]:
+            - generic [ref=e357]: Do you offer payment plans?
+            - generic [ref=e358]: +
+        - group [ref=e359]:
+          - generic "What if I just need a cleaning?" [ref=e360] [cursor=pointer]:
+            - generic [ref=e361]: What if I just need a cleaning?
+            - generic [ref=e362]: +
+        - group [ref=e363]:
+          - generic "Is the practice accessible?" [ref=e364] [cursor=pointer]:
+            - generic [ref=e365]: Is the practice accessible?
+            - generic [ref=e366]: +
+    - generic [ref=e369]:
+      - generic [ref=e370]:
+        - generic [ref=e371]: Visit us
+        - heading "Let's plan your first appointment." [level=2] [ref=e372]:
+          - text: Let's plan your
+          - text: first appointment.
+        - paragraph [ref=e373]: Send us a few details and we’ll reply within a business day with available times. No waiting list, no obligations, no follow-up calls asking how your visit went.
+        - list [ref=e374]:
+          - listitem [ref=e375]:
+            - generic [ref=e376]: Address
+            - generic [ref=e377]:
+              - text: 417 Fifth Avenue, 9th Floor
+              - text: New York, NY 10001
+          - listitem [ref=e378]:
+            - generic [ref=e379]: Phone
+            - link "+1 (212) 555-0198" [ref=e380] [cursor=pointer]:
+              - /url: tel:+12125550198
+          - listitem [ref=e381]:
+            - generic [ref=e382]: Hours
+            - generic [ref=e383]:
+              - text: Mon – Fri · 8:00 to 18:00
+              - text: Saturday · 10:00 to 14:00
+          - listitem [ref=e384]:
+            - generic [ref=e385]: Email
+            - link "hello@dentavia.nyc" [ref=e386] [cursor=pointer]:
+              - /url: mailto:hello@dentavia.nyc
+        - generic [ref=e387]:
+          - generic [ref=e388]: Follow us
+          - generic [ref=e389]:
+            - link "Instagram" [ref=e390] [cursor=pointer]:
+              - /url: "#"
+              - img [ref=e391]
+            - link "Facebook" [ref=e395] [cursor=pointer]:
+              - /url: "#"
+              - img [ref=e396]
+            - link "LinkedIn" [ref=e398] [cursor=pointer]:
+              - /url: "#"
+              - img [ref=e399]
+      - generic [ref=e402]:
+        - generic [ref=e403]:
+          - generic [ref=e404]:
+            - generic [ref=e405]:
+              - generic [ref=e406]: Name
+              - textbox "Name" [ref=e407]:
+                - /placeholder: Your name
+            - generic [ref=e408]:
+              - generic [ref=e409]: Email
+              - textbox "Email" [ref=e410]
+          - generic [ref=e411]:
+            - generic [ref=e412]:
+              - generic [ref=e413]: Phone
+              - textbox "Phone" [ref=e414]:
+                - /placeholder: Phone (optional)
+            - generic [ref=e415]:
+              - generic [ref=e416]: Treatment
+              - combobox "Treatment" [ref=e417]:
+                - option "Treatment" [disabled] [selected]
+                - option "Smile design"
+                - option "Implants"
+                - option "Orthodontics"
+                - option "Endodontics"
+          - generic [ref=e418]:
+            - generic [ref=e419]: Message
+            - textbox "Message" [ref=e420]:
+              - /placeholder: Anything we should know? Anxiety, timing, a specific question — all welcome.
+          - button "Request appointment" [ref=e421] [cursor=pointer]
+        - generic:
+          - generic: ✓
+          - heading "Thanks, we'll be in touch." [level=3]
+          - paragraph: Expect a reply within one business day.
+  - contentinfo [ref=e422]:
+    - generic [ref=e423]:
+      - generic [ref=e424]:
+        - generic [ref=e425]:
+          - generic [ref=e426]: Dentavia
+          - paragraph [ref=e427]: A small premium dental practice on Fifth Avenue, New York. Quiet, careful work for people who want it done well.
+        - generic [ref=e428]:
+          - heading "Explore" [level=5] [ref=e429]
+          - link "About" [ref=e430] [cursor=pointer]:
+            - /url: "#about"
+          - link "Treatments" [ref=e431] [cursor=pointer]:
+            - /url: "#services"
+          - link "Process" [ref=e432] [cursor=pointer]:
+            - /url: "#process"
+          - link "Team" [ref=e433] [cursor=pointer]:
+            - /url: "#team"
+          - link "Results" [ref=e434] [cursor=pointer]:
+            - /url: "#results"
+          - link "FAQ" [ref=e435] [cursor=pointer]:
+            - /url: "#faq"
+        - generic [ref=e436]:
+          - heading "Visit" [level=5] [ref=e437]
+          - link "Contact" [ref=e438] [cursor=pointer]:
+            - /url: "#contact"
+          - link "+1 (212) 555-0198" [ref=e439] [cursor=pointer]:
+            - /url: tel:+12125550198
+          - link "hello@dentavia.nyc" [ref=e440] [cursor=pointer]:
+            - /url: mailto:hello@dentavia.nyc
+          - generic [ref=e441]: 417 5th Ave, 9th Fl · NY 10001
+        - generic [ref=e442]:
+          - heading "Hours" [level=5] [ref=e443]
+          - generic [ref=e444]: Mon – Fri · 8:00 – 18:00
+          - generic [ref=e445]: Saturday · 10:00 – 14:00
+          - generic [ref=e446]: Closed Sunday
+      - generic [ref=e447]:
+        - paragraph [ref=e448]: © 2026 Dentavia. All rights reserved.
+        - generic [ref=e449]:
+          - link "Privacy" [ref=e450] [cursor=pointer]:
+            - /url: "#"
+          - link "Terms" [ref=e451] [cursor=pointer]:
+            - /url: "#"
+          - link "Imprint" [ref=e452] [cursor=pointer]:
+            - /url: "#"

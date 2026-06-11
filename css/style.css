@@ -39,6 +39,7 @@ ul { list-style: none; }
   --line-d: rgba(255,255,255,0.1);
   --gray: #5a6473;
   --gray-l: #8a94a6;
+  --gray-xl: #d1d5de;
   --warm: #f4ede1;
   --sans: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
   --pad-x: clamp(24px, 5vw, 80px);
@@ -304,11 +305,11 @@ p.lead.left { margin-left: 0; }
   max-width: var(--max);
   margin: 0 auto;
   height: 100%;
-  padding: 0 var(--pad-x);
+  padding: 0 clamp(16px, 3vw, 48px);
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 30px;
+  gap: 16px;
 }
 .logo {
   font-family: var(--sans);
@@ -326,21 +327,22 @@ p.lead.left { margin-left: 0; }
 .nav {
   display: flex;
   align-items: center;
-  gap: 30px;
+  gap: clamp(10px, 1.8vw, 26px);
   flex: 1;
   justify-content: center;
+  min-width: 0;
 }
 .nav-link {
-  font-size: 13px;
+  font-size: clamp(11px, 0.85vw, 13px);
   font-weight: 500;
   color: var(--ink);
   position: relative;
   padding: 8px 0;
   transition: color 0.25s;
-  letter-spacing: 0.2px;
+  letter-spacing: 0.1px;
   display: inline-block;
   text-align: center;
-  min-width: 64px;
+  white-space: nowrap;
 }
 .header.over-dark:not(.scrolled) .nav-link { color: rgba(255,255,255,0.8); }
 .nav-link:hover { color: var(--blue); }
@@ -357,7 +359,7 @@ p.lead.left { margin-left: 0; }
 .header-right {
   display: flex;
   align-items: center;
-  gap: 18px;
+  gap: clamp(10px, 1.2vw, 18px);
   flex-shrink: 0;
 }
 .header-cta {
@@ -439,12 +441,13 @@ p.lead.left { margin-left: 0; }
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 32px;
-  padding: 40px;
+  gap: clamp(16px, 4vh, 32px);
+  padding: clamp(20px, 5vw, 40px);
   opacity: 0;
   pointer-events: none;
   transition: opacity 0.4s, clip-path 0.5s var(--ease);
   clip-path: circle(0% at calc(100% - 36px) 36px);
+  overflow-y: auto;
 }
 .mobile-menu.active {
   opacity: 1;
@@ -455,7 +458,7 @@ p.lead.left { margin-left: 0; }
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 4px;
+  gap: clamp(2px, 1vh, 4px);
   text-align: center;
   transform: translateY(20px);
   transition: transform 0.5s 0.1s var(--ease);
@@ -463,19 +466,24 @@ p.lead.left { margin-left: 0; }
 .mobile-menu.active .mobile-nav { transform: translateY(0); }
 .mobile-nav a {
   font-family: var(--sans);
-  font-size: clamp(1.6rem, 6vw, 2.2rem);
+  font-size: clamp(1.4rem, 5.5vw, 2.2rem);
   font-weight: 300;
-  color: rgba(255,255,255,0.5);
+  color: rgba(255,255,255,0.45);
   letter-spacing: -0.5px;
-  padding: 12px 0;
+  padding: clamp(8px, 1.5vh, 12px) 0;
   transition: color 0.3s, transform 0.3s;
   min-width: 200px;
   text-align: center;
+  display: block;
 }
-.mobile-nav a:hover {
+.mobile-nav a:hover,
+.mobile-nav a.active {
   color: var(--white);
-  transform: translateX(4px);
 }
+.mobile-nav a.active {
+  font-weight: 500;
+}
+.mobile-nav a:hover { transform: translateX(4px); }
 .mobile-cta {
   padding: 16px 36px;
   transform: translateY(20px);
@@ -3014,14 +3022,17 @@ body.fade-out { opacity: 0; transition: opacity 0.35s var(--ease); }
 .fan-stack {
   margin-top: 40px;
   user-select: none;
+  overflow: hidden;   /* prevent cards from causing horizontal scroll */
+  width: 100%;
 }
 .fan-stage {
   position: relative;
   width: 100%;
-  min-height: 220px;
+  min-height: 200px;
   display: flex;
   align-items: center;
   justify-content: center;
+  overflow: visible;  /* cards can peek left/right — clipped by .fan-stack */
 }
 .fan-card {
   position: absolute;
@@ -3119,7 +3130,7 @@ body.fade-out { opacity: 0; transition: opacity 0.35s var(--ease); }
   border: 1px solid var(--line);
   padding: 0;
   cursor: pointer;
-  min-height: 240px;
+  min-height: 260px;
   overflow: hidden;
   transition: box-shadow 0.3s;
 }
@@ -3267,6 +3278,14 @@ body.fade-out { opacity: 0; transition: opacity 0.35s var(--ease); }
 /* ==============================
    RESPONSIVE
    ============================== */
+/* At 1100px nav starts to compress via clamp() — no intervention needed */
+/* At 960px, hide lang switch and header-cta to give nav more room */
+@media (max-width: 960px) {
+  .lang-switch:not(.lang-switch-mobile) { display: none; }
+  .header-inner { gap: 12px; }
+  .nav { gap: clamp(8px, 1.4vw, 18px); }
+  .nav-link { font-size: 11px; letter-spacing: 0; }
+}
 @media (max-width: 1100px) {
   .grid-2 { gap: 50px; }
   .philosophy-grid { gap: 50px; }
@@ -3292,7 +3311,7 @@ body.fade-out { opacity: 0; transition: opacity 0.35s var(--ease); }
   .article-card-cover { aspect-ratio: 16/9; }
   .compare-table th, .compare-table td { padding: 14px 16px; font-size: 14px; }
   .tab-facts { padding: 30px; }
-  .fan-card { width: 360px; padding: 24px; }
+  .fan-card { width: 340px; padding: 22px; }
   .fan-stage { min-height: 200px; }
 }
 
@@ -3345,13 +3364,13 @@ body.fade-out { opacity: 0; transition: opacity 0.35s var(--ease); }
   .tab-facts { padding: 24px; }
   .tab-facts h4 { font-size: 1.1rem; }
   .tabs-pane { padding: 30px 0; }
-  .fan-card { width: 300px; padding: 20px; }
-  .fan-stage { min-height: 190px; }
+  .fan-card { width: calc(min(300px, 80vw)); padding: 20px; }
+  .fan-stage { min-height: 180px; }
   .fan-card-title { font-size: 1.05rem; }
   .approach-grid { grid-template-columns: repeat(2, 1fr); gap: 18px; }
   .break-card-inner { padding: 24px; }
   .break-card-back { padding: 24px; }
-  .break-card { min-height: 200px; }
+  .break-card { min-height: 260px; }
 }
 
 @media (max-width: 600px) {
@@ -3416,14 +3435,14 @@ body.fade-out { opacity: 0; transition: opacity 0.35s var(--ease); }
   .form-thanks h3 { font-size: 1.4rem; }
   .reading-progress { height: 2px; }
   .socials { width: 100%; justify-content: flex-start; }
-  .fan-card { width: 240px; padding: 18px; }
-  .fan-stage { min-height: 190px; }
+  .fan-card { width: calc(min(240px, 78vw)); padding: 16px; }
+  .fan-stage { min-height: 160px; }
   .fan-card-title { font-size: 1rem; }
   .fan-card-desc { font-size: 0.82rem; }
   .fan-dots { gap: 8px; }
   .fan-dot { width: 6px; height: 6px; }
   .approach-grid { grid-template-columns: 1fr; gap: 16px; }
-  .break-card { min-height: 180px; }
+  .break-card { min-height: 280px; }
   .break-card-inner { padding: 20px; }
   .break-card-back { padding: 20px; }
   .break-letter { width: 32px; height: 32px; font-size: 12px; }
