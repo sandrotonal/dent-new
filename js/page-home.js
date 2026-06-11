@@ -238,6 +238,91 @@
     });
   }
 
+  // PHOTO STACK (home page)
+  (function initPhotoStack() {
+    const stage = document.getElementById('pstackStageHome');
+    if (!stage) return;
+    const cards = Array.from(stage.querySelectorAll('.pstack-card'));
+    const len = cards.length;
+    if (!len) return;
+
+    let isSpread = false;
+    let selected = -1;
+    const isTouch = 'ontouchstart' in window || navigator.maxTouchPoints > 0;
+
+    function getCw() {
+      if (cards[0] && cards[0].offsetWidth > 0) {
+        return cards[0].offsetWidth;
+      }
+      return window.innerWidth <= 600 ? 110 : 190;
+    }
+
+    function layout() {
+      const cw = getCw();
+      const vis = Math.min(len, 4);
+      const isMob = window.innerWidth <= 600;
+      const gap = isMob ? 15 : 30;
+
+      if (isSpread) {
+        const angleStep = isMob ? 16 : 24;
+        const radius = isMob ? cw * 0.75 : cw * 0.95;
+        const mid = (vis - 1) / 2;
+        cards.forEach((card, i) => {
+          if (i >= vis) { card.style.opacity = '0'; card.style.pointerEvents = 'none'; return; }
+          const a = (i - mid) * angleStep * (Math.PI / 180);
+          const x = Math.sin(a) * radius;
+          const y = -(Math.cos(a) * radius * 0.25) + radius * 0.2;
+          const rot = (i - mid) * 4;
+          card.style.transform = `translate(calc(-50% + ${x}px), calc(-50% + ${y}px)) rotate(${rot}deg)`;
+          card.style.opacity = '1';
+          card.style.pointerEvents = 'auto';
+          card.style.zIndex = i === selected ? 20 : 10 - i;
+        });
+      } else {
+        cards.forEach((card, i) => {
+          const off = i - (selected >= 0 ? selected : 0);
+          const x = off * 8;
+          const rot = off * 3;
+          const scale = Math.max(0.85, 1 - Math.abs(off) * 0.04);
+          card.style.transform = `translate(calc(-50% + ${x}px), -50%) rotate(${rot}deg) scale(${scale})`;
+          card.style.zIndex = selected >= 0 && i === selected ? 20 : 10 - Math.abs(off);
+          card.style.opacity = String(Math.max(0.5, 1 - Math.abs(off) * 0.12));
+          card.style.pointerEvents = 'auto';
+        });
+      }
+    }
+
+    if (!isTouch) {
+      stage.addEventListener('mouseenter', () => { isSpread = true; layout(); });
+      stage.addEventListener('mouseleave', () => { if (selected < 0) { isSpread = false; layout(); } });
+    } else {
+      stage.addEventListener('click', (e) => {
+        if (e.target.closest('.pstack-card')) return;
+        if (selected >= 0) { selected = -1; isSpread = false; layout(); }
+        else { isSpread = !isSpread; layout(); }
+      });
+    }
+
+    cards.forEach((card, i) => {
+      card.addEventListener('click', (e) => {
+        e.stopPropagation();
+        if (isTouch) {
+          if (selected === i) { selected = -1; isSpread = false; }
+          else { selected = i; isSpread = true; }
+          layout();
+          return;
+        }
+        if (selected === i) { selected = -1; }
+        else { selected = i; isSpread = true; }
+        layout();
+      });
+    });
+
+    setTimeout(layout, 100);
+    let raf = null;
+    window.addEventListener('resize', () => { if (!raf) { raf = requestAnimationFrame(() => { layout(); raf = null; }); } });
+  })();
+
   // BREAKABLE CARDS (home page)
   const brGrid = document.getElementById('approachGridHome');
   if (brGrid) {
